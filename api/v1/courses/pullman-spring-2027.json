@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T20:16:07.458767+00:00",
+  "generatedAt": "2026-12-01T21:16:28.213443+00:00",
   "campus": "Pullman",
   "term": "Spring 2027",
   "subjects": [
@@ -1199,10 +1199,10 @@
               "coop": true,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 5,
-                "available": 4,
-                "label": "1/5"
+                "available": 3,
+                "label": "2/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9833,213 +9833,6 @@
           ]
         },
         {
-          "course": "Construction Materials",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 320,
-          "courseCode": "CE 320",
-          "credits": "3",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "6178",
-              "sln": 6178,
-              "sectionNumber": 1,
-              "courseCode": "CE 320",
-              "courseName": "Construction Materials",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "M,W",
-              "time": "13:10 - 14:00",
-              "meetings": [
-                {
-                  "days": "M,W",
-                  "time": "13:10 - 14:00"
-                }
-              ],
-              "location": "TODD 301",
-              "instructor": "J CHENG",
-              "instructors": [
-                "J CHENG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 18,
-                "total": 36,
-                "available": 18,
-                "label": "18/36"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "6244",
-              "sln": 6244,
-              "sectionNumber": 3,
-              "courseCode": "CE 320",
-              "courseName": "Construction Materials",
-              "credits": "3",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "TU",
-              "time": "14:55 - 17:45",
-              "meetings": [
-                {
-                  "days": "TU",
-                  "time": "14:55 - 17:45"
-                }
-              ],
-              "location": "SLOA 161",
-              "instructor": "J CHENG",
-              "instructors": [
-                "J CHENG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 11,
-                "total": 12,
-                "available": 1,
-                "label": "11/12"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "6261",
-              "sln": 6261,
-              "sectionNumber": 4,
-              "courseCode": "CE 320",
-              "courseName": "Construction Materials",
-              "credits": "3",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "TH",
-              "time": "14:55 - 17:45",
-              "meetings": [
-                {
-                  "days": "TH",
-                  "time": "14:55 - 17:45"
-                }
-              ],
-              "location": "SLOA 161",
-              "instructor": "J CHENG",
-              "instructors": [
-                "J CHENG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 7,
-                "total": 12,
-                "available": 5,
-                "label": "7/12"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Numerical Methods for Civil and Environmental Engineers",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 321,
-          "courseCode": "CE 321",
-          "credits": "2",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "6281",
-              "sln": 6281,
-              "sectionNumber": 1,
-              "courseCode": "CE 321",
-              "courseName": "Numerical Methods for Civil and Environmental Engineers",
-              "credits": "2",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "TU",
-              "time": "09:10 - 10:00",
-              "meetings": [
-                {
-                  "days": "TU",
-                  "time": "09:10 - 10:00"
-                }
-              ],
-              "location": "PETB 107",
-              "instructor": "N ENGDAHL",
-              "instructors": [
-                "N ENGDAHL"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 36,
-                "total": 54,
-                "available": 18,
-                "label": "36/54"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "6282",
-              "sln": 6282,
-              "sectionNumber": 1,
-              "courseCode": "CE 321",
-              "courseName": "Numerical Methods for Civil and Environmental Engineers",
-              "credits": "2",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "TH",
-              "time": "09:10 - 11:00",
-              "meetings": [
-                {
-                  "days": "TH",
-                  "time": "09:10 - 11:00"
-                }
-              ],
-              "location": "PETB 107",
-              "instructor": "N ENGDAHL",
-              "instructors": [
-                "N ENGDAHL"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 36,
-                "total": 54,
-                "available": 18,
-                "label": "36/54"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Transportation Engineering",
           "subject": "CE",
           "subjectPrefix": "C E",
@@ -10430,54 +10223,6 @@
                 "total": 30,
                 "available": 9,
                 "label": "21/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Stormwater",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 407,
-          "courseCode": "CE 407",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "6292",
-              "sln": 6292,
-              "sectionNumber": 1,
-              "courseCode": "CE 407",
-              "courseName": "Stormwater",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "13:30 - 14:45",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "13:30 - 14:45"
-                }
-              ],
-              "location": "PETB 107",
-              "instructor": "H WU",
-              "instructors": [
-                "H WU"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 14,
-                "total": 54,
-                "available": 40,
-                "label": "14/54"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11041,91 +10786,6 @@
           ]
         },
         {
-          "course": "Integrated Civil Engineering Design I",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 464,
-          "courseCode": "CE 464",
-          "credits": "2",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "11188",
-              "sln": 11188,
-              "sectionNumber": 1,
-              "courseCode": "CE 464",
-              "courseName": "Integrated Civil Engineering Design I",
-              "credits": "2",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "M,W",
-              "time": "14:10 - 15:00",
-              "meetings": [
-                {
-                  "days": "M,W",
-                  "time": "14:10 - 15:00"
-                }
-              ],
-              "location": "SEH  G0014",
-              "instructor": "J WEAVER",
-              "instructors": [
-                "J WEAVER"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 0,
-                "total": 60,
-                "available": 60,
-                "label": "0/60"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "11189",
-              "sln": 11189,
-              "sectionNumber": 1,
-              "courseCode": "CE 464",
-              "courseName": "Integrated Civil Engineering Design I",
-              "credits": "2",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "J WEAVER",
-              "instructors": [
-                "J WEAVER"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 0,
-                "total": 60,
-                "available": 60,
-                "label": "0/60"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Integrated Civil Engineering Design II",
           "subject": "CE",
           "subjectPrefix": "C E",
@@ -11250,98 +10910,6 @@
                 "total": 45,
                 "available": 21,
                 "label": "24/45"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "CEE Undergraduate Teaching Assistant",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 496,
-          "courseCode": "CE 496",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "12137",
-              "sln": 12137,
-              "sectionNumber": 1,
-              "courseCode": "CE 496",
-              "courseName": "CEE Undergraduate Teaching Assistant",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "S",
-              "seats": {
-                "taken": 0,
-                "total": 30,
-                "available": 30,
-                "label": "0/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "CEE Undergraduate Research Assistant",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 497,
-          "courseCode": "CE 497",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "12136",
-              "sln": 12136,
-              "sectionNumber": 1,
-              "courseCode": "CE 497",
-              "courseName": "CEE Undergraduate Research Assistant",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "S",
-              "seats": {
-                "taken": 0,
-                "total": 30,
-                "available": 30,
-                "label": "0/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11582,54 +11150,6 @@
                 "total": 5,
                 "available": 5,
                 "label": "0/5"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Data Science in the Built Environment",
-          "subject": "CE",
-          "subjectPrefix": "C E",
-          "courseNumber": 521,
-          "courseCode": "CE 521",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "10662",
-              "sln": 10662,
-              "sectionNumber": 1,
-              "courseCode": "CE 521",
-              "courseName": "Data Science in the Built Environment",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "J LI",
-              "instructors": [
-                "J LI"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "V",
-              "seats": {
-                "taken": 1,
-                "total": 5,
-                "available": 4,
-                "label": "1/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13764,54 +13284,6 @@
           ]
         },
         {
-          "course": "Professional Skills in Computing and Engineering",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 302,
-          "courseCode": "CPT_S 302",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "7273",
-              "sln": 7273,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 302",
-              "courseName": "Professional Skills in Computing and Engineering",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "10:35 - 11:50",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "10:35 - 11:50"
-                }
-              ],
-              "location": "SEH  G0005",
-              "instructor": "D BERCO",
-              "instructors": [
-                "D BERCO"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 33,
-                "total": 90,
-                "available": 57,
-                "label": "33/90"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Automata and Formal Languages",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -13860,54 +13332,6 @@
           ]
         },
         {
-          "course": "Object-Oriented Software Principles",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 321,
-          "courseCode": "CPT_S 321",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "5887",
-              "sln": 5887,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 321",
-              "courseName": "Object-Oriented Software Principles",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "12:10 - 13:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "12:10 - 13:00"
-                }
-              ],
-              "location": "SEH  105",
-              "instructor": "V ARNAOUDOVA",
-              "instructors": [
-                "V ARNAOUDOVA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 40,
-                "total": 100,
-                "available": 60,
-                "label": "40/100"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Software Engineering Principles I",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -13947,54 +13371,6 @@
                 "total": 110,
                 "available": 71,
                 "label": "39/110"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Fundamentals of Cyber Security and Cryptography",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 327,
-          "courseCode": "CPT_S 327",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "6289",
-              "sln": 6289,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 327",
-              "courseName": "Fundamentals of Cyber Security and Cryptography",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "14:10 - 15:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "14:10 - 15:00"
-                }
-              ],
-              "location": "SEH  105",
-              "instructor": "F LIU",
-              "instructors": [
-                "F LIU"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 26,
-                "total": 100,
-                "available": 74,
-                "label": "26/100"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14185,91 +13561,6 @@
           ]
         },
         {
-          "course": "Systems Programming Java",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 370,
-          "courseCode": "CPT_S 370",
-          "credits": "4",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "3093",
-              "sln": 3093,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 370",
-              "courseName": "Systems Programming Java",
-              "credits": "4",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "TU,TH",
-              "time": "09:10 - 10:25",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "09:10 - 10:25"
-                }
-              ],
-              "location": "SEH  210",
-              "instructor": "S PRIYA",
-              "instructors": [
-                "S PRIYA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 6,
-                "total": 48,
-                "available": 42,
-                "label": "6/48"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "1950",
-              "sln": 1950,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 370",
-              "courseName": "Systems Programming Java",
-              "credits": "4",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "W",
-              "time": "17:10 - 20:00",
-              "meetings": [
-                {
-                  "days": "W",
-                  "time": "17:10 - 20:00"
-                }
-              ],
-              "location": "SPRK 335",
-              "instructor": "S PRIYA",
-              "instructors": [
-                "S PRIYA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 6,
-                "total": 48,
-                "available": 42,
-                "label": "6/48"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Software Design Project I",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14440,294 +13731,6 @@
           ]
         },
         {
-          "course": "Cyber Law, Ethics, Rights, and Policies",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 424,
-          "courseCode": "CPT_S 424",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "11290",
-              "sln": 11290,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 424",
-              "courseName": "Cyber Law, Ethics, Rights, and Policies",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "09:10 - 10:25",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "09:10 - 10:25"
-                }
-              ],
-              "location": "SPRK 212",
-              "instructor": "I PRIYADARSHINI",
-              "instructors": [
-                "I PRIYADARSHINI"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 19,
-                "total": 30,
-                "available": 11,
-                "label": "19/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Cyber Forensics and Anti-Forensics",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 425,
-          "courseCode": "CPT_S 425",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "7690",
-              "sln": 7690,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 425",
-              "courseName": "Cyber Forensics and Anti-Forensics",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "09:10 - 10:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "09:10 - 10:00"
-                }
-              ],
-              "location": "SPRK 233",
-              "instructor": "X LIN",
-              "instructors": [
-                "X LIN"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 10,
-                "total": 30,
-                "available": 20,
-                "label": "10/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Hardware, Hardware Security, and Hardware Reverse Engineering",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 426,
-          "courseCode": "CPT_S 426",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "2009",
-              "sln": 2009,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 426",
-              "courseName": "Hardware, Hardware Security, and Hardware Reverse Engineering",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "14:10 - 15:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "14:10 - 15:00"
-                }
-              ],
-              "location": "SPRK 335",
-              "instructor": "L LI",
-              "instructors": [
-                "L LI"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 25,
-                "total": 48,
-                "available": 23,
-                "label": "25/48"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Virtualization and Offensive Cyber Operations",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 429,
-          "courseCode": "CPT_S 429",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "11289",
-              "sln": 11289,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 429",
-              "courseName": "Virtualization and Offensive Cyber Operations",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "10:10 - 11:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "10:10 - 11:00"
-                }
-              ],
-              "location": "SLOA 7",
-              "instructor": "I PRIYADARSHINI",
-              "instructors": [
-                "I PRIYADARSHINI"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 16,
-                "total": 36,
-                "available": 20,
-                "label": "16/36"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Numerical Analysis",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 430,
-          "courseCode": "CPT_S 430",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "3098",
-              "sln": 3098,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 430",
-              "courseName": "Numerical Analysis",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "13:30 - 14:45",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "13:30 - 14:45"
-                }
-              ],
-              "location": "TERR 106",
-              "instructor": "R LEARN",
-              "instructors": [
-                "R LEARN"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 0,
-                "total": 10,
-                "available": 10,
-                "label": "0/10"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Cybersecurity Capstone Project",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 432,
-          "courseCode": "CPT_S 432",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "11288",
-              "sln": 11288,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 432",
-              "courseName": "Cybersecurity Capstone Project",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "12:05 - 13:20",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "12:05 - 13:20"
-                }
-              ],
-              "location": "SLOA 167",
-              "instructor": "P KUMAR",
-              "instructors": [
-                "P KUMAR"
-              ],
-              "ucore": "CAPS",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 9,
-                "total": 30,
-                "available": 21,
-                "label": "9/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Neural Network Design and Application",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14767,54 +13770,6 @@
                 "total": 36,
                 "available": 12,
                 "label": "24/36"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Cybersecurity of Critical Infrastructure Systems",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 439,
-          "courseCode": "CPT_S 439",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "5760",
-              "sln": 5760,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 439",
-              "courseName": "Cybersecurity of Critical Infrastructure Systems",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "13:10 - 14:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "13:10 - 14:00"
-                }
-              ],
-              "location": "SLOA 7",
-              "instructor": "B AMMANAGHATTA SHIVA",
-              "instructors": [
-                "B AMMANAGHATTA SHIVA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 24,
-                "total": 30,
-                "available": 6,
-                "label": "24/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14959,54 +13914,6 @@
                 "total": 30,
                 "available": 24,
                 "label": "6/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Graph Theory",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 453,
-          "courseCode": "CPT_S 453",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "6611",
-              "sln": 6611,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 453",
-              "courseName": "Graph Theory",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "14:10 - 15:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "14:10 - 15:00"
-                }
-              ],
-              "location": "SPRK 212",
-              "instructor": "S SAYYAD",
-              "instructors": [
-                "S SAYYAD"
-              ],
-              "ucore": "",
-              "coop": true,
-              "footnotes": "X",
-              "seats": {
-                "taken": 21,
-                "total": 35,
-                "available": 14,
-                "label": "21/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15282,150 +14189,6 @@
           ]
         },
         {
-          "course": "Software Design and Architecture",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 487,
-          "courseCode": "CPT_S 487",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "3095",
-              "sln": 3095,
-              "sectionNumber": 2,
-              "courseCode": "CPT_S 487",
-              "courseName": "Software Design and Architecture",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "12:05 - 13:20",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "12:05 - 13:20"
-                }
-              ],
-              "location": "SPRK 335",
-              "instructor": "B ZENG",
-              "instructors": [
-                "B ZENG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 24,
-                "total": 40,
-                "available": 16,
-                "label": "24/40"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Professional Practice Coop/Internship I",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 488,
-          "courseCode": "CPT_S 488",
-          "credits": "V",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "10560",
-              "sln": 10560,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 488",
-              "courseName": "Professional Practice Coop/Internship I",
-              "credits": "V",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "L HATHAWAY",
-              "instructors": [
-                "L HATHAWAY"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "VXS",
-              "seats": {
-                "taken": 0,
-                "total": 30,
-                "available": 30,
-                "label": "0/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Web Development",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 489,
-          "courseCode": "CPT_S 489",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "5905",
-              "sln": 5905,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 489",
-              "courseName": "Web Development",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "16:20 - 17:35",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "16:20 - 17:35"
-                }
-              ],
-              "location": "SEH  105",
-              "instructor": "S KANDASWAMY",
-              "instructors": [
-                "S KANDASWAMY"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 30,
-                "total": 70,
-                "available": 40,
-                "label": "30/70"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Special Problems",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -15509,58 +14272,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 2,
+                "taken": 3,
                 "total": 24,
-                "available": 22,
-                "label": "2/24"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Cybersecurity of Critical Infrastructure Systems",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 539,
-          "courseCode": "CPT_S 539",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "7945",
-              "sln": 7945,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 539",
-              "courseName": "Cybersecurity of Critical Infrastructure Systems",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "13:10 - 14:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "13:10 - 14:00"
-                }
-              ],
-              "location": "SLOA 7",
-              "instructor": "B AMMANAGHATTA SHIVA",
-              "instructors": [
-                "B AMMANAGHATTA SHIVA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 1,
-                "total": 10,
-                "available": 9,
-                "label": "1/10"
+                "available": 21,
+                "label": "3/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15618,102 +14333,6 @@
           ]
         },
         {
-          "course": "Generative AI",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 544,
-          "courseCode": "CPT_S 544",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "11285",
-              "sln": 11285,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 544",
-              "courseName": "Generative AI",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "13:10 - 14:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "13:10 - 14:00"
-                }
-              ],
-              "location": "THOM 215",
-              "instructor": "N HOANG",
-              "instructors": [
-                "N HOANG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 4,
-                "total": 30,
-                "available": 26,
-                "label": "4/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "AI in the Real World",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 545,
-          "courseCode": "CPT_S 545",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "11286",
-              "sln": 11286,
-              "sectionNumber": 1,
-              "courseCode": "CPT_S 545",
-              "courseName": "AI in the Real World",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "10:35 - 11:50",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "10:35 - 11:50"
-                }
-              ],
-              "location": "SLOA 7",
-              "instructor": "J DOPPA",
-              "instructors": [
-                "J DOPPA"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 1,
-                "total": 30,
-                "available": 29,
-                "label": "1/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
           "course": "Embedded Systems",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -15749,10 +14368,10 @@
               "coop": true,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 3,
                 "total": 16,
-                "available": 15,
-                "label": "1/16"
+                "available": 13,
+                "label": "3/16"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15786,10 +14405,10 @@
               "coop": true,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 3,
                 "total": 16,
-                "available": 15,
-                "label": "1/16"
+                "available": 13,
+                "label": "3/16"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15960,54 +14579,6 @@
                 "total": 20,
                 "available": 20,
                 "label": "0/20"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Software Design and Architecture",
-          "subject": "CPT_S",
-          "subjectPrefix": "Cpt S",
-          "courseNumber": 587,
-          "courseCode": "CPT_S 587",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "3096",
-              "sln": 3096,
-              "sectionNumber": 2,
-              "courseCode": "CPT_S 587",
-              "courseName": "Software Design and Architecture",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,TH",
-              "time": "12:05 - 13:20",
-              "meetings": [
-                {
-                  "days": "TU,TH",
-                  "time": "12:05 - 13:20"
-                }
-              ],
-              "location": "SPRK 335",
-              "instructor": "B ZENG",
-              "instructors": [
-                "B ZENG"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 0,
-                "total": 10,
-                "available": 10,
-                "label": "0/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16240,10 +14811,10 @@
               "coop": false,
               "footnotes": "X",
               "seats": {
-                "taken": 6,
+                "taken": 8,
                 "total": 100,
-                "available": 94,
-                "label": "6/100"
+                "available": 92,
+                "label": "8/100"
               },
               "dates": {
                 "start": "Jan 11",
@@ -32547,10 +31118,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 71,
+                "taken": 72,
                 "total": 75,
-                "available": 4,
-                "label": "71/75"
+                "available": 3,
+                "label": "72/75"
               },
               "dates": {
                 "start": "Jan 11",
