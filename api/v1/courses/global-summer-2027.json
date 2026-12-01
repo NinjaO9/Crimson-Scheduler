@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T23:17:58.110251+00:00",
+  "generatedAt": "2026-12-01T00:19:40.779716+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -3636,6 +3636,57 @@
               "dates": {
                 "start": "Jun 28",
                 "end": "Jul 02"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "COM",
+      "courses": [
+        {
+          "course": "Media and Society",
+          "subject": "COM",
+          "subjectPrefix": "Com",
+          "courseNumber": 101,
+          "courseCode": "COM 101",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2476",
+              "sln": 2476,
+              "sectionNumber": 2,
+              "courseCode": "COM 101",
+              "courseName": "Media and Society",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "SSCI",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
               }
             }
           ]
@@ -8729,6 +8780,54 @@
                 "total": 25,
                 "available": 25,
                 "label": "0/25"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Honors Thesis Proposal Seminar",
+          "subject": "HONORS",
+          "subjectPrefix": "U H",
+          "courseNumber": 398,
+          "courseCode": "HONORS 398",
+          "credits": "1",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3212",
+              "sln": 3212,
+              "sectionNumber": 1,
+              "courseCode": "HONORS 398",
+              "courseName": "Honors Thesis Proposal Seminar",
+              "credits": "1",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A LAMPMAN",
+              "instructors": [
+                "A LAMPMAN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VS",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
               },
               "dates": {
                 "start": "Jun 21",
