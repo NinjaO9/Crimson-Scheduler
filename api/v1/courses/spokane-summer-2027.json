@@ -1,65 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T19:17:46.636029+00:00",
+  "generatedAt": "2026-12-01T20:16:07.512421+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
-  "subjects": [
-    {
-      "subject": "KINES",
-      "courses": [
-        {
-          "course": "Methods of Health and Physical Education",
-          "subject": "KINES",
-          "subjectPrefix": "Kines",
-          "courseNumber": 536,
-          "courseCode": "KINES 536",
-          "credits": "2",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "2915",
-              "sln": 2915,
-              "sectionNumber": 1,
-              "courseCode": "KINES 536",
-              "courseName": "Methods of Health and Physical Education",
-              "credits": "2",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "TU,W,TH",
-              "time": "08:00 - 10:05",
-              "meetings": [
-                {
-                  "days": "TU,W,TH",
-                  "time": "08:00 - 10:05"
-                }
-              ],
-              "location": "SCRS 250",
-              "instructor": "P MORGAN",
-              "instructors": [
-                "P MORGAN"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 0,
-                "total": 15,
-                "available": 15,
-                "label": "0/15"
-              },
-              "dates": {
-                "start": "May 10",
-                "end": "Jun 04"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "subject": "SHS",
-      "courses": []
-    }
-  ]
+  "subjects": []
 }
