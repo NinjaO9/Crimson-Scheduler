@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:17:45.064346+00:00",
+  "generatedAt": "2026-12-01T12:59:33.744559+00:00",
   "course": "ces-260",
   "subject": "CES",
   "courseNumber": 260,
   "courseName": "Race and Racism in U.S. Popular Culture",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Vancouver",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/CES/260/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/CES/260/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Spring/2027/CES/260/1/false/true",
+      "response": {
+        "courseDescription": "<b>260 Race and Racism in U.S. Popular Culture</b>  Examines images, ideologies, and identities; introduces key concepts and methods; focuses on race, gender, sexuality and class.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Mary",
+            "lastName": "Bloodsworth-Lugo",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T12:41:57.386060+00:00",
+  "course": "agtm-203",
+  "subject": "AGTM",
+  "courseNumber": 203,
+  "courseName": "Machining",
+  "offerings": [
+    {
+      "campus": "Pullman",
+      "term": "Summer 2027"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Summer/2027/AgTM/203/1/false/true",
+      "response": {
+        "courseDescription": "<b>203 Machining</b>  Theory application and practices of machining and associated techniques in fabricating with metals. One of 3 two-week sessions of Metal Fabrication. Each session includes 3 hours lecture and 12 hours lab per week. (Crosslisted course offered as AGTM 203, ENGR 203.)  ",
+        "coursePrerequisites": "Credit not granted for students who have already completed AGTM/ENGR 201.",
+        "instructors": [
+          {
+            "firstName": "J.D.",
+            "lastName": "Baser",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "available": true
+}

@@ -1,33 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:54:10.881325+00:00",
+  "generatedAt": "2026-12-01T13:35:12.715820+00:00",
   "course": "english-361",
   "subject": "ENGLISH",
   "courseNumber": 361,
   "courseName": "Public Writing",
   "offerings": [
     {
+      "campus": "Global",
+      "term": "Summer 2027"
+    },
+    {
       "campus": "Pullman",
       "term": "Spring 2027"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/Engl/361/2/false/true",
-      "response": {
-        "courseDescription": "<b>361 Public Writing</b>  Analysis and creation of written and visual discourses for public audiences.  ",
-        "coursePrerequisites": "",
-        "instructors": [
-          {
-            "firstName": "Sara",
-            "lastName": "Brock",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Engl/361/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Engl/361/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

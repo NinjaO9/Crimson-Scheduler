@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:05:53.463054+00:00",
+  "generatedAt": "2026-12-01T12:49:13.575634+00:00",
   "course": "art-303",
   "subject": "ART",
   "courseNumber": 303,
@@ -8,7 +8,7 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Vancouver",
@@ -18,8 +18,8 @@
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/ART/303/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/ART/303/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/ART/303/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/ART/303/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false

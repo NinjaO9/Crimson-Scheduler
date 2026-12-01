@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:03:17.679097+00:00",
+  "generatedAt": "2026-12-01T14:36:03.269503+00:00",
   "course": "sdc-473",
   "subject": "SDC",
   "courseNumber": 473,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>473 [M] Professional Practice</b>  Current professional practice issues related to the business and practice of design and construction.  ",
         "coursePrerequisites": " Admitted to the major in Architectural Studies, Construction Management, Interior Design, or Landscape Architecture.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Steve",
+            "lastName": "Austin",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

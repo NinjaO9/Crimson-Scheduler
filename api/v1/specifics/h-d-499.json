@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:10:26.375161+00:00",
+  "generatedAt": "2026-12-01T13:49:13.266764+00:00",
   "course": "h-d-499",
   "subject": "H_D",
   "courseNumber": 499,
   "courseName": "Special Problems",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
+      "campus": "Pullman",
+      "term": "Fall 2026"
     },
     {
       "campus": "Pullman",
-      "term": "Fall 2026"
+      "term": "Spring 2027"
     },
     {
       "campus": "Vancouver",
@@ -23,12 +23,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/H%20D/499/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/H%20D/499/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/H%20D/499/1/false/true",
+      "response": {
+        "courseDescription": "<b>499 Special Problems</b> May be repeated for credit. Independent study conducted under the jurisdiction of an approving faculty member; may include independent research studies in technical or specialized problems; selection and analysis of specified readings; development of a creative project; or field experiences.  S, F grading. ",
+        "coursePrerequisites": " By department permission.",
+        "instructors": [
+          {
+            "firstName": "Anna",
+            "lastName": "Whitehall",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

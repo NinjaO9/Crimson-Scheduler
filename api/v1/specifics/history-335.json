@@ -1,33 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:16:03.887310+00:00",
+  "generatedAt": "2026-12-01T13:54:20.398495+00:00",
   "course": "history-335",
   "subject": "HISTORY",
   "courseNumber": 335,
   "courseName": "Women in Latin American History",
   "offerings": [
     {
+      "campus": "Global",
+      "term": "Summer 2027"
+    },
+    {
       "campus": "Tri-Cities",
       "term": "Spring 2027"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Tri-Cities/Spring/2027/Hist/335/1/false/true",
-      "response": {
-        "courseDescription": "<b>335 Women in Latin American History</b>  Survey of women's changing roles throughout Latin America from pre colonial to present. (Crosslisted course offered as HISTORY 335, WGSS 335.)  ",
-        "coursePrerequisites": "",
-        "instructors": [
-          {
-            "firstName": "Sabrina",
-            "lastName": "Gonzalez",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Hist/335/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Hist/335/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

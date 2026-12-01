@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T02:57:54.555514+00:00",
+  "generatedAt": "2026-12-01T12:43:05.905612+00:00",
   "course": "anim-sci-520",
   "subject": "ANIM_SCI",
   "courseNumber": 520,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>520 Preparation of Scientific Literature in Animal Sciences</b>  Preparation of grant proposals, manuscripts, and literature reviews on research topics.  ",
         "coursePrerequisites": "",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Min",
+            "lastName": "Du",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

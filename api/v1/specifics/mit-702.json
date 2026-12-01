@@ -1,42 +1,44 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:39:08.150003+00:00",
+  "generatedAt": "2026-12-01T14:15:34.641167+00:00",
   "course": "mit-702",
   "subject": "MIT",
   "courseNumber": 702,
   "courseName": "Master's Special Problems, Directed Study, and/or Examination",
   "offerings": [
     {
-      "campus": "Pullman",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Spokane",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Tri-Cities",
       "term": "Fall 2026"
-    },
-    {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Vancouver",
-      "term": "Summer 2026"
     }
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Summer/2026/MIT/702/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Tri-Cities/Fall/2026/MIT/702/1/false/true",
       "response": {
         "courseDescription": "<b>702 Master's Special Problems, Directed Study, and/or Examination</b> May be repeated for credit. Independent research in special problems, directed study, and/or examination credit for students in a non-thesis master's degree program.  Students must have graduate degree-seeking status and should check with their major advisor/committee chair before enrolling for 702 credit.  S, U grading. ",
         "coursePrerequisites": "",
         "instructors": [
           {
-            "firstName": "John",
-            "lastName": "Lupinacci",
+            "firstName": "Eric",
+            "lastName": "Johnson",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Jonah",
+            "lastName": "Firestone",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Sarah",
+            "lastName": "Newcomer",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Yichien",
+            "lastName": "Cooper",
             "isPrimary": true,
             "tchEffort": 100
           }

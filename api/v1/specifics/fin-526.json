@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:59:02.958507+00:00",
+  "generatedAt": "2026-12-01T13:39:58.127605+00:00",
   "course": "fin-526",
   "subject": "FIN",
   "courseNumber": 526,
@@ -8,14 +8,14 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     }
   ],
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Fin/526/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Fin/526/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Fin/526/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Fin/526/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false

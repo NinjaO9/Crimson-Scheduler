@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:25:20.240788+00:00",
+  "generatedAt": "2026-12-01T13:07:07.899247+00:00",
   "course": "comstrat-405",
   "subject": "COMSTRAT",
   "courseNumber": 405,
   "courseName": "Crimson Creative: The Student Firm",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,12 +15,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/ComSr/405/2/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/ComSr/405/2/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/ComSr/405/1/false/true",
+      "response": {
+        "courseDescription": "<b>405 Crimson Creative: The Student Firm</b> May be repeated for credit; cumulative maximum 9 hours. Experience working with clients as a member of an account team; development of leadership skills and a professional portfolio.  ",
+        "coursePrerequisites": " COM 300 with a C or better; COMSTRAT 310; COMSTRAT 312 or 380; admitted to a major in the College of Communication; junior standing.",
+        "instructors": [
+          {
+            "firstName": "Justin",
+            "lastName": "Barnes",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

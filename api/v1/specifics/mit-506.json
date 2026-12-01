@@ -1,23 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:39:03.743990+00:00",
+  "generatedAt": "2026-12-01T14:15:31.779518+00:00",
   "course": "mit-506",
   "subject": "MIT",
   "courseNumber": 506,
   "courseName": "Integrating Technology into Classroom Teaching",
   "offerings": [
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Spokane",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Vancouver",
       "term": "Spring 2027"
@@ -25,14 +13,14 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Summer/2026/MIT/506/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Spring/2027/MIT/506/1/false/true",
       "response": {
         "courseDescription": "<b>506 Integrating Technology into Classroom Teaching</b>  Exploration of technology use in schools, production techniques, instructional methods, and integration of technology into grade-level curriculum based on current technology standards.  ",
         "coursePrerequisites": " Admission to MIT Program.",
         "instructors": [
           {
-            "firstName": "Don",
-            "lastName": "McMahon",
+            "firstName": "Brigham",
+            "lastName": "Williams",
             "isPrimary": true,
             "tchEffort": 100
           }

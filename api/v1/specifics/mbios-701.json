@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:31:27.545070+00:00",
+  "generatedAt": "2026-12-01T14:08:55.446601+00:00",
   "course": "mbios-701",
   "subject": "MBIOS",
   "courseNumber": 701,
   "courseName": "Master's Independent Capstone Project and /or Examination",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Pullman",
       "term": "Fall 2026"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/MBioS/701/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/MBioS/701/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/MBioS/701/1/false/true",
+      "response": {
+        "courseDescription": "<b>701 Master's Independent Capstone Project and /or Examination</b> May be repeated for credit. Capstone project or final examination for professional master's degree under the Graduate School. The credits will include a balloted evaluation of the student's completion of the program's capstone/examination requirements by the program's graduate faculty. Students must have graduate degree-seeking status and obtain approval from their major advisor/committee chair before enrolling for 701 credit.  S, U grading. ",
+        "coursePrerequisites": "",
+        "instructors": []
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:40:09.853067+00:00",
+  "generatedAt": "2026-12-01T14:16:33.362247+00:00",
   "course": "mktg-495",
   "subject": "MKTG",
   "courseNumber": 495,
@@ -8,7 +8,7 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -26,8 +26,8 @@
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Mktg/495/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Mktg/495/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Mktg/495/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Mktg/495/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false

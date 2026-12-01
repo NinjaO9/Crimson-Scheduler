@@ -1,12 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:36:57.190586+00:00",
+  "generatedAt": "2026-12-01T14:13:30.767916+00:00",
   "course": "mgtop-340",
   "subject": "MGTOP",
   "courseNumber": 340,
   "courseName": "Operations Management",
   "offerings": [
     {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Global",
       "term": "Fall 2026"
     },
@@ -16,7 +20,7 @@
     },
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -25,10 +29,6 @@
     {
       "campus": "Pullman",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
     },
     {
       "campus": "Tri-Cities",
@@ -43,12 +43,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Fall/2026/MgtOp/340/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Fall/2026/MgtOp/340/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/MgtOp/340/1/false/true",
+      "response": {
+        "courseDescription": "<b>340 Operations Management</b>  Management of operations, emphasizing production planning, inventory control, scheduling, forecasting, quality management, supply chain management, and facility layout and location.  ",
+        "coursePrerequisites": " B A 204, 205, and 206, or B A 212, or concurrent enrollment; MGTOP 215, STAT 212, STAT 360, or STAT 370; MATH 202, 140, 171, 172, 182, or 220; junior standing.",
+        "instructors": [
+          {
+            "firstName": "Chuck",
+            "lastName": "Munson",
+            "isPrimary": true,
+            "tchEffort": 50
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

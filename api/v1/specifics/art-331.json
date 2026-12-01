@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:06:51.017947+00:00",
+  "generatedAt": "2026-12-01T12:49:43.055429+00:00",
   "course": "art-331",
   "subject": "ART",
   "courseNumber": 331,
   "courseName": "Art, Science, and Technology",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Tri-Cities",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/ART/331/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/ART/331/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Tri-Cities/Spring/2027/ART/331/1/false/true",
+      "response": {
+        "courseDescription": "<b>331 Art, Science, and Technology</b>  Survey of art's relationship to science and technology from Renaissance to present day; emphasis on historical overview and cultural implications.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Peter",
+            "lastName": "Christenson",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

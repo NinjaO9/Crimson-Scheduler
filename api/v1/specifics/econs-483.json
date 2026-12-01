@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:47:41.531010+00:00",
+  "generatedAt": "2026-12-01T13:28:57.618805+00:00",
   "course": "econs-483",
   "subject": "ECONS",
   "courseNumber": 483,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>483 Special Topics: Study Abroad</b> May be repeated for credit.   ",
         "coursePrerequisites": "",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Joseph",
+            "lastName": "Cook",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

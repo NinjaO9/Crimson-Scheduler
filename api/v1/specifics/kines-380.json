@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:26:22.972144+00:00",
+  "generatedAt": "2026-12-01T14:04:31.073522+00:00",
   "course": "kines-380",
   "subject": "KINES",
   "courseNumber": 380,
@@ -8,7 +8,7 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -22,8 +22,8 @@
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Kines/380/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Kines/380/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Kines/380/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Kines/380/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false

@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:48:14.076281+00:00",
+  "generatedAt": "2026-12-01T14:23:20.368875+00:00",
   "course": "phil-360",
   "subject": "PHIL",
   "courseNumber": 360,
   "courseName": "Business Ethics",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Pullman",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Phil/360/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Phil/360/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/Phil/360/1/false/true",
+      "response": {
+        "courseDescription": "<b>360 Business Ethics</b>  The principles of ethics as applied to specific problems in business faced by individuals and corporate institutions.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Matt",
+            "lastName": "Stichter",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

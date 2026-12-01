@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T14:17:02.713274+00:00",
+  "course": "mktg-577",
+  "subject": "MKTG",
+  "courseNumber": 577,
+  "courseName": "Promotional Management",
+  "offerings": [
+    {
+      "campus": "Global",
+      "term": "Summer 2027"
+    }
+  ],
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Mktg/577/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Mktg/577/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+    }
+  ],
+  "available": false
+}

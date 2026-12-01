@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:25:05.293247+00:00",
+  "generatedAt": "2026-12-01T14:54:35.913321+00:00",
   "course": "spmgt-365",
   "subject": "SPMGT",
   "courseNumber": 365,
   "courseName": "Ethics and Moral Reasoning in Sport",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Pullman",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/SpMgt/365/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/SpMgt/365/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/SpMgt/365/1/false/true",
+      "response": {
+        "courseDescription": "<b>365 [M] Ethics and Moral Reasoning in Sport</b>  Understanding and application of ethical theory and principles of moral reasoning to the analysis of issues and dilemmas in sport.  ",
+        "coursePrerequisites": "  Admitted to the major or minor in Sport Management.",
+        "instructors": [
+          {
+            "firstName": "Pete",
+            "lastName": "Van Mullem",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

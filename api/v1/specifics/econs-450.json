@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:47:11.293755+00:00",
+  "generatedAt": "2026-12-01T13:28:28.730442+00:00",
   "course": "econs-450",
   "subject": "ECONS",
   "courseNumber": 450,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>450 [M] Advanced Farm and Ranch Management</b>  Business and financial principles applied to organization and operation of farms and ranches.  ",
         "coursePrerequisites": " ECONS 101 or 198; ECONS 350.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Jacob",
+            "lastName": "Gifford",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

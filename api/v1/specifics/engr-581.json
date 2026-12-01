@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T13:37:56.948104+00:00",
+  "course": "engr-581",
+  "subject": "ENGR",
+  "courseNumber": 581,
+  "courseName": "Graduate Research Methods",
+  "offerings": [
+    {
+      "campus": "Pullman",
+      "term": "Spring 2027"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/Engr/581/1/false/true",
+      "response": {
+        "courseDescription": "<b>581 Graduate Research Methods</b>  Responsible conduct of research and other topics required to be successful in the Engineering graduate program.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Haluk",
+            "lastName": "Beyenal",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "available": true
+}

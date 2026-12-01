@@ -1,13 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:50:00.948242+00:00",
+  "generatedAt": "2026-12-01T13:31:01.959447+00:00",
   "course": "ed-psych-597",
   "subject": "ED_PSYCH",
   "courseNumber": 597,
   "courseName": "Educational Psychology Internship",
   "offerings": [
     {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Pullman",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Spokane",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Tri-Cities",
       "term": "Spring 2027"
     },
     {
@@ -17,7 +29,7 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/EdPsy/597/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/EdPsy/597/1/false/true",
       "response": {
         "courseDescription": "<b>597 Educational Psychology Internship</b>  Development and application of structured strategies of investigative research for professional presentations and publications; capstone course for the Applied Educational Research Methods Certificate.  ",
         "coursePrerequisites": "",

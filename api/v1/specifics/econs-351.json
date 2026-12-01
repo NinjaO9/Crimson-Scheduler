@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:45:54.432449+00:00",
+  "generatedAt": "2026-12-01T13:27:30.443873+00:00",
   "course": "econs-351",
   "subject": "ECONS",
   "courseNumber": 351,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>351 Introduction to Food and Agricultural Markets</b>  Introduction to futures and options; selected topics related to markets for and the marketing of food and agricultural products.  ",
         "coursePrerequisites": " ECONS 101 or 198.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Eric",
+            "lastName": "Jessup",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:28:52.203528+00:00",
+  "generatedAt": "2026-12-01T14:58:03.689874+00:00",
   "course": "vit-enol-340",
   "subject": "VIT_ENOL",
   "courseNumber": 340,
@@ -19,10 +19,16 @@
         "coursePrerequisites": " VIT ENOL 322.",
         "instructors": [
           {
+            "firstName": "Robert",
+            "lastName": "Coleman",
+            "isPrimary": true,
+            "tchEffort": 40
+          },
+          {
             "firstName": "Tom",
             "lastName": "Collins",
             "isPrimary": true,
-            "tchEffort": 100
+            "tchEffort": 60
           }
         ]
       }

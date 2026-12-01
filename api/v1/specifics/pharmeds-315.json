@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T14:22:45.286405+00:00",
+  "course": "pharmeds-315",
+  "subject": "PHARMEDS",
+  "courseNumber": 315,
+  "courseName": "Biomedical Literature: Communicating Science",
+  "offerings": [
+    {
+      "campus": "Spokane",
+      "term": "Spring 2027"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Spokane/Spring/2027/PHRMD/315/1/false/true",
+      "response": {
+        "courseDescription": "<b>315 Biomedical Literature: Communicating Science</b>  Review and discussion of recent biomedical literature emphasizing oral presentations.  ",
+        "coursePrerequisites": " Admitted to the Pharmaceutical and Medical Sciences BS program.",
+        "instructors": [
+          {
+            "firstName": "Kolter",
+            "lastName": "Grigsby",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "available": true
+}

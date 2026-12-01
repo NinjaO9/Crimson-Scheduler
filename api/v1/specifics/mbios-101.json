@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:29:04.580132+00:00",
+  "generatedAt": "2026-12-01T14:06:54.345075+00:00",
   "course": "mbios-101",
   "subject": "MBIOS",
   "courseNumber": 101,
   "courseName": "Introductory Microbiology",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -23,12 +19,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/MBioS/101/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/MBioS/101/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/MBioS/101/1/false/true",
+      "response": {
+        "courseDescription": "<b>101 Introductory Microbiology</b>  Microbiology for the informed citizen as it impacts humans and their environment. Not for students needing BIOLOGY 106 and 107.  ",
+        "coursePrerequisites": " Not intended for majors in the School of Molecular Biosciences.",
+        "instructors": [
+          {
+            "firstName": "Andrea",
+            "lastName": "Rediske",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

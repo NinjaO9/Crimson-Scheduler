@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:24:18.270768+00:00",
+  "generatedAt": "2026-12-01T14:54:05.308925+00:00",
   "course": "spec-ed-522",
   "subject": "SPEC_ED",
   "courseNumber": 522,
   "courseName": "Topics in Special Education",
   "offerings": [
+    {
+      "campus": "Global",
+      "term": "Spring 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -13,22 +17,14 @@
     {
       "campus": "Pullman",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Sp%20Ed/522/1/false/true",
-      "response": {
-        "courseDescription": "<b>522 Topics in Special Education</b> May be repeated for credit; cumulative maximum 8 hours. Recent research developments, issues and/or applications in selected areas of special education.  ",
-        "coursePrerequisites": "",
-        "instructors": []
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Spring/2027/Sp%20Ed/522/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Spring/2027/Sp%20Ed/522/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

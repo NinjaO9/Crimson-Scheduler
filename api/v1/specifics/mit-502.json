@@ -1,23 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:39:03.034554+00:00",
+  "generatedAt": "2026-12-01T14:15:31.325935+00:00",
   "course": "mit-502",
   "subject": "MIT",
   "courseNumber": 502,
   "courseName": "Assessment for Teaching and Learning",
   "offerings": [
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Spokane",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Vancouver",
       "term": "Fall 2026"
@@ -25,14 +13,14 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Summer/2026/MIT/502/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Fall/2026/MIT/502/1/false/true",
       "response": {
         "courseDescription": "<b>502 Assessment for Teaching and Learning</b>  Instruction in sound assessment practices for preservice and in-service graduate students.  ",
         "coursePrerequisites": " Admission to MIT Program.",
         "instructors": [
           {
-            "firstName": "Rena",
-            "lastName": "Mincks",
+            "firstName": "Charlene",
+            "lastName": "Shea",
             "isPrimary": true,
             "tchEffort": 100
           }

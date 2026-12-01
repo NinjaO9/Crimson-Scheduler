@@ -1,23 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:39:07.132358+00:00",
+  "generatedAt": "2026-12-01T14:15:34.035676+00:00",
   "course": "mit-551",
   "subject": "MIT",
   "courseNumber": 551,
   "courseName": "Literacy within the Disciplines",
   "offerings": [
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Spokane",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Vancouver",
       "term": "Fall 2026"
@@ -25,14 +13,14 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Summer/2026/MIT/551/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Fall/2026/MIT/551/1/false/true",
       "response": {
         "courseDescription": "<b>551 Literacy within the Disciplines</b>  Explores literacy research and practices that enhance the learning of various disciplines taught in K-12 settings.  (Crosslisted course offered as TCH LRN 528, MIT 551.) Credit not allowed for students who have earned credit for TCH LRN 428.  ",
         "coursePrerequisites": "",
         "instructors": [
           {
-            "firstName": "Hannah",
-            "lastName": "Nelson",
+            "firstName": "Andrew",
+            "lastName": "Hillen",
             "isPrimary": true,
             "tchEffort": 100
           }

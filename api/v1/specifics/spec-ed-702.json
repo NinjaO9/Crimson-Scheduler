@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:24:34.720602+00:00",
+  "generatedAt": "2026-12-01T14:54:35.028740+00:00",
   "course": "spec-ed-702",
   "subject": "SPEC_ED",
   "courseNumber": 702,
   "courseName": "Master's Special Problems, Directed Study, and/or Examination",
   "offerings": [
+    {
+      "campus": "Global",
+      "term": "Spring 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -13,22 +17,14 @@
     {
       "campus": "Pullman",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Sp%20Ed/702/1/false/true",
-      "response": {
-        "courseDescription": "<b>702 Master's Special Problems, Directed Study, and/or Examination</b> May be repeated for credit. Independent research in special problems, directed study, and/or examination credit for students in a non-thesis master's degree program.  Students must have graduate degree-seeking status and should check with their major advisor/committee chair before enrolling for 702 credit.  S, U grading. ",
-        "coursePrerequisites": " Admission to Special Education graduate program.",
-        "instructors": []
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Spring/2027/Sp%20Ed/702/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Spring/2027/Sp%20Ed/702/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

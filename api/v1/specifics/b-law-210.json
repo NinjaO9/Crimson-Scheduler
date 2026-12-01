@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:10:22.365486+00:00",
+  "generatedAt": "2026-12-01T12:52:59.020334+00:00",
   "course": "b-law-210",
   "subject": "B_LAW",
   "courseNumber": 210,
@@ -20,7 +20,7 @@
     },
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -49,7 +49,14 @@
       "response": {
         "courseDescription": "<b>210 Law and the Legal Environment of Business</b>  Fundamentals of business law; the legal system, legal reasoning, public, commercial, managerial and property law, and government regulation.  ",
         "coursePrerequisites": "",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Christopher",
+            "lastName": "Lebens",
+            "isPrimary": true,
+            "tchEffort": 50
+          }
+        ]
       }
     }
   ],

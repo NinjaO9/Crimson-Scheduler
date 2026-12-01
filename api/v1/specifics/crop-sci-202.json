@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:33:01.340579+00:00",
+  "generatedAt": "2026-12-01T13:15:41.960573+00:00",
   "course": "crop-sci-202",
   "subject": "CROP_SCI",
   "courseNumber": 202,
@@ -21,7 +21,14 @@
       "response": {
         "courseDescription": "<b>202 Crop Growth and Development</b>  Morphology, anatomy, growth and development of agronomic and horticultural crops. (Crosslisted course offered as HORT 202, CROP SCI 202.)  ",
         "coursePrerequisites": " HORT/ CROP SCI 102.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Cameron",
+            "lastName": "Peace",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

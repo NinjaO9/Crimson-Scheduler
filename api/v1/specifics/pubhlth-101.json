@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:02:10.570313+00:00",
+  "generatedAt": "2026-12-01T14:35:57.252334+00:00",
   "course": "pubhlth-101",
   "subject": "PUBHLTH",
   "courseNumber": 101,
   "courseName": "Introduction to Public Health",
   "offerings": [
+    {
+      "campus": "Global",
+      "term": "Summer 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,23 +23,12 @@
       "term": "Fall 2026"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/PUBHL/101/1/false/true",
-      "response": {
-        "courseDescription": "<b>101 Introduction to Public Health</b>  History and philosophy of public health as well as its core values, concepts and functions across the globe and in societies.  ",
-        "coursePrerequisites": "",
-        "instructors": [
-          {
-            "firstName": "Cole",
-            "lastName": "Allick",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/PUBHL/101/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/PUBHL/101/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

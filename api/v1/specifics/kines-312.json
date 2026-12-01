@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:25:52.565629+00:00",
+  "generatedAt": "2026-12-01T14:03:58.346255+00:00",
   "course": "kines-312",
   "subject": "KINES",
   "courseNumber": 312,
   "courseName": "Research in Kinesiology",
   "offerings": [
+    {
+      "campus": "Global",
+      "term": "Summer 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -15,23 +19,12 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Kines/312/1/false/true",
-      "response": {
-        "courseDescription": "<b>312 [M] Research in Kinesiology</b>  Key research methods used in Kinesiology with an emphasis on reading, evaluating and applying research evidence.  ",
-        "coursePrerequisites": " PSYCH 311 with a C or better, STAT 212 with a C or better, or STAT 401 with a C or better; admitted to the major in Kinesiology.",
-        "instructors": [
-          {
-            "firstName": "Zhong",
-            "lastName": "Wang",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Kines/312/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Kines/312/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

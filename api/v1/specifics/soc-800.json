@@ -1,26 +1,91 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:14:49.898558+00:00",
+  "generatedAt": "2026-12-01T14:44:52.581406+00:00",
   "course": "soc-800",
   "subject": "SOC",
   "courseNumber": 800,
   "courseName": "Doctoral Research, Dissertation, and/or Examination",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
+      "campus": "Pullman",
+      "term": "Fall 2026"
     },
     {
       "campus": "Pullman",
-      "term": "Fall 2026"
+      "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Soc/800/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Soc/800/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Soc/800/1/false/true",
+      "response": {
+        "courseDescription": "<b>800 Doctoral Research, Dissertation, and/or Examination</b> May be repeated for credit. Independent research and advanced study for students working on their doctoral research, dissertation and/or final examination. Students must have graduate degree-seeking status and should check with their major advisor/committee chair before enrolling for 800 credit.  S, U grading. ",
+        "coursePrerequisites": "  Admitted to the Sociology PhD program.",
+        "instructors": [
+          {
+            "firstName": "Christine",
+            "lastName": "Horne",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Dylan",
+            "lastName": "Bugden",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Erik",
+            "lastName": "Johnson",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Jennifer",
+            "lastName": "Schwartz",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Jennifer",
+            "lastName": "Sherman",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Julie",
+            "lastName": "Kmec",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Justin",
+            "lastName": "Denney",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Mariana",
+            "lastName": "Amorim",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Monica",
+            "lastName": "Johnson",
+            "isPrimary": true,
+            "tchEffort": 100
+          },
+          {
+            "firstName": "Thomas",
+            "lastName": "Rotolo",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:50:00.343604+00:00",
+  "generatedAt": "2026-12-01T13:31:01.345477+00:00",
   "course": "ed-psych-573",
   "subject": "ED_PSYCH",
   "courseNumber": 573,
   "courseName": "Motivation Theories",
   "offerings": [
+    {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Spring 2027"
@@ -13,11 +17,19 @@
     {
       "campus": "Spokane",
       "term": "Spring 2027"
+    },
+    {
+      "campus": "Tri-Cities",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Vancouver",
+      "term": "Spring 2027"
     }
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/EdPsy/573/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/EdPsy/573/1/false/true",
       "response": {
         "courseDescription": "<b>573 Motivation Theories</b>  Antecedents, consequences, and processes of motivated behavior examined from theoretical, empirical, and applied perspectives. (Crosslisted course offered as ED PSYCH 573, KINES 514.)  ",
         "coursePrerequisites": "",

@@ -1,26 +1,49 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:37:24.763672+00:00",
+  "generatedAt": "2026-12-01T13:19:26.862251+00:00",
   "course": "e-e-492",
   "subject": "E_E",
   "courseNumber": 492,
   "courseName": "Renewable Energy Sources",
   "offerings": [
     {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Global",
       "term": "Fall 2026"
+    },
+    {
+      "campus": "Global",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Pullman",
+      "term": "Spring 2027"
     },
     {
       "campus": "Tri-Cities",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Fall/2026/E%20E/492/2/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Fall/2026/E%20E/492/2/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/E%20E/492/1/false/true",
+      "response": {
+        "courseDescription": "<b>492 Renewable Energy Sources</b>  Design of electrical generation plants using wind, solar and other renewable energy sources including technical, environmental and economic aspects.  ",
+        "coursePrerequisites": " E E 361 with a C or better or concurrent enrollment; admitted to a major or minor in EECS.",
+        "instructors": [
+          {
+            "firstName": "Wei",
+            "lastName": "Du",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

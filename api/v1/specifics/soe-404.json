@@ -1,33 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:16:40.628116+00:00",
+  "generatedAt": "2026-12-01T14:46:51.641458+00:00",
   "course": "soe-404",
   "subject": "SOE",
   "courseNumber": 404,
   "courseName": "The Ecosystem",
   "offerings": [
     {
+      "campus": "Global",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Pullman",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Vancouver",
       "term": "Spring 2027"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Spring/2027/SOE/404/1/false/true",
-      "response": {
-        "courseDescription": "<b>404 [M] The Ecosystem</b>  Ecosystem organization and processes; theory and applications to contemporary environmental problems.  ",
-        "coursePrerequisites": " SOE 110; BIOLOGY 106; BIOLOGY 372 or SOE 300, or concurrent enrollment in either; junior standing.",
-        "instructors": [
-          {
-            "firstName": "Marc",
-            "lastName": "Kramer",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Spring/2027/SOE/404/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Spring/2027/SOE/404/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

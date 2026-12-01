@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:30:19.826236+00:00",
+  "generatedAt": "2026-12-01T14:08:07.347867+00:00",
   "course": "mbios-360",
   "subject": "MBIOS",
   "courseNumber": 360,
   "courseName": "Cell and Molecular Laboratory",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,12 +15,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/MBioS/360/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/MBioS/360/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/MBioS/360/2/false/true",
+      "response": {
+        "courseDescription": "<b>360 [M] Cell and Molecular Laboratory</b>  Laboratory methods in cell biology, genetics and molecular biology.  ",
+        "coursePrerequisites": " MBIOS 301; MBIOS 303 or concurrent enrollment.",
+        "instructors": [
+          {
+            "firstName": "Shane",
+            "lastName": "Thomas",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:00:06.671206+00:00",
+  "generatedAt": "2026-12-01T13:40:58.067942+00:00",
   "course": "fs-201",
   "subject": "FS",
   "courseNumber": 201,
   "courseName": "Science on Your Plate",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,12 +15,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/FS/201/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/FS/201/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/FS/201/1/false/true",
+      "response": {
+        "courseDescription": "<b>201 Science on Your Plate</b>  Overview of the basic science behind foods; explores the discoveries, inventions, myths, and misconceptions related to foods; examines the evolution of foods and government regulations for conventional and organic foods. Cooperative: Open to UI degree-seeking students. ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Adam",
+            "lastName": "Quinn",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

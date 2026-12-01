@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:46:24.936592+00:00",
+  "generatedAt": "2026-12-01T13:27:45.108728+00:00",
   "course": "econs-420",
   "subject": "ECONS",
   "courseNumber": 420,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>420 Monetary and Financial Economics and Policy</b>  Modeling dynamic decisions; derivatives, bond tranches, and swaps; financial crises, bubble mania, and wildcat banking; helicopter money and real effects of money; instability of financial markets; regulating banks.  ",
         "coursePrerequisites": " ECONS 301; ECONS 302.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Mark",
+            "lastName": "Gibson",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

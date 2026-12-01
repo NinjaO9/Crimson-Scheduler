@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:20:31.395232+00:00",
+  "generatedAt": "2026-12-01T14:50:13.607130+00:00",
   "course": "spanish-308",
   "subject": "SPANISH",
   "courseNumber": 308,
   "courseName": "Intermediate Grammar and Writing",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Spring 2027"
@@ -19,12 +15,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Span/308/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Span/308/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/Span/308/1/false/true",
+      "response": {
+        "courseDescription": "<b>308 Intermediate Grammar and Writing</b>  Writing practice in the language and active review of grammar. Not open to native speakers except with permission.  ",
+        "coursePrerequisites": " SPANISH 204 with a C or better, SPANISH 208 with a C or better, or WSU language placement exam score of 5 or higher.",
+        "instructors": [
+          {
+            "firstName": "Etna",
+            "lastName": "Avalos Molina",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

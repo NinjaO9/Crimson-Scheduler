@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:12:16.402746+00:00",
+  "generatedAt": "2026-12-01T13:51:11.491213+00:00",
   "course": "history-101",
   "subject": "HISTORY",
   "courseNumber": 101,
   "courseName": "Ancient, Medieval, and Early Modern Europe",
   "offerings": [
+    {
+      "campus": "Global",
+      "term": "Summer 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,23 +23,12 @@
       "term": "Fall 2026"
     }
   ],
-  "sources": [
+  "sources": [],
+  "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Hist/101/1/false/true",
-      "response": {
-        "courseDescription": "<b>101 Ancient, Medieval, and Early Modern Europe</b>  Survey of ancient Greece, Rome, the Middle Ages and the Renaissance and Reformation within the Mediterranean, Near East, and Europe.  ",
-        "coursePrerequisites": "",
-        "instructors": [
-          {
-            "firstName": "Nikolaus",
-            "lastName": "Overtoom",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
-      }
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Hist/101/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Hist/101/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
-  "errors": [],
-  "available": true
+  "available": false
 }

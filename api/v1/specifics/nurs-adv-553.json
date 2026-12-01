@@ -1,50 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:46:25.084208+00:00",
+  "generatedAt": "2026-12-01T14:22:25.889383+00:00",
   "course": "nurs-adv-553",
   "subject": "NURS_ADV",
   "courseNumber": 553,
   "courseName": "Organizational Systems and Leadership II",
   "offerings": [
     {
-      "campus": "Spokane",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Tri-Cities",
       "term": "Fall 2026"
     },
     {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Vancouver",
       "term": "Fall 2026"
-    },
-    {
-      "campus": "Vancouver",
-      "term": "Summer 2026"
     }
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Spokane/Summer/2026/NURAD/553/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Tri-Cities/Fall/2026/NURAD/553/1/false/true",
       "response": {
         "courseDescription": "<b>553 Organizational Systems and Leadership II</b>  Integration of principal dimensions of healthcare policy evaluation, and quality improvement in a constantly changing health care environment.  ",
         "coursePrerequisites": " NURS ADV 576 or concurrent enrollment.",
         "instructors": [
           {
-            "firstName": "James",
-            "lastName": "Reedy",
+            "firstName": "Anita",
+            "lastName": "Smith",
             "isPrimary": true,
-            "tchEffort": 50
-          },
-          {
-            "firstName": "Ryan",
-            "lastName": "Hunt",
-            "isPrimary": true,
-            "tchEffort": 50
+            "tchEffort": 100
           }
         ]
       }

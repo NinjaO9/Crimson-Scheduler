@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:20:26.170186+00:00",
+  "generatedAt": "2026-12-01T13:02:20.949224+00:00",
   "course": "com-321",
   "subject": "COM",
   "courseNumber": 321,
   "courseName": "Intercultural Communication",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Pullman",
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Com/321/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Com/321/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/Com/321/1/false/true",
+      "response": {
+        "courseDescription": "<b>321 Intercultural Communication</b>  Culture and cultural differences, race and ethnicity, stereotypes, and intercultural communication in contexts.  ",
+        "coursePrerequisites": " Admitted to any major.",
+        "instructors": [
+          {
+            "firstName": "Gabriella",
+            "lastName": "Bedoyan",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

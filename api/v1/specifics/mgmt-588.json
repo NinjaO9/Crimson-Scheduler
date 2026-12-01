@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01T14:13:00.874885+00:00",
+  "course": "mgmt-588",
+  "subject": "MGMT",
+  "courseNumber": 588,
+  "courseName": "Management of Innovation",
+  "offerings": [
+    {
+      "campus": "Global",
+      "term": "Summer 2027"
+    }
+  ],
+  "sources": [],
+  "errors": [
+    {
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/MGMT/588/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/MGMT/588/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+    }
+  ],
+  "available": false
+}

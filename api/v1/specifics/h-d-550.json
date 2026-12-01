@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:10:41.756010+00:00",
+  "generatedAt": "2026-12-01T13:49:27.904185+00:00",
   "course": "h-d-550",
   "subject": "H_D",
   "courseNumber": 550,
@@ -8,6 +8,14 @@
   "offerings": [
     {
       "campus": "Pullman",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Spokane",
+      "term": "Spring 2027"
+    },
+    {
+      "campus": "Vancouver",
       "term": "Spring 2027"
     }
   ],
@@ -17,7 +25,14 @@
       "response": {
         "courseDescription": "<b>550 Seminar on Family Relationships</b>  Survey of family studies topics and issues examined from a research point of view.  ",
         "coursePrerequisites": "",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Michael",
+            "lastName": "Cleveland",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:49:59.442126+00:00",
+  "generatedAt": "2026-12-01T13:31:00.528858+00:00",
   "course": "ed-psych-508",
   "subject": "ED_PSYCH",
   "courseNumber": 508,
   "courseName": "Educational Statistics",
   "offerings": [
+    {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -15,8 +19,16 @@
       "term": "Spring 2027"
     },
     {
+      "campus": "Spokane",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Tri-Cities",
       "term": "Fall 2026"
+    },
+    {
+      "campus": "Tri-Cities",
+      "term": "Spring 2027"
     },
     {
       "campus": "Vancouver",
@@ -29,14 +41,14 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/EdPsy/508/2/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/EdPsy/508/1/false/true",
       "response": {
         "courseDescription": "<b>508 Educational Statistics</b>  Introductory course for graduate students in applied statistics for the behavioral sciences. Recommended preparation: ED PSYCH 505. Cooperative: Open to UI degree-seeking students. ",
         "coursePrerequisites": "",
         "instructors": [
           {
-            "firstName": "Chad",
-            "lastName": "Gotch",
+            "firstName": "Robert",
+            "lastName": "Danielson",
             "isPrimary": true,
             "tchEffort": 100
           }

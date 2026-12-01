@@ -1,12 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:12:46.266208+00:00",
+  "generatedAt": "2026-12-01T13:51:25.999057+00:00",
   "course": "history-105",
   "subject": "HISTORY",
   "courseNumber": 105,
   "courseName": "The Roots of Contemporary Issues",
   "offerings": [
     {
+      "campus": "Everett",
+      "term": "Spring 2027"
+    },
+    {
       "campus": "Global",
       "term": "Fall 2026"
     },
@@ -16,7 +20,7 @@
     },
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -41,18 +45,25 @@
     {
       "campus": "Vancouver",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Vancouver",
-      "term": "Summer 2026"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Fall/2026/Hist/105/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Fall/2026/Hist/105/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Spring/2027/Hist/105/5/false/true",
+      "response": {
+        "courseDescription": "<b>105 The Roots of Contemporary Issues</b>  Foundational first-year course that explores the deep historical roots of global contemporary issues relevant to students' lives in the 21st century.  Credit not granted for both HISTORY 105 and 305.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Derek",
+            "lastName": "Nelson",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:47:10.842802+00:00",
+  "generatedAt": "2026-12-01T13:28:28.604530+00:00",
   "course": "econs-431",
   "subject": "ECONS",
   "courseNumber": 431,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>431 Computational Economics</b>  Computational tools for solving a broad range of microeconomic and macroeconomic models from partial and general equilibrium models to dynamic models, growth modeling, neural nets, and portfolio models.  ",
         "coursePrerequisites": " ECONS 301.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Jonathan",
+            "lastName": "Yoder",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

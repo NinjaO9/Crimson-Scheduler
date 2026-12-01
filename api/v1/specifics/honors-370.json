@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:21:40.714296+00:00",
+  "generatedAt": "2026-12-01T13:59:41.870820+00:00",
   "course": "honors-370",
   "subject": "HONORS",
   "courseNumber": 370,
@@ -8,7 +8,7 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -17,17 +17,13 @@
     {
       "campus": "Pullman",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
     }
   ],
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/U%20H/370/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/U%20H/370/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/U%20H/370/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/U%20H/370/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false

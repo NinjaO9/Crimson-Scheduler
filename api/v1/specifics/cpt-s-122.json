@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:27:08.007869+00:00",
+  "generatedAt": "2026-12-01T13:09:13.870844+00:00",
   "course": "cpt-s-122",
   "subject": "CPT_S",
   "courseNumber": 122,
   "courseName": "Data Structures C/C++",
   "offerings": [
-    {
-      "campus": "Everett",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,21 +15,13 @@
       "term": "Spring 2027"
     },
     {
-      "campus": "Pullman",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Tri-Cities",
       "term": "Spring 2027"
-    },
-    {
-      "campus": "Tri-Cities",
-      "term": "Summer 2026"
     }
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Summer/2026/Cpt%20S/122/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/Cpt%20S/122/1/false/true",
       "response": {
         "courseDescription": "<b>122 Data Structures C/C++</b>  Advanced programming techniques: data structures, recursion, sorting and searching, and basics of algorithm analysis taught in C/C++ programming language.  ",
         "coursePrerequisites": " CPT S 121 with a C or better.",

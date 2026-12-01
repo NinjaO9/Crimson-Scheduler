@@ -1,14 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:35:25.376196+00:00",
+  "generatedAt": "2026-12-01T14:12:01.834762+00:00",
   "course": "mgmt-415",
   "subject": "MGMT",
   "courseNumber": 415,
   "courseName": "Managerial Effectiveness Through Diversity",
   "offerings": [
     {
+      "campus": "Everett",
+      "term": "Summer 2027"
+    },
+    {
       "campus": "Global",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     },
     {
       "campus": "Pullman",
@@ -23,12 +27,16 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/MGMT/415/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/MGMT/415/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Everett/Summer/2027/MGMT/415/1/false/true",
+      "response": {
+        "courseDescription": "<b>415 Managerial Effectiveness Through Diversity</b>  Current trends and issues regarding workplace diversity, equity, and inclusion; effective management of individual differences and similarities and diversity-related dynamics to maximize the benefits of an increasingly diverse and global workforce.  ",
+        "coursePrerequisites": " B A 201, 202, and 203, or B A 211, or MGMT 301; admitted to a major or minor in the College of Business or Personnel Psychology & Human Resource Management option; junior standing.",
+        "instructors": []
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

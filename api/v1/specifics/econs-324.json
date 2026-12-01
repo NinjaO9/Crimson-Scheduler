@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T03:44:39.046257+00:00",
+  "generatedAt": "2026-12-01T13:26:18.059607+00:00",
   "course": "econs-324",
   "subject": "ECONS",
   "courseNumber": 324,
@@ -17,7 +17,14 @@
       "response": {
         "courseDescription": "<b>324 [M] The Economics of Health Care</b>  Theoretical and practical study of healthcare markets; implications of health policy; optimal delivery of medical care. Cooperative: Open to UI degree-seeking students. ",
         "coursePrerequisites": " ECONS 101 or 198.",
-        "instructors": []
+        "instructors": [
+          {
+            "firstName": "Patrick",
+            "lastName": "Carlin",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
       }
     }
   ],

@@ -1,15 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T02:57:42.132192+00:00",
+  "generatedAt": "2026-12-01T12:43:00.234596+00:00",
   "course": "amdt-490",
   "subject": "AMDT",
   "courseNumber": 490,
   "courseName": "Cooperative Education Internship",
   "offerings": [
-    {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
     {
       "campus": "Pullman",
       "term": "Fall 2026"
@@ -19,12 +15,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/AMT/490/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/AMT/490/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/AMT/490/1/false/true",
+      "response": {
+        "courseDescription": "<b>490 Cooperative Education Internship</b> May be repeated for credit; cumulative maximum 12 hours. Experience with business, industry or government unit.  ",
+        "coursePrerequisites": " AMDT 488.",
+        "instructors": [
+          {
+            "firstName": "Yini",
+            "lastName": "Chen",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

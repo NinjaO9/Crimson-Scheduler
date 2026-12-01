@@ -1,26 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:54:22.204601+00:00",
+  "generatedAt": "2026-12-01T14:28:39.428522+00:00",
   "course": "psych-110",
   "subject": "PSYCH",
   "courseNumber": 110,
   "courseName": "Introduction to Addiction Studies",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Vancouver",
       "term": "Fall 2026"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Psych/110/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Psych/110/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Vancouver/Fall/2026/Psych/110/1/false/true",
+      "response": {
+        "courseDescription": "<b>110 Introduction to Addiction Studies</b>  Analysis of cultural, societal, individual, and physiological factors underlying drug addiction.  ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Ben",
+            "lastName": "Ladd",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

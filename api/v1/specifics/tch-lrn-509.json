@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T05:26:55.289025+00:00",
+  "generatedAt": "2026-12-01T14:56:16.508800+00:00",
   "course": "tch-lrn-509",
   "subject": "TCH_LRN",
   "courseNumber": 509,
   "courseName": "Research in Curriculum and Assessment for Multilingual Education",
   "offerings": [
+    {
+      "campus": "Pullman",
+      "term": "Spring 2027"
+    },
     {
       "campus": "Spokane",
       "term": "Fall 2026"
@@ -13,18 +17,11 @@
   ],
   "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Spokane/Fall/2026/T%20%26%20L/509/1/false/true",
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Spring/2027/T%20%26%20L/509/1/false/true",
       "response": {
         "courseDescription": "<b>509 Research in Curriculum and Assessment for Multilingual Education</b>  Research in curriculum development for and assessment of language minority students. Recommended preparation: TCH LRN 510; TCH LRN 549.Â  ",
         "coursePrerequisites": "",
-        "instructors": [
-          {
-            "firstName": "Omran",
-            "lastName": "Akasha",
-            "isPrimary": true,
-            "tchEffort": 100
-          }
-        ]
+        "instructors": []
       }
     }
   ],

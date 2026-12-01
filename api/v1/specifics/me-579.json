@@ -1,16 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T04:32:23.037418+00:00",
+  "generatedAt": "2026-12-01T14:09:30.428960+00:00",
   "course": "me-579",
   "subject": "ME",
   "courseNumber": 579,
   "courseName": "Advanced Topics in Mechanical Engineering",
   "offerings": [
     {
-      "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
       "campus": "Pullman",
       "term": "Fall 2026"
     },
@@ -27,12 +23,23 @@
       "term": "Spring 2027"
     }
   ],
-  "sources": [],
-  "errors": [
+  "sources": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/M%20E/579/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/M%20E/579/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Pullman/Fall/2026/M%20E/579/1/false/true",
+      "response": {
+        "courseDescription": "<b>579 Advanced Topics in Mechanical Engineering</b> May be repeated for credit.  Cooperative: Open to UI degree-seeking students. ",
+        "coursePrerequisites": "",
+        "instructors": [
+          {
+            "firstName": "Satyajit",
+            "lastName": "Mojumder",
+            "isPrimary": true,
+            "tchEffort": 100
+          }
+        ]
+      }
     }
   ],
-  "available": false
+  "errors": [],
+  "available": true
 }

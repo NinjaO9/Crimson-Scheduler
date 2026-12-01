@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T02:53:50.193217+00:00",
+  "generatedAt": "2026-12-01T12:39:56.839132+00:00",
   "course": "acctg-438",
   "subject": "ACCTG",
   "courseNumber": 438,
@@ -8,18 +8,14 @@
   "offerings": [
     {
       "campus": "Global",
-      "term": "Summer 2026"
-    },
-    {
-      "campus": "Pullman",
-      "term": "Summer 2026"
+      "term": "Summer 2027"
     }
   ],
   "sources": [],
   "errors": [
     {
-      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2026/Acctg/438/1/false/true",
-      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2026/Acctg/438/1/false/true (Caused by ResponseError('too many 500 error responses'))"
+      "url": "https://schedules.wsu.edu/api/Data/GetSectionInfo/Global/Summer/2027/Acctg/438/1/false/true",
+      "error": "HTTPSConnectionPool(host='schedules.wsu.edu', port=443): Max retries exceeded with url: /api/Data/GetSectionInfo/Global/Summer/2027/Acctg/438/1/false/true (Caused by ResponseError('too many 500 error responses'))"
     }
   ],
   "available": false
