@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T00:19:41.079867+00:00",
+  "generatedAt": "2026-12-01T01:16:27.525337+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -635,10 +635,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
+                "taken": 37,
                 "total": 48,
-                "available": 13,
-                "label": "35/48"
+                "available": 11,
+                "label": "37/48"
               },
               "dates": {
                 "start": "Jan 11",
@@ -672,10 +672,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 55,
+                "taken": 54,
                 "total": 72,
-                "available": 17,
-                "label": "55/72"
+                "available": 18,
+                "label": "54/72"
               },
               "dates": {
                 "start": "Jan 11",
@@ -857,10 +857,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 24,
-                "available": 19,
-                "label": "5/24"
+                "available": 18,
+                "label": "6/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3407,10 +3407,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 48,
+                "taken": 50,
                 "total": 72,
-                "available": 24,
-                "label": "48/72"
+                "available": 22,
+                "label": "50/72"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3481,10 +3481,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 15,
+                "taken": 16,
                 "total": 24,
-                "available": 9,
-                "label": "15/24"
+                "available": 8,
+                "label": "16/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3518,10 +3518,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 24,
-                "available": 13,
-                "label": "11/24"
+                "available": 12,
+                "label": "12/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5422,6 +5422,59 @@
                 "total": 10,
                 "available": 9,
                 "label": "1/10"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "CRM_J",
+      "courses": [
+        {
+          "course": "Criminal Courts in America",
+          "subject": "CRM_J",
+          "subjectPrefix": "Crm J",
+          "courseNumber": 380,
+          "courseCode": "CRM_J 380",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "9695",
+              "sln": 9695,
+              "sectionNumber": 1,
+              "courseCode": "CRM_J 380",
+              "courseName": "Criminal Courts in America",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S RADCLIFFE",
+              "instructors": [
+                "S RADCLIFFE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7475,10 +7528,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 18,
+                "taken": 16,
                 "total": 72,
-                "available": 54,
-                "label": "18/72"
+                "available": 56,
+                "label": "16/72"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7523,10 +7576,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 36,
+                "taken": 35,
                 "total": 96,
-                "available": 60,
-                "label": "36/96"
+                "available": 61,
+                "label": "35/96"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7571,10 +7624,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 20,
+                "taken": 18,
                 "total": 48,
-                "available": 28,
-                "label": "20/48"
+                "available": 30,
+                "label": "18/48"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9174,6 +9227,52 @@
           ]
         },
         {
+          "course": "Introduction to Financial Management",
+          "subject": "FIN",
+          "subjectPrefix": "Fin",
+          "courseNumber": 325,
+          "courseCode": "FIN 325",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "10968",
+              "sln": 10968,
+              "sectionNumber": 1,
+              "courseCode": "FIN 325",
+              "courseName": "Introduction to Financial Management",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Feb 28"
+              }
+            }
+          ]
+        },
+        {
           "course": "Intermediate Financial Management",
           "subject": "FIN",
           "subjectPrefix": "Fin",
@@ -9445,6 +9544,59 @@
               "dates": {
                 "start": "Jan 11",
                 "end": "Apr 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "H_D",
+      "courses": [
+        {
+          "course": "Human Development Across the Lifespan",
+          "subject": "H_D",
+          "subjectPrefix": "H D",
+          "courseNumber": 101,
+          "courseCode": "H_D 101",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "8141",
+              "sln": 8141,
+              "sectionNumber": 1,
+              "courseCode": "H_D 101",
+              "courseName": "Human Development Across the Lifespan",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "R COOPER",
+              "instructors": [
+                "R COOPER"
+              ],
+              "ucore": "SSCI",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Mar 08",
+                "end": "May 02"
               }
             }
           ]
@@ -10991,10 +11143,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 27,
+                "taken": 28,
                 "total": 35,
-                "available": 8,
-                "label": "27/35"
+                "available": 7,
+                "label": "28/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15938,10 +16090,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 19,
+                "taken": 21,
                 "total": 30,
-                "available": 11,
-                "label": "19/30"
+                "available": 9,
+                "label": "21/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16435,10 +16587,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 19,
+                "taken": 21,
                 "total": 30,
-                "available": 11,
-                "label": "19/30"
+                "available": 9,
+                "label": "21/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16487,10 +16639,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 16,
+                "taken": 18,
                 "total": 30,
-                "available": 14,
-                "label": "16/30"
+                "available": 12,
+                "label": "18/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16535,10 +16687,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 2,
+                "taken": 4,
                 "total": 10,
-                "available": 8,
-                "label": "2/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16838,10 +16990,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 30,
                 "total": 30,
-                "available": 5,
-                "label": "25/30"
+                "available": 0,
+                "label": "30/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16890,10 +17042,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 15,
+                "taken": 17,
                 "total": 27,
-                "available": 12,
-                "label": "15/27"
+                "available": 10,
+                "label": "17/27"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16938,10 +17090,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 28,
                 "total": 28,
-                "available": 3,
-                "label": "25/28"
+                "available": 0,
+                "label": "28/28"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17034,10 +17186,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 30,
                 "total": 30,
-                "available": 5,
-                "label": "25/30"
+                "available": 0,
+                "label": "30/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17119,10 +17271,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 10,
-                "available": 4,
-                "label": "6/10"
+                "available": 3,
+                "label": "7/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17156,10 +17308,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 6,
+                "taken": 8,
                 "total": 10,
-                "available": 4,
-                "label": "6/10"
+                "available": 2,
+                "label": "8/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17193,10 +17345,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 10,
-                "available": 7,
-                "label": "3/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17241,10 +17393,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 19,
+                "taken": 24,
                 "total": 30,
-                "available": 11,
-                "label": "19/30"
+                "available": 6,
+                "label": "24/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17326,10 +17478,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 10,
-                "available": 4,
-                "label": "6/10"
+                "available": 3,
+                "label": "7/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17363,10 +17515,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 6,
+                "taken": 8,
                 "total": 10,
-                "available": 4,
-                "label": "6/10"
+                "available": 2,
+                "label": "8/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17398,10 +17550,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 1,
+                "taken": 3,
                 "total": 10,
-                "available": 9,
-                "label": "1/10"
+                "available": 7,
+                "label": "3/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17446,10 +17598,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 15,
+                "taken": 17,
                 "total": 30,
-                "available": 15,
-                "label": "15/30"
+                "available": 13,
+                "label": "17/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17531,10 +17683,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 2,
+                "taken": 4,
                 "total": 10,
-                "available": 8,
-                "label": "2/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17657,10 +17809,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 15,
+                "taken": 17,
                 "total": 30,
-                "available": 15,
-                "label": "15/30"
+                "available": 13,
+                "label": "17/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17742,10 +17894,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 2,
+                "taken": 4,
                 "total": 10,
-                "available": 8,
-                "label": "2/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17862,10 +18014,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 15,
+                "taken": 17,
                 "total": 30,
-                "available": 15,
-                "label": "15/30"
+                "available": 13,
+                "label": "17/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -20676,6 +20828,139 @@
       "subject": "SOIL_SCI",
       "courses": [
         {
+          "course": "World Agricultural Systems",
+          "subject": "SOIL_SCI",
+          "subjectPrefix": "SoilS",
+          "courseNumber": 360,
+          "courseCode": "SOIL_SCI 360",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "8168",
+              "sln": 8168,
+              "sectionNumber": 1,
+              "courseCode": "SOIL_SCI 360",
+              "courseName": "World Agricultural Systems",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "P JACOBY",
+              "instructors": [
+                "P JACOBY"
+              ],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Introduction to Remote Sensing",
+          "subject": "SOIL_SCI",
+          "subjectPrefix": "SoilS",
+          "courseNumber": 374,
+          "courseCode": "SOIL_SCI 374",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "8133",
+              "sln": 8133,
+              "sectionNumber": 1,
+              "courseCode": "SOIL_SCI 374",
+              "courseName": "Introduction to Remote Sensing",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L BRUEGGEMAN",
+              "instructors": [
+                "L BRUEGGEMAN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "8143",
+              "sln": 8143,
+              "sectionNumber": 1,
+              "courseCode": "SOIL_SCI 374",
+              "courseName": "Introduction to Remote Sensing",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L BRUEGGEMAN",
+              "instructors": [
+                "L BRUEGGEMAN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
           "course": "Research Experience",
           "subject": "SOIL_SCI",
           "subjectPrefix": "SoilS",
@@ -21610,10 +21895,10 @@
               "coop": true,
               "footnotes": "X",
               "seats": {
-                "taken": 55,
+                "taken": 56,
                 "total": 70,
-                "available": 15,
-                "label": "55/70"
+                "available": 14,
+                "label": "56/70"
               },
               "dates": {
                 "start": "Jan 11",
