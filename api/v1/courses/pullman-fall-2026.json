@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T21:16:28.176387+00:00",
+  "generatedAt": "2026-12-01T22:15:51.491402+00:00",
   "campus": "Pullman",
   "term": "Fall 2026",
   "subjects": [
@@ -14292,6 +14292,901 @@
           ]
         },
         {
+          "course": "Introduction to Computer Programming",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 111,
+          "courseCode": "CPT_S 111",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "3966",
+              "sln": 3966,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 111",
+              "courseName": "Introduction to Computer Programming",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,W",
+              "time": "14:10 - 15:00",
+              "meetings": [
+                {
+                  "days": "M,W",
+                  "time": "14:10 - 15:00"
+                }
+              ],
+              "location": "SEH  210",
+              "instructor": "S BROSCHAT",
+              "instructors": [
+                "S BROSCHAT"
+              ],
+              "ucore": "QUAN",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 33,
+                "total": 72,
+                "available": 39,
+                "label": "33/72"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3967",
+              "sln": 3967,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 111",
+              "courseName": "Introduction to Computer Programming",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "W",
+              "time": "17:10 - 20:00",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "17:10 - 20:00"
+                }
+              ],
+              "location": "EME  52",
+              "instructor": "S BROSCHAT",
+              "instructors": [
+                "S BROSCHAT"
+              ],
+              "ucore": "QUAN",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 14,
+                "total": 15,
+                "available": 1,
+                "label": "14/15"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3969",
+              "sln": 3969,
+              "sectionNumber": 3,
+              "courseCode": "CPT_S 111",
+              "courseName": "Introduction to Computer Programming",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "10:35 - 13:25",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "10:35 - 13:25"
+                }
+              ],
+              "location": "EME  52",
+              "instructor": "S BROSCHAT",
+              "instructors": [
+                "S BROSCHAT"
+              ],
+              "ucore": "QUAN",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 9,
+                "total": 15,
+                "available": 6,
+                "label": "9/15"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3970",
+              "sln": 3970,
+              "sectionNumber": 4,
+              "courseCode": "CPT_S 111",
+              "courseName": "Introduction to Computer Programming",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "13:30 - 16:20",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "13:30 - 16:20"
+                }
+              ],
+              "location": "EME  52",
+              "instructor": "S BROSCHAT",
+              "instructors": [
+                "S BROSCHAT"
+              ],
+              "ucore": "QUAN",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 10,
+                "total": 15,
+                "available": 5,
+                "label": "10/15"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Program Design and Development C/C++",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 121,
+          "courseCode": "CPT_S 121",
+          "credits": "4",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "3972",
+              "sln": 3972,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,W,F",
+              "time": "11:10 - 12:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "11:10 - 12:00"
+                }
+              ],
+              "location": "SEH  G0005",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 117,
+                "total": 200,
+                "available": 83,
+                "label": "117/200"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "4497",
+              "sln": 4497,
+              "sectionNumber": 2,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,W,F",
+              "time": "09:10 - 10:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "09:10 - 10:00"
+                }
+              ],
+              "location": "SEH  G0005",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 33,
+                "total": 200,
+                "available": 167,
+                "label": "33/200"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3973",
+              "sln": 3973,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "07:45 - 10:35",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "07:45 - 10:35"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 18,
+                "total": 17,
+                "available": 0,
+                "label": "18/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3974",
+              "sln": 3974,
+              "sectionNumber": 2,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "10:35 - 13:25",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "10:35 - 13:25"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 17,
+                "total": 18,
+                "available": 1,
+                "label": "17/18"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3975",
+              "sln": 3975,
+              "sectionNumber": 3,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "13:30 - 16:20",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "13:30 - 16:20"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 17,
+                "total": 17,
+                "available": 0,
+                "label": "17/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3976",
+              "sln": 3976,
+              "sectionNumber": 4,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "16:20 - 19:10",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "16:20 - 19:10"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 16,
+                "total": 17,
+                "available": 1,
+                "label": "16/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3977",
+              "sln": 3977,
+              "sectionNumber": 5,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "W",
+              "time": "08:10 - 11:00",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "08:10 - 11:00"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 17,
+                "total": 17,
+                "available": 0,
+                "label": "17/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3979",
+              "sln": 3979,
+              "sectionNumber": 7,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "W",
+              "time": "14:10 - 17:00",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "14:10 - 17:00"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 16,
+                "total": 17,
+                "available": 1,
+                "label": "16/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3981",
+              "sln": 3981,
+              "sectionNumber": 9,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "07:45 - 10:35",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "07:45 - 10:35"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 15,
+                "total": 17,
+                "available": 2,
+                "label": "15/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3984",
+              "sln": 3984,
+              "sectionNumber": 12,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "16:20 - 19:10",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "16:20 - 19:10"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 18,
+                "total": 17,
+                "available": 0,
+                "label": "18/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "4401",
+              "sln": 4401,
+              "sectionNumber": 16,
+              "courseCode": "CPT_S 121",
+              "courseName": "Program Design and Development C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "F",
+              "time": "17:10 - 20:00",
+              "meetings": [
+                {
+                  "days": "F",
+                  "time": "17:10 - 20:00"
+                }
+              ],
+              "location": "EME  120",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 16,
+                "total": 17,
+                "available": 1,
+                "label": "16/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Data Structures C/C++",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 122,
+          "courseCode": "CPT_S 122",
+          "credits": "4",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "3985",
+              "sln": 3985,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,W,F",
+              "time": "08:10 - 09:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "08:10 - 09:00"
+                }
+              ],
+              "location": "SEH  G0005",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 56,
+                "total": 160,
+                "available": 104,
+                "label": "56/160"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3986",
+              "sln": 3986,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "07:45 - 10:35",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "07:45 - 10:35"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 7,
+                "total": 17,
+                "available": 10,
+                "label": "7/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3987",
+              "sln": 3987,
+              "sectionNumber": 2,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "10:35 - 13:25",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "10:35 - 13:25"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 14,
+                "total": 17,
+                "available": 3,
+                "label": "14/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3988",
+              "sln": 3988,
+              "sectionNumber": 3,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "13:30 - 16:20",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "13:30 - 16:20"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 8,
+                "total": 17,
+                "available": 9,
+                "label": "8/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3990",
+              "sln": 3990,
+              "sectionNumber": 5,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "07:45 - 10:35",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "07:45 - 10:35"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 4,
+                "total": 17,
+                "available": 13,
+                "label": "4/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3991",
+              "sln": 3991,
+              "sectionNumber": 6,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "10:35 - 13:25",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "10:35 - 13:25"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 13,
+                "total": 17,
+                "available": 4,
+                "label": "13/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3992",
+              "sln": 3992,
+              "sectionNumber": 7,
+              "courseCode": "CPT_S 122",
+              "courseName": "Data Structures C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "13:30 - 16:20",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "13:30 - 16:20"
+                }
+              ],
+              "location": "EME  128",
+              "instructor": "A O'FALLON",
+              "instructors": [
+                "A O'FALLON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 10,
+                "total": 17,
+                "available": 7,
+                "label": "10/17"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Advanced Data Structures C/C++",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 223,
+          "courseCode": "CPT_S 223",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3993",
+              "sln": 3993,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 223",
+              "courseName": "Advanced Data Structures C/C++",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "12:10 - 13:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "12:10 - 13:00"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "S KANDASWAMY",
+              "instructors": [
+                "S KANDASWAMY"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 83,
+                "total": 126,
+                "available": 43,
+                "label": "83/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Advanced Data Structures Java",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14331,6 +15226,54 @@
                 "total": 16,
                 "available": 9,
                 "label": "7/16"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Introduction to Computer Architecture",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 260,
+          "courseCode": "CPT_S 260",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3994",
+              "sln": 3994,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 260",
+              "courseName": "Introduction to Computer Architecture",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "16:10 - 17:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "16:10 - 17:00"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "A MOITRA",
+              "instructors": [
+                "A MOITRA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 73,
+                "total": 126,
+                "available": 53,
+                "label": "73/126"
               },
               "dates": {
                 "start": "Aug 24",
@@ -14388,6 +15331,54 @@
           ]
         },
         {
+          "course": "Automata and Formal Languages",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 317,
+          "courseCode": "CPT_S 317",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3995",
+              "sln": 3995,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 317",
+              "courseName": "Automata and Formal Languages",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "10:35 - 11:50",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "10:35 - 11:50"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "Z DANG",
+              "instructors": [
+                "Z DANG"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 69,
+                "total": 126,
+                "available": 57,
+                "label": "69/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Object-Oriented Software Principles",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14427,6 +15418,54 @@
                 "total": 72,
                 "available": 20,
                 "label": "52/72"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Software Engineering Principles I",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 322,
+          "courseCode": "CPT_S 322",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2750",
+              "sln": 2750,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 322",
+              "courseName": "Software Engineering Principles I",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "12:10 - 13:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "12:10 - 13:00"
+                }
+              ],
+              "location": "CARP 102",
+              "instructor": "P KUMAR",
+              "instructors": [
+                "P KUMAR"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 52,
+                "total": 123,
+                "available": 71,
+                "label": "52/123"
               },
               "dates": {
                 "start": "Aug 24",
@@ -14484,6 +15523,187 @@
           ]
         },
         {
+          "course": "Design and Analysis of Algorithms",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 350,
+          "courseCode": "CPT_S 350",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4210",
+              "sln": 4210,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 350",
+              "courseName": "Design and Analysis of Algorithms",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "13:10 - 14:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "13:10 - 14:00"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "Z DANG",
+              "instructors": [
+                "Z DANG"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 85,
+                "total": 126,
+                "available": 41,
+                "label": "85/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Programming Language Design",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 355,
+          "courseCode": "CPT_S 355",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2751",
+              "sln": 2751,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 355",
+              "courseName": "Programming Language Design",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "16:20 - 17:35",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "16:20 - 17:35"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "T GILRAY",
+              "instructors": [
+                "T GILRAY"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 58,
+                "total": 126,
+                "available": 68,
+                "label": "58/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Systems Programming C/C++",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 360,
+          "courseCode": "CPT_S 360",
+          "credits": "4",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "3996",
+              "sln": 3996,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 360",
+              "courseName": "Systems Programming C/C++",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "TU,TH",
+              "time": "09:10 - 10:25",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "09:10 - 10:25"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "M HASAN",
+              "instructors": [
+                "M HASAN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 74,
+                "total": 126,
+                "available": 52,
+                "label": "74/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3997",
+              "sln": 3997,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 360",
+              "courseName": "Systems Programming C/C++",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M HASAN",
+              "instructors": [
+                "M HASAN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 74,
+                "total": 126,
+                "available": 52,
+                "label": "74/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Big Data",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14523,6 +15743,224 @@
                 "total": 70,
                 "available": 8,
                 "label": "62/70"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Software Design Project I",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 421,
+          "courseCode": "CPT_S 421",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "4611",
+              "sln": 4611,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 421",
+              "courseName": "Software Design Project I",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "TU",
+              "time": "12:05 - 13:20",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "12:05 - 13:20"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "P KUMAR",
+              "instructors": [
+                "P KUMAR"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "C",
+              "seats": {
+                "taken": 83,
+                "total": 126,
+                "available": 43,
+                "label": "83/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "4612",
+              "sln": 4612,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 421",
+              "courseName": "Software Design Project I",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "P KUMAR",
+              "instructors": [
+                "P KUMAR"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 83,
+                "total": 126,
+                "available": 43,
+                "label": "83/126"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Software Engineering Principles II",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 422,
+          "courseCode": "CPT_S 422",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2752",
+              "sln": 2752,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 422",
+              "courseName": "Software Engineering Principles II",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "10:35 - 11:50",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "10:35 - 11:50"
+                }
+              ],
+              "location": "SLOA 150",
+              "instructor": "S KANDASWAMY",
+              "instructors": [
+                "S KANDASWAMY"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 34,
+                "total": 40,
+                "available": 6,
+                "label": "34/40"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Software Design Project II",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 423,
+          "courseCode": "CPT_S 423",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "3998",
+              "sln": 3998,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 423",
+              "courseName": "Software Design Project II",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "TH",
+              "time": "12:05 - 13:20",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "12:05 - 13:20"
+                }
+              ],
+              "location": "SEH  105",
+              "instructor": "P KUMAR",
+              "instructors": [
+                "P KUMAR"
+              ],
+              "ucore": "CAPS",
+              "coop": false,
+              "footnotes": "C",
+              "seats": {
+                "taken": 52,
+                "total": 60,
+                "available": 8,
+                "label": "52/60"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "3999",
+              "sln": 3999,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 423",
+              "courseName": "Software Design Project II",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "P KUMAR",
+              "instructors": [
+                "P KUMAR"
+              ],
+              "ucore": "CAPS",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 52,
+                "total": 60,
+                "available": 8,
+                "label": "52/60"
               },
               "dates": {
                 "start": "Aug 24",
@@ -14772,6 +16210,54 @@
           ]
         },
         {
+          "course": "Introduction to Computer Networks and Security",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 455,
+          "courseCode": "CPT_S 455",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "11221",
+              "sln": 11221,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 455",
+              "courseName": "Introduction to Computer Networks and Security",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "14:55 - 16:10",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "14:55 - 16:10"
+                }
+              ],
+              "location": "SEH  210",
+              "instructor": "I PRIYADARSHINI",
+              "instructors": [
+                "I PRIYADARSHINI"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "X",
+              "seats": {
+                "taken": 59,
+                "total": 60,
+                "available": 1,
+                "label": "59/60"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Optimization in Networks",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -14811,6 +16297,54 @@
                 "total": 5,
                 "available": 4,
                 "label": "1/5"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Operating Systems and Computer Architecture",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 460,
+          "courseCode": "CPT_S 460",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12289",
+              "sln": 12289,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 460",
+              "courseName": "Operating Systems and Computer Architecture",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "10:35 - 11:50",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "10:35 - 11:50"
+                }
+              ],
+              "location": "SLOA 161",
+              "instructor": "B AMMANAGHATTA SHIVA",
+              "instructors": [
+                "B AMMANAGHATTA SHIVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 4,
+                "total": 30,
+                "available": 26,
+                "label": "4/30"
               },
               "dates": {
                 "start": "Aug 24",
@@ -15003,6 +16537,126 @@
                 "total": 20,
                 "available": 18,
                 "label": "2/20"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Problems",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 499,
+          "courseCode": "CPT_S 499",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4000",
+              "sln": 4000,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 499",
+              "courseName": "Special Problems",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "V ARNAOUDOVA",
+              "instructors": [
+                "V ARNAOUDOVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 21,
+                "total": 45,
+                "available": 24,
+                "label": "21/45"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "6512",
+              "sln": 6512,
+              "sectionNumber": 3,
+              "courseCode": "CPT_S 499",
+              "courseName": "Special Problems",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 1,
+                "total": 1,
+                "available": 0,
+                "label": "1/1"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "12748",
+              "sln": 12748,
+              "sectionNumber": 4,
+              "courseCode": "CPT_S 499",
+              "courseName": "Special Problems",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "B AMMANAGHATTA SHIVA",
+              "instructors": [
+                "B AMMANAGHATTA SHIVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 1,
+                "total": 30,
+                "available": 29,
+                "label": "1/30"
               },
               "dates": {
                 "start": "Aug 24",
@@ -15252,6 +16906,54 @@
           ]
         },
         {
+          "course": "Machine Learning",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 570,
+          "courseCode": "CPT_S 570",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4001",
+              "sln": 4001,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 570",
+              "courseName": "Machine Learning",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "16:20 - 17:35",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "16:20 - 17:35"
+                }
+              ],
+              "location": "SPRK 335",
+              "instructor": "N HOANG",
+              "instructors": [
+                "N HOANG"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 28,
+                "total": 55,
+                "available": 27,
+                "label": "28/55"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Data Science",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -15300,6 +17002,91 @@
           ]
         },
         {
+          "course": "Advanced Topics in Computer Science",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 580,
+          "courseCode": "CPT_S 580",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "5099",
+              "sln": 5099,
+              "sectionNumber": 3,
+              "courseCode": "CPT_S 580",
+              "courseName": "Advanced Topics in Computer Science",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "12:05 - 13:20",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "12:05 - 13:20"
+                }
+              ],
+              "location": "SPRK 233",
+              "instructor": "H WEI",
+              "instructors": [
+                "H WEI"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 9,
+                "total": 30,
+                "available": 21,
+                "label": "9/30"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            },
+            {
+              "sectionId": "11832",
+              "sln": 11832,
+              "sectionNumber": 4,
+              "courseCode": "CPT_S 580",
+              "courseName": "Advanced Topics in Computer Science",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "12:10 - 13:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "12:10 - 13:00"
+                }
+              ],
+              "location": "SLOA 38",
+              "instructor": "F LIU",
+              "instructors": [
+                "F LIU"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 8,
+                "total": 30,
+                "available": 22,
+                "label": "8/30"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
           "course": "Software Maintenance",
           "subject": "CPT_S",
           "subjectPrefix": "Cpt S",
@@ -15339,6 +17126,242 @@
                 "total": 20,
                 "available": 18,
                 "label": "2/20"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Directed Study in Computer Science",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 595,
+          "courseCode": "CPT_S 595",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4002",
+              "sln": 4002,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 595",
+              "courseName": "Directed Study in Computer Science",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 4,
+                "total": 100,
+                "available": 96,
+                "label": "4/100"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Projects or Independent Study",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 600,
+          "courseCode": "CPT_S 600",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4003",
+              "sln": 4003,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 600",
+              "courseName": "Special Projects or Independent Study",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Master's Research, Thesis, and/or Examination",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 700,
+          "courseCode": "CPT_S 700",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4004",
+              "sln": 4004,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 700",
+              "courseName": "Master's Research, Thesis, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "V ARNAOUDOVA",
+              "instructors": [
+                "V ARNAOUDOVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 9,
+                "total": 100,
+                "available": 91,
+                "label": "9/100"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Master's Special Problems, Directed Study, and/or Examination",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 702,
+          "courseCode": "CPT_S 702",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4005",
+              "sln": 4005,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 702",
+              "courseName": "Master's Special Problems, Directed Study, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "V ARNAOUDOVA",
+              "instructors": [
+                "V ARNAOUDOVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 8,
+                "total": 100,
+                "available": 92,
+                "label": "8/100"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Doctoral Research, Dissertation, and/or Examination",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 800,
+          "courseCode": "CPT_S 800",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4006",
+              "sln": 4006,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "B AMMANAGHATTA SHIVA",
+              "instructors": [
+                "B AMMANAGHATTA SHIVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "X",
+              "seats": {
+                "taken": 48,
+                "total": 100,
+                "available": 52,
+                "label": "48/100"
               },
               "dates": {
                 "start": "Aug 24",
