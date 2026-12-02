@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T03:19:18.104495+00:00",
+  "generatedAt": "2026-12-02T04:18:48.179996+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -276,10 +276,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
+                "taken": 34,
                 "total": 35,
-                "available": 0,
-                "label": "35/35"
+                "available": 1,
+                "label": "34/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -372,10 +372,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
+                "taken": 34,
                 "total": 40,
-                "available": 5,
-                "label": "35/40"
+                "available": 6,
+                "label": "34/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2259,10 +2259,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 118,
+                "taken": 119,
                 "total": 144,
-                "available": 26,
-                "label": "118/144"
+                "available": 25,
+                "label": "119/144"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2370,10 +2370,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 18,
+                "taken": 19,
                 "total": 24,
-                "available": 6,
-                "label": "18/24"
+                "available": 5,
+                "label": "19/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2902,43 +2902,6 @@
               }
             },
             {
-              "sectionId": "8954",
-              "sln": 8954,
-              "sectionNumber": 2,
-              "courseCode": "BIOLOGY 372",
-              "courseName": "General Ecology",
-              "credits": "4",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "L COOK",
-              "instructors": [
-                "L COOK"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "V",
-              "seats": {
-                "taken": 1,
-                "total": 1,
-                "available": 0,
-                "label": "1/1"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
               "sectionId": "2731",
               "sln": 2731,
               "sectionNumber": 1,
@@ -3085,43 +3048,6 @@
                 "start": "Jan 11",
                 "end": "Apr 30"
               }
-            },
-            {
-              "sectionId": "8955",
-              "sln": 8955,
-              "sectionNumber": 5,
-              "courseCode": "BIOLOGY 372",
-              "courseName": "General Ecology",
-              "credits": "4",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "L COOK",
-              "instructors": [
-                "L COOK"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "V",
-              "seats": {
-                "taken": 1,
-                "total": 1,
-                "available": 0,
-                "label": "1/1"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
             }
           ]
         },
@@ -3165,54 +3091,6 @@
                 "total": 30,
                 "available": 22,
                 "label": "8/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Contemporary Genetics",
-          "subject": "BIOLOGY",
-          "subjectPrefix": "Biol",
-          "courseNumber": 408,
-          "courseCode": "BIOLOGY 408",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "8957",
-              "sln": 8957,
-              "sectionNumber": 1,
-              "courseCode": "BIOLOGY 408",
-              "courseName": "Contemporary Genetics",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "A STORFER",
-              "instructors": [
-                "A STORFER"
-              ],
-              "ucore": "CAPS",
-              "coop": false,
-              "footnotes": "V",
-              "seats": {
-                "taken": 1,
-                "total": 1,
-                "available": 0,
-                "label": "1/1"
               },
               "dates": {
                 "start": "Jan 11",
