@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T20:18:20.404170+00:00",
+  "generatedAt": "2026-12-02T21:17:14.612612+00:00",
   "campus": "Spokane",
   "term": "Spring 2027",
   "subjects": [
@@ -806,11 +806,11 @@
               "isLab": false,
               "hasRequiredLab": false,
               "days": "M",
-              "time": "16:10 - 19:00",
+              "time": "17:45 - 20:35",
               "meetings": [
                 {
                   "days": "M",
-                  "time": "16:10 - 19:00"
+                  "time": "17:45 - 20:35"
                 }
               ],
               "location": "VC   ARR",
@@ -822,10 +822,10 @@
               "coop": true,
               "footnotes": "",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 2,
-                "available": 2,
-                "label": "0/2"
+                "available": 1,
+                "label": "1/2"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8253,10 +8253,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 10,
-                "available": 7,
-                "label": "3/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9992,15 +9992,15 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "TU,F",
+              "days": "TU,W",
               "time": "08:40 - 10:00",
               "meetings": [
                 {
-                  "days": "TU,F",
+                  "days": "TU,W",
                   "time": "08:40 - 10:00"
                 }
               ],
-              "location": "SPBS 101",
+              "location": "SNRS 205",
               "instructor": "B GATES",
               "instructors": [
                 "B GATES"
@@ -11262,10 +11262,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 21,
+                "taken": 22,
                 "total": 25,
-                "available": 4,
-                "label": "21/25"
+                "available": 3,
+                "label": "22/25"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12337,7 +12337,7 @@
                   "time": "12:00 - 13:00"
                 }
               ],
-              "location": "SPBS 118",
+              "location": "SNRS 201",
               "instructor": "M RATSCH",
               "instructors": [
                 "M RATSCH"
@@ -13962,6 +13962,54 @@
                 "total": 15,
                 "available": 12,
                 "label": "3/15"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Second Language Learning and Literacy",
+          "subject": "TCH_LRN",
+          "subjectPrefix": "T & L",
+          "courseNumber": 550,
+          "courseCode": "TCH_LRN 550",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12194",
+              "sln": 12194,
+              "sectionNumber": 1,
+              "courseCode": "TCH_LRN 550",
+              "courseName": "Second Language Learning and Literacy",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TH",
+              "time": "16:30 - 19:20",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "16:30 - 19:20"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "Y ARDASHEVA",
+              "instructors": [
+                "Y ARDASHEVA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
