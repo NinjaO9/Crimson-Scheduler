@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T21:18:33.945565+00:00",
+  "generatedAt": "2026-12-03T22:17:58.386169+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
@@ -51,6 +51,100 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jun 04"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "NURS_ADV",
+      "courses": [
+        {
+          "course": "Nursing Education: Faculty Role Practicum",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 585,
+          "courseCode": "NURS_ADV 585",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1779",
+              "sln": 1779,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 585",
+              "courseName": "Nursing Education: Faculty Role Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TU",
+              "time": "10:00 - 12:00;10:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                },
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "1851",
+              "sln": 1851,
+              "sectionNumber": 2,
+              "courseCode": "NURS_ADV 585",
+              "courseName": "Nursing Education: Faculty Role Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TU",
+              "time": "10:00 - 12:00;10:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                },
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
               }
             }
           ]

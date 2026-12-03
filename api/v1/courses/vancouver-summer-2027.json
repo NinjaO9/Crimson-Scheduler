@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T21:18:34.070943+00:00",
+  "generatedAt": "2026-12-03T22:17:58.510897+00:00",
   "campus": "Vancouver",
   "term": "Summer 2027",
-  "subjects": []
+  "subjects": [
+    {
+      "subject": "NURS_ADV",
+      "courses": [
+        {
+          "course": "Nursing Education: Faculty Role Practicum",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 585,
+          "courseCode": "NURS_ADV 585",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1856",
+              "sln": 1856,
+              "sectionNumber": 2,
+              "courseCode": "NURS_ADV 585",
+              "courseName": "Nursing Education: Faculty Role Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TU",
+              "time": "10:00 - 12:00;10:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                },
+                {
+                  "days": "TU",
+                  "time": "10:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
