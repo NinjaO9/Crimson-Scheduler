@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T22:17:58.012691+00:00",
+  "generatedAt": "2026-12-03T23:15:57.025615+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -6871,8 +6871,8 @@
                 "label": "0/50"
               },
               "dates": {
-                "start": "May 10",
-                "end": "Jun 20"
+                "start": "Jun 21",
+                "end": "Aug 01"
               }
             }
           ]
@@ -8674,8 +8674,10 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "A LAMPMAN",
+              "instructors": [
+                "A LAMPMAN"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "V",
@@ -10751,6 +10753,325 @@
               "dates": {
                 "start": "Jun 28",
                 "end": "Aug 15"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "MUS",
+      "courses": [
+        {
+          "course": "Rock Music: History and Social Analysis",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 262,
+          "courseCode": "MUS 262",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2433",
+              "sln": 2433,
+              "sectionNumber": 1,
+              "courseCode": "MUS 262",
+              "courseName": "Rock Music: History and Social Analysis",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M VILAPLANA STARK",
+              "instructors": [
+                "M VILAPLANA STARK"
+              ],
+              "ucore": "ARTS",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2432",
+              "sln": 2432,
+              "sectionNumber": 2,
+              "courseCode": "MUS 262",
+              "courseName": "Rock Music: History and Social Analysis",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "K RICE",
+              "instructors": [
+                "K RICE"
+              ],
+              "ucore": "ARTS",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Rags to Rhinestones: A History of Country Music",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 263,
+          "courseCode": "MUS 263",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2453",
+              "sln": 2453,
+              "sectionNumber": 1,
+              "courseCode": "MUS 263",
+              "courseName": "Rags to Rhinestones: A History of Country Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "K RICE",
+              "instructors": [
+                "K RICE"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 40,
+                "available": 40,
+                "label": "0/40"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Film Music",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 266,
+          "courseCode": "MUS 266",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2438",
+              "sln": 2438,
+              "sectionNumber": 1,
+              "courseCode": "MUS 266",
+              "courseName": "Film Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M VILAPLANA STARK",
+              "instructors": [
+                "M VILAPLANA STARK"
+              ],
+              "ucore": "ARTS",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "History of Jazz",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 362,
+          "courseCode": "MUS 362",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2434",
+              "sln": 2434,
+              "sectionNumber": 1,
+              "courseCode": "MUS 362",
+              "courseName": "History of Jazz",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L WOLF",
+              "instructors": [
+                "L WOLF"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Women in Music",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 363,
+          "courseCode": "MUS 363",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2424",
+              "sln": 2424,
+              "sectionNumber": 1,
+              "courseCode": "MUS 363",
+              "courseName": "Women in Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "K RICE",
+              "instructors": [
+                "K RICE"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 20,
+                "available": 20,
+                "label": "0/20"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2426",
+              "sln": 2426,
+              "sectionNumber": 2,
+              "courseCode": "MUS 363",
+              "courseName": "Women in Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M PARKHURST",
+              "instructors": [
+                "M PARKHURST"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 20,
+                "available": 20,
+                "label": "0/20"
+              },
+              "dates": {
+                "start": "Jul 31",
+                "end": "Aug 22"
               }
             }
           ]

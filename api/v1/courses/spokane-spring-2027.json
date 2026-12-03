@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T22:17:58.372773+00:00",
+  "generatedAt": "2026-12-03T23:15:57.310206+00:00",
   "campus": "Spokane",
   "term": "Spring 2027",
   "subjects": [
@@ -534,8 +534,10 @@
                 }
               ],
               "location": "VC   ARR",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "J LAPIDUS",
+              "instructors": [
+                "J LAPIDUS"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "S",
@@ -11771,7 +11773,7 @@
           "courseNumber": 571,
           "courseCode": "PHARMSCI 571",
           "credits": "3",
-          "hasRequiredLab": false,
+          "hasRequiredLab": true,
           "sections": [
             {
               "sectionId": "11262",
@@ -11782,7 +11784,7 @@
               "credits": "3",
               "component": "Lecture",
               "isLab": false,
-              "hasRequiredLab": false,
+              "hasRequiredLab": true,
               "days": "F",
               "time": "08:00 - 10:30",
               "meetings": [
@@ -11800,10 +11802,45 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 30,
-                "available": 30,
-                "label": "0/30"
+                "available": 29,
+                "label": "1/30"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "12201",
+              "sln": 12201,
+              "sectionNumber": 1,
+              "courseCode": "PHARMSCI 571",
+              "courseName": "Computer-Aided Drug Design",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 1,
+                "total": 30,
+                "available": 29,
+                "label": "1/30"
               },
               "dates": {
                 "start": "Jan 11",
