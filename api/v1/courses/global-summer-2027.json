@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T23:15:57.025615+00:00",
+  "generatedAt": "2026-12-04T00:17:23.539954+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -12115,6 +12115,91 @@
               "dates": {
                 "start": "Jun 21",
                 "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Women in Music",
+          "subject": "WGSS",
+          "subjectPrefix": "WGSS",
+          "courseNumber": 363,
+          "courseCode": "WGSS 363",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2425",
+              "sln": 2425,
+              "sectionNumber": 1,
+              "courseCode": "WGSS 363",
+              "courseName": "Women in Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "K RICE",
+              "instructors": [
+                "K RICE"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2427",
+              "sln": 2427,
+              "sectionNumber": 2,
+              "courseCode": "WGSS 363",
+              "courseName": "Women in Music",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M PARKHURST",
+              "instructors": [
+                "M PARKHURST"
+              ],
+              "ucore": "DIVR",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "Jul 31",
+                "end": "Aug 22"
               }
             }
           ]
