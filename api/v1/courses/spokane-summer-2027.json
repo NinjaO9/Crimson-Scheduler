@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T15:17:59.130186+00:00",
+  "generatedAt": "2026-12-04T16:19:42.326013+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
@@ -60,6 +60,417 @@
     {
       "subject": "NURS_ADV",
       "courses": [
+        {
+          "course": "Nursing Education: Assessment and Evaluation",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 521,
+          "courseCode": "NURS_ADV 521",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3004",
+              "sln": 3004,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 521",
+              "courseName": "Nursing Education: Assessment and Evaluation",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,M",
+              "time": "09:00 - 12:00;09:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "M",
+                  "time": "09:00 - 12:00"
+                },
+                {
+                  "days": "M",
+                  "time": "09:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Nursing Education: Teaching and Learning",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 533,
+          "courseCode": "NURS_ADV 533",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3008",
+              "sln": 3008,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 533",
+              "courseName": "Nursing Education: Teaching and Learning",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,M",
+              "time": "13:00 - 16:00;13:00 - 16:00",
+              "meetings": [
+                {
+                  "days": "M",
+                  "time": "13:00 - 16:00"
+                },
+                {
+                  "days": "M",
+                  "time": "13:00 - 16:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "E DAVIES",
+              "instructors": [
+                "E DAVIES"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "NP Clinical Practicum",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 540,
+          "courseCode": "NURS_ADV 540",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1768",
+              "sln": 1768,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 540",
+              "courseName": "NP Clinical Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TH,TH",
+              "time": "12:30 - 13:30;12:30 - 13:30",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "12:30 - 13:30"
+                },
+                {
+                  "days": "TH",
+                  "time": "12:30 - 13:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "1841",
+              "sln": 1841,
+              "sectionNumber": 2,
+              "courseCode": "NURS_ADV 540",
+              "courseName": "NP Clinical Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TH,TH",
+              "time": "12:30 - 13:30;12:30 - 13:30",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "12:30 - 13:30"
+                },
+                {
+                  "days": "TH",
+                  "time": "12:30 - 13:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Therapeutic Modalities in Practice",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 547,
+          "courseCode": "NURS_ADV 547",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1771",
+              "sln": 1771,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 547",
+              "courseName": "Therapeutic Modalities in Practice",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TH,TH",
+              "time": "12:30 - 14:30;12:30 - 14:30",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "12:30 - 14:30"
+                },
+                {
+                  "days": "TH",
+                  "time": "12:30 - 14:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 7,
+                "available": 7,
+                "label": "0/7"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Organizational Systems and Leadership II",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 553,
+          "courseCode": "NURS_ADV 553",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "1773",
+              "sln": 1773,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 553",
+              "courseName": "Organizational Systems and Leadership II",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "W,W",
+              "time": "09:00 - 12:00;09:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "09:00 - 12:00"
+                },
+                {
+                  "days": "W",
+                  "time": "09:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 9,
+                "available": 9,
+                "label": "0/9"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "1774",
+              "sln": 1774,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 553",
+              "courseName": "Organizational Systems and Leadership II",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 9,
+                "available": 9,
+                "label": "0/9"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "DNP Project I",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 557,
+          "courseCode": "NURS_ADV 557",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "1776",
+              "sln": 1776,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 557",
+              "courseName": "DNP Project I",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "TH,TH",
+              "time": "09:00 - 12:00;09:00 - 12:00",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "09:00 - 12:00"
+                },
+                {
+                  "days": "TH",
+                  "time": "09:00 - 12:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 17,
+                "available": 17,
+                "label": "0/17"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "1777",
+              "sln": 1777,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 557",
+              "courseName": "DNP Project I",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 17,
+                "available": 17,
+                "label": "0/17"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
         {
           "course": "Nursing Education: Faculty Role Practicum",
           "subject": "NURS_ADV",
@@ -141,6 +552,56 @@
                 "total": 1,
                 "available": 1,
                 "label": "0/1"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Introduction to Mixed Methods and Evaluation",
+          "subject": "NURS_ADV",
+          "subjectPrefix": "NURAD",
+          "courseNumber": 591,
+          "courseCode": "NURS_ADV 591",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1782",
+              "sln": 1782,
+              "sectionNumber": 1,
+              "courseCode": "NURS_ADV 591",
+              "courseName": "Introduction to Mixed Methods and Evaluation",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "W,W",
+              "time": "12:30 - 15:30;12:30 - 15:30",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "12:30 - 15:30"
+                },
+                {
+                  "days": "W",
+                  "time": "12:30 - 15:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 12,
+                "available": 12,
+                "label": "0/12"
               },
               "dates": {
                 "start": "May 10",
