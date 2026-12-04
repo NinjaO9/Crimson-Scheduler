@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T20:18:01.491496+00:00",
+  "generatedAt": "2026-12-04T21:18:31.510800+00:00",
   "campus": "Spokane",
   "term": "Spring 2027",
   "subjects": [
@@ -3031,6 +3031,58 @@
           ]
         },
         {
+          "course": "Special Topics in Cellular and Molecular Neuroscience",
+          "subject": "NEUROSCI",
+          "subjectPrefix": "Neuro",
+          "courseNumber": 541,
+          "courseCode": "NEUROSCI 541",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "6531",
+              "sln": 6531,
+              "sectionNumber": 3,
+              "courseCode": "NEUROSCI 541",
+              "courseName": "Special Topics in Cellular and Molecular Neuroscience",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "09:10 - 10:00;08:30 - 10:00",
+              "meetings": [
+                {
+                  "days": "M,W",
+                  "time": "09:10 - 10:00"
+                },
+                {
+                  "days": "F",
+                  "time": "08:30 - 10:00"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "J KRUEGER",
+              "instructors": [
+                "J KRUEGER"
+              ],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 4,
+                "available": 4,
+                "label": "0/4"
+              },
+              "dates": {
+                "start": "Mar 29",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
           "course": "Research Proposal Writing",
           "subject": "NEUROSCI",
           "subjectPrefix": "Neuro",
@@ -5938,8 +5990,10 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "E FERRARO",
+              "instructors": [
+                "E FERRARO"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "S",
@@ -6225,10 +6279,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 54,
+                "taken": 55,
                 "total": 78,
-                "available": 24,
-                "label": "54/78"
+                "available": 23,
+                "label": "55/78"
               },
               "dates": {
                 "start": "Jan 11",
@@ -6801,9 +6855,9 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "T VALENTINE",
+              "instructor": "H GIBSON",
               "instructors": [
-                "T VALENTINE"
+                "H GIBSON"
               ],
               "ucore": "",
               "coop": false,
@@ -7153,10 +7207,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 54,
+                "taken": 55,
                 "total": 80,
-                "available": 26,
-                "label": "54/80"
+                "available": 25,
+                "label": "55/80"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7201,10 +7255,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 10,
-                "available": 1,
-                "label": "9/10"
+                "available": 0,
+                "label": "10/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7510,10 +7564,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 53,
+                "taken": 54,
                 "total": 81,
-                "available": 28,
-                "label": "53/81"
+                "available": 27,
+                "label": "54/81"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7632,10 +7686,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 10,
-                "available": 5,
-                "label": "5/10"
+                "available": 4,
+                "label": "6/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7865,10 +7919,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 52,
+                "taken": 53,
                 "total": 81,
-                "available": 29,
-                "label": "52/81"
+                "available": 28,
+                "label": "53/81"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11885,10 +11939,10 @@
               "coop": false,
               "footnotes": "XS",
               "seats": {
-                "taken": 3,
+                "taken": 7,
                 "total": 30,
-                "available": 27,
-                "label": "3/30"
+                "available": 23,
+                "label": "7/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11931,10 +11985,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 3,
+                "taken": 8,
                 "total": 30,
-                "available": 27,
-                "label": "3/30"
+                "available": 22,
+                "label": "8/30"
               },
               "dates": {
                 "start": "Jan 11",
