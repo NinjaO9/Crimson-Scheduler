@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T23:16:05.070217+00:00",
+  "generatedAt": "2026-12-05T00:18:09.463562+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -3243,6 +3243,54 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Native Music of North America",
+          "subject": "CES",
+          "subjectPrefix": "CES",
+          "courseNumber": 271,
+          "courseCode": "CES 271",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2423",
+              "sln": 2423,
+              "sectionNumber": 1,
+              "courseCode": "CES 271",
+              "courseName": "Native Music of North America",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M PARKHURST",
+              "instructors": [
+                "M PARKHURST"
+              ],
+              "ucore": "HUM",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 13,
+                "available": 13,
+                "label": "0/13"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 04"
               }
             }
           ]
@@ -10891,6 +10939,54 @@
               "dates": {
                 "start": "Jun 21",
                 "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Native Music of North America",
+          "subject": "MUS",
+          "subjectPrefix": "Mus",
+          "courseNumber": 265,
+          "courseCode": "MUS 265",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2422",
+              "sln": 2422,
+              "sectionNumber": 1,
+              "courseCode": "MUS 265",
+              "courseName": "Native Music of North America",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M PARKHURST",
+              "instructors": [
+                "M PARKHURST"
+              ],
+              "ucore": "HUM",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 18,
+                "available": 18,
+                "label": "0/18"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 04"
               }
             }
           ]

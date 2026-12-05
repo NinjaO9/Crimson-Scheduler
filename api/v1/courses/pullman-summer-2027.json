@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T23:16:05.373193+00:00",
+  "generatedAt": "2026-12-05T00:18:09.719701+00:00",
   "campus": "Pullman",
   "term": "Summer 2027",
   "subjects": [
@@ -3215,6 +3215,173 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "CST_M",
+      "courses": [
+        {
+          "course": "Construction Administration and Documentation",
+          "subject": "CST_M",
+          "subjectPrefix": "Cst M",
+          "courseNumber": 252,
+          "courseCode": "CST_M 252",
+          "credits": "4",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "2823",
+              "sln": 2823,
+              "sectionNumber": 1,
+              "courseCode": "CST_M 252",
+              "courseName": "Construction Administration and Documentation",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,TU,W,TH",
+              "time": "09:00 - 10:53",
+              "meetings": [
+                {
+                  "days": "M,TU,W,TH",
+                  "time": "09:00 - 10:53"
+                }
+              ],
+              "location": "CARP 220",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2824",
+              "sln": 2824,
+              "sectionNumber": 1,
+              "courseCode": "CST_M 252",
+              "courseName": "Construction Administration and Documentation",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "M,TU,W,TH",
+              "time": "11:00 - 12:15",
+              "meetings": [
+                {
+                  "days": "M,TU,W,TH",
+                  "time": "11:00 - 12:15"
+                }
+              ],
+              "location": "CARP 220",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Estimating I",
+          "subject": "CST_M",
+          "subjectPrefix": "Cst M",
+          "courseNumber": 370,
+          "courseCode": "CST_M 370",
+          "credits": "3",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "2825",
+              "sln": 2825,
+              "sectionNumber": 1,
+              "courseCode": "CST_M 370",
+              "courseName": "Estimating I",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "M,TU,W,TH",
+              "time": "12:15 - 13:20",
+              "meetings": [
+                {
+                  "days": "M,TU,W,TH",
+                  "time": "12:15 - 13:20"
+                }
+              ],
+              "location": "CARP 220",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2826",
+              "sln": 2826,
+              "sectionNumber": 1,
+              "courseCode": "CST_M 370",
+              "courseName": "Estimating I",
+              "credits": "3",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "M,TU,W,TH",
+              "time": "13:30 - 15:00",
+              "meetings": [
+                {
+                  "days": "M,TU,W,TH",
+                  "time": "13:30 - 15:00"
+                }
+              ],
+              "location": "",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
               }
             }
           ]
@@ -6746,7 +6913,7 @@
               },
               "dates": {
                 "start": "May 21",
-                "end": "Jun 11"
+                "end": "Jun 06"
               }
             }
           ]
