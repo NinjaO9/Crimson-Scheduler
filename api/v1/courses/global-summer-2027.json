@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T20:18:29.256149+00:00",
+  "generatedAt": "2026-12-07T21:19:30.450597+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -6783,6 +6783,59 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jun 20"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "FS",
+      "courses": [
+        {
+          "course": "Science on Your Plate",
+          "subject": "FS",
+          "subjectPrefix": "FS",
+          "courseNumber": 201,
+          "courseCode": "FS 201",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3222",
+              "sln": 3222,
+              "sectionNumber": 1,
+              "courseCode": "FS 201",
+              "courseName": "Science on Your Plate",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A QUINN",
+              "instructors": [
+                "A QUINN"
+              ],
+              "ucore": "BSCI",
+              "coop": true,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 27"
               }
             }
           ]
