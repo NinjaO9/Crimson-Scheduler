@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T21:19:30.424101+00:00",
+  "generatedAt": "2026-12-07T22:17:12.311560+00:00",
   "campus": "Global",
   "term": "Spring 2027",
   "subjects": [
@@ -4454,10 +4454,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 30,
-                "available": 29,
-                "label": "1/30"
+                "available": 28,
+                "label": "2/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4526,10 +4526,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 14,
-                "available": 8,
-                "label": "6/14"
+                "available": 7,
+                "label": "7/14"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4574,10 +4574,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 13,
+                "taken": 14,
                 "total": 37,
-                "available": 24,
-                "label": "13/37"
+                "available": 23,
+                "label": "14/37"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5250,10 +5250,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 40,
-                "available": 29,
-                "label": "11/40"
+                "available": 28,
+                "label": "12/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5887,10 +5887,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 24,
+                "taken": 25,
                 "total": 48,
-                "available": 24,
-                "label": "24/48"
+                "available": 23,
+                "label": "25/48"
               },
               "dates": {
                 "start": "Jan 11",
@@ -6031,10 +6031,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 8,
+                "taken": 9,
                 "total": 20,
-                "available": 12,
-                "label": "8/20"
+                "available": 11,
+                "label": "9/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -6249,10 +6249,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 10,
+                "taken": 11,
                 "total": 30,
-                "available": 20,
-                "label": "10/30"
+                "available": 19,
+                "label": "11/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -7245,10 +7245,10 @@
               "coop": true,
               "footnotes": "V",
               "seats": {
-                "taken": 37,
+                "taken": 38,
                 "total": 68,
-                "available": 31,
-                "label": "37/68"
+                "available": 30,
+                "label": "38/68"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12385,10 +12385,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 16,
+                "taken": 15,
                 "total": 16,
-                "available": 0,
-                "label": "16/16"
+                "available": 1,
+                "label": "15/16"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14505,10 +14505,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 15,
-                "available": 9,
-                "label": "6/15"
+                "available": 8,
+                "label": "7/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16426,10 +16426,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 30,
+                "taken": 31,
                 "total": 45,
-                "available": 15,
-                "label": "30/45"
+                "available": 14,
+                "label": "31/45"
               },
               "dates": {
                 "start": "Mar 08",
@@ -25404,6 +25404,54 @@
                 "total": 3,
                 "available": 3,
                 "label": "0/3"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Problems",
+          "subject": "SPEC_ED",
+          "subjectPrefix": "Sp Ed",
+          "courseNumber": 499,
+          "courseCode": "SPEC_ED 499",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "10513",
+              "sln": 10513,
+              "sectionNumber": 1,
+              "courseCode": "SPEC_ED 499",
+              "courseName": "Special Problems",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J TAYLOR",
+              "instructors": [
+                "J TAYLOR"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VS",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
               },
               "dates": {
                 "start": "Jan 11",

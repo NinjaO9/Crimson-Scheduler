@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T21:19:30.450597+00:00",
+  "generatedAt": "2026-12-07T22:17:12.338639+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -5511,6 +5511,43 @@
               "dates": {
                 "start": "Jun 21",
                 "end": "Aug 01"
+              }
+            },
+            {
+              "sectionId": "3208",
+              "sln": 3208,
+              "sectionNumber": 2,
+              "courseCode": "ENGLISH 354",
+              "courseName": "Digital Storytelling",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J SANDERS",
+              "instructors": [
+                "J SANDERS"
+              ],
+              "ucore": "ARTS",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
               }
             }
           ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T21:19:30.851392+00:00",
+  "generatedAt": "2026-12-07T22:17:12.746809+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -1241,6 +1241,43 @@
           "hasRequiredLab": false,
           "sections": [
             {
+              "sectionId": "2312",
+              "sln": 2312,
+              "sectionNumber": 1,
+              "courseCode": "BIOLOGY 500",
+              "courseName": "Seminar",
+              "credits": "1",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "T CHEEKE",
+              "instructors": [
+                "T CHEEKE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 1,
+                "total": 5,
+                "available": 4,
+                "label": "1/5"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
               "sectionId": "3575",
               "sln": 3575,
               "sectionNumber": 2,
@@ -1259,9 +1296,9 @@
                 }
               ],
               "location": "VC   TRI",
-              "instructor": "E SWEET",
+              "instructor": "T CHEEKE",
               "instructors": [
-                "E SWEET"
+                "T CHEEKE"
               ],
               "ucore": "",
               "coop": false,
@@ -1507,10 +1544,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 2,
+                "taken": 3,
                 "total": 5,
-                "available": 3,
-                "label": "2/5"
+                "available": 2,
+                "label": "3/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4061,10 +4098,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 26,
                 "total": 30,
-                "available": 5,
-                "label": "25/30"
+                "available": 4,
+                "label": "26/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4098,10 +4135,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 26,
                 "total": 30,
-                "available": 5,
-                "label": "25/30"
+                "available": 4,
+                "label": "26/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4277,10 +4314,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 13,
+                "taken": 14,
                 "total": 40,
-                "available": 27,
-                "label": "13/40"
+                "available": 26,
+                "label": "14/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4373,10 +4410,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 12,
+                "taken": 13,
                 "total": 28,
-                "available": 16,
-                "label": "12/28"
+                "available": 15,
+                "label": "13/28"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4421,10 +4458,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 16,
+                "taken": 17,
                 "total": 30,
-                "available": 14,
-                "label": "16/30"
+                "available": 13,
+                "label": "17/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4458,10 +4495,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 16,
+                "taken": 17,
                 "total": 30,
-                "available": 14,
-                "label": "16/30"
+                "available": 13,
+                "label": "17/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5123,6 +5160,54 @@
                 "total": 10,
                 "available": 10,
                 "label": "0/10"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Problems",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 499,
+          "courseCode": "CPT_S 499",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2194",
+              "sln": 2194,
+              "sectionNumber": 1,
+              "courseCode": "CPT_S 499",
+              "courseName": "Special Problems",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L DE LA TORRE",
+              "instructors": [
+                "L DE LA TORRE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 1,
+                "total": 5,
+                "available": 4,
+                "label": "1/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13083,10 +13168,10 @@
               "coop": true,
               "footnotes": "",
               "seats": {
-                "taken": 54,
+                "taken": 53,
                 "total": 60,
-                "available": 6,
-                "label": "54/60"
+                "available": 7,
+                "label": "53/60"
               },
               "dates": {
                 "start": "Jan 11",
@@ -18786,10 +18871,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 61,
+                "taken": 62,
                 "total": 72,
-                "available": 11,
-                "label": "61/72"
+                "available": 10,
+                "label": "62/72"
               },
               "dates": {
                 "start": "Jan 11",
@@ -18902,10 +18987,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 12,
+                "taken": 13,
                 "total": 24,
-                "available": 12,
-                "label": "12/24"
+                "available": 11,
+                "label": "13/24"
               },
               "dates": {
                 "start": "Jan 11",
