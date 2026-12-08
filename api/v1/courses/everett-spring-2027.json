@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T01:19:32.230791+00:00",
+  "generatedAt": "2026-12-08T02:19:20.330463+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -2144,6 +2144,52 @@
                 "total": 15,
                 "available": 13,
                 "label": "2/15"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Cyber Security of Wireless and Distributed Systems",
+          "subject": "CPT_S",
+          "subjectPrefix": "Cpt S",
+          "courseNumber": 427,
+          "courseCode": "CPT_S 427",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12214",
+              "sln": 12214,
+              "sectionNumber": 2,
+              "courseCode": "CPT_S 427",
+              "courseName": "Cyber Security of Wireless and Distributed Systems",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W,F",
+              "time": "15:10 - 16:00",
+              "meetings": [
+                {
+                  "days": "M,W,F",
+                  "time": "15:10 - 16:00"
+                }
+              ],
+              "location": "GUC  EVE",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
               },
               "dates": {
                 "start": "Jan 11",
