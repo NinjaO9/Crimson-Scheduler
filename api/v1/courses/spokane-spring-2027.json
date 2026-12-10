@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:16:05.672182+00:00",
+  "generatedAt": "2026-12-10T19:17:34.194347+00:00",
   "campus": "Spokane",
   "term": "Spring 2027",
   "subjects": [
@@ -8852,9 +8852,13 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "TU",
-              "time": "09:30 - 11:50",
+              "days": "TU,TU",
+              "time": "09:30 - 11:50;09:30 - 11:50",
               "meetings": [
+                {
+                  "days": "TU",
+                  "time": "09:30 - 11:50"
+                },
                 {
                   "days": "TU",
                   "time": "09:30 - 11:50"
@@ -8889,9 +8893,13 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "TU",
-              "time": "13:10 - 15:30",
+              "days": "TU,TU",
+              "time": "13:10 - 15:30;13:10 - 15:30",
               "meetings": [
+                {
+                  "days": "TU",
+                  "time": "13:10 - 15:30"
+                },
                 {
                   "days": "TU",
                   "time": "13:10 - 15:30"
@@ -8926,9 +8934,13 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "TU",
-              "time": "15:40 - 18:00",
+              "days": "TU,TU",
+              "time": "15:40 - 18:00;15:40 - 18:00",
               "meetings": [
+                {
+                  "days": "TU",
+                  "time": "15:40 - 18:00"
+                },
                 {
                   "days": "TU",
                   "time": "15:40 - 18:00"
@@ -8963,9 +8975,13 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "W",
-              "time": "15:10 - 17:30",
+              "days": "W,W",
+              "time": "15:10 - 17:30;15:10 - 17:30",
               "meetings": [
+                {
+                  "days": "W",
+                  "time": "15:10 - 17:30"
+                },
                 {
                   "days": "W",
                   "time": "15:10 - 17:30"
@@ -12753,7 +12769,7 @@
                   "time": "10:35 - 11:50"
                 }
               ],
-              "location": "SCRS 216",
+              "location": "SNRS 203",
               "instructor": "K CABBAGE",
               "instructors": [
                 "K CABBAGE"
@@ -12849,7 +12865,7 @@
                   "time": "13:10 - 14:25"
                 }
               ],
-              "location": "SCRS 216",
+              "location": "SNRS 203",
               "instructor": "A WINKLE",
               "instructors": [
                 "A WINKLE"
@@ -13314,10 +13330,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 25,
-                "available": 25,
-                "label": "0/25"
+                "available": 24,
+                "label": "1/25"
               },
               "dates": {
                 "start": "Jan 04",
@@ -13602,10 +13618,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 18,
+                "taken": 19,
                 "total": 54,
-                "available": 36,
-                "label": "18/54"
+                "available": 35,
+                "label": "19/54"
               },
               "dates": {
                 "start": "Jan 11",

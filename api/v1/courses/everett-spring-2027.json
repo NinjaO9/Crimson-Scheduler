@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:16:05.292540+00:00",
+  "generatedAt": "2026-12-10T19:17:33.823824+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -589,10 +589,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 8,
-                "available": 7,
-                "label": "1/8"
+                "available": 6,
+                "label": "2/8"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2826,56 +2826,7 @@
     },
     {
       "subject": "CROP_SCI",
-      "courses": [
-        {
-          "course": "Crop Growth and Development",
-          "subject": "CROP_SCI",
-          "subjectPrefix": "CropS",
-          "courseNumber": 202,
-          "courseCode": "CROP_SCI 202",
-          "credits": "4",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "3822",
-              "sln": 3822,
-              "sectionNumber": 1,
-              "courseCode": "CROP_SCI 202",
-              "courseName": "Crop Growth and Development",
-              "credits": "4",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "M,W,F",
-              "time": "09:10 - 10:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "09:10 - 10:00"
-                }
-              ],
-              "location": "EVRT 440",
-              "instructor": "C PEACE",
-              "instructors": [
-                "C PEACE"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 0,
-                "total": 7,
-                "available": 7,
-                "label": "0/7"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        }
-      ]
+      "courses": []
     },
     {
       "subject": "DATA",
@@ -5701,8 +5652,10 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "D JHA",
+              "instructors": [
+                "D JHA"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "",
@@ -5825,89 +5778,6 @@
     {
       "subject": "HORT",
       "courses": [
-        {
-          "course": "Crop Growth and Development",
-          "subject": "HORT",
-          "subjectPrefix": "Hort",
-          "courseNumber": 202,
-          "courseCode": "HORT 202",
-          "credits": "4",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "3859",
-              "sln": 3859,
-              "sectionNumber": 1,
-              "courseCode": "HORT 202",
-              "courseName": "Crop Growth and Development",
-              "credits": "4",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "M,W,F",
-              "time": "09:10 - 10:00",
-              "meetings": [
-                {
-                  "days": "M,W,F",
-                  "time": "09:10 - 10:00"
-                }
-              ],
-              "location": "EVRT 440",
-              "instructor": "C PEACE",
-              "instructors": [
-                "C PEACE"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 3,
-                "total": 7,
-                "available": 4,
-                "label": "3/7"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "2094",
-              "sln": 2094,
-              "sectionNumber": 1,
-              "courseCode": "HORT 202",
-              "courseName": "Crop Growth and Development",
-              "credits": "4",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "M",
-              "time": "14:30 - 17:20",
-              "meetings": [
-                {
-                  "days": "M",
-                  "time": "14:30 - 17:20"
-                }
-              ],
-              "location": "",
-              "instructor": "",
-              "instructors": [],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "X",
-              "seats": {
-                "taken": 3,
-                "total": 7,
-                "available": 4,
-                "label": "3/7"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
         {
           "course": "Greenhouse Management and Crop Production",
           "subject": "HORT",
