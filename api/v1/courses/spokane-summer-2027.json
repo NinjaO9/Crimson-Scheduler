@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T15:16:13.276376+00:00",
+  "generatedAt": "2026-12-10T16:19:38.586691+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
@@ -616,6 +616,54 @@
       "subject": "SHS",
       "courses": [
         {
+          "course": "Pediatric Special Populations in Speech Language Pathology",
+          "subject": "SHS",
+          "subjectPrefix": "SHS",
+          "courseNumber": 557,
+          "courseCode": "SHS 557",
+          "credits": "2",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1807",
+              "sln": 1807,
+              "sectionNumber": 1,
+              "courseCode": "SHS 557",
+              "courseName": "Pediatric Special Populations in Speech Language Pathology",
+              "credits": "2",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W",
+              "time": "10:30 - 12:45",
+              "meetings": [
+                {
+                  "days": "M,W",
+                  "time": "10:30 - 12:45"
+                }
+              ],
+              "location": "SHSB 125E",
+              "instructor": "A MEREDITH",
+              "instructors": [
+                "A MEREDITH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
           "course": "On-Campus Clinical Practicum",
           "subject": "SHS",
           "subjectPrefix": "SHS",
@@ -790,6 +838,102 @@
               "dates": {
                 "start": "Mar 22",
                 "end": "Jun 04"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Advanced Internship in Speech-Language Pathology",
+          "subject": "SHS",
+          "subjectPrefix": "SHS",
+          "courseNumber": 570,
+          "courseCode": "SHS 570",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1809",
+              "sln": 1809,
+              "sectionNumber": 1,
+              "courseCode": "SHS 570",
+              "courseName": "Advanced Internship in Speech-Language Pathology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "D ALGEO",
+              "instructors": [
+                "D ALGEO"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Topics in Speech and Hearing Sciences",
+          "subject": "SHS",
+          "subjectPrefix": "SHS",
+          "courseNumber": 590,
+          "courseCode": "SHS 590",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1810",
+              "sln": 1810,
+              "sectionNumber": 1,
+              "courseCode": "SHS 590",
+              "courseName": "Special Topics in Speech and Hearing Sciences",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W",
+              "time": "08:10 - 10:15",
+              "meetings": [
+                {
+                  "days": "M,W",
+                  "time": "08:10 - 10:15"
+                }
+              ],
+              "location": "SHSB 125E",
+              "instructor": "R KEIFER",
+              "instructors": [
+                "R KEIFER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
               }
             }
           ]
