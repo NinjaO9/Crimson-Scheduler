@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:19:11.502605+00:00",
+  "generatedAt": "2026-12-11T16:16:27.917384+00:00",
   "campus": "Global",
   "term": "Spring 2027",
   "subjects": [
@@ -5676,10 +5676,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 18,
-                "available": 15,
-                "label": "3/18"
+                "available": 14,
+                "label": "4/18"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5724,10 +5724,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 4,
+                "taken": 5,
                 "total": 18,
-                "available": 14,
-                "label": "4/18"
+                "available": 13,
+                "label": "5/18"
               },
               "dates": {
                 "start": "Jan 11",
@@ -6491,10 +6491,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 0,
-                "total": 15,
-                "available": 15,
-                "label": "0/15"
+                "taken": 3,
+                "total": 4,
+                "available": 1,
+                "label": "3/4"
               },
               "dates": {
                 "start": "Jan 11",
@@ -6864,10 +6864,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 25,
-                "available": 16,
-                "label": "9/25"
+                "available": 15,
+                "label": "10/25"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8971,10 +8971,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 30,
-                "available": 19,
-                "label": "11/30"
+                "available": 18,
+                "label": "12/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9115,10 +9115,10 @@
               "coop": false,
               "footnotes": "VX",
               "seats": {
-                "taken": 26,
+                "taken": 28,
                 "total": 28,
-                "available": 2,
-                "label": "26/28"
+                "available": 0,
+                "label": "28/28"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10500,10 +10500,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 40,
-                "available": 31,
-                "label": "9/40"
+                "available": 30,
+                "label": "10/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10644,10 +10644,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 17,
+                "taken": 18,
                 "total": 30,
-                "available": 13,
-                "label": "17/30"
+                "available": 12,
+                "label": "18/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10937,10 +10937,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 27,
+                "taken": 26,
                 "total": 97,
-                "available": 70,
-                "label": "27/97"
+                "available": 71,
+                "label": "26/97"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10974,10 +10974,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 9,
+                "taken": 11,
                 "total": 100,
-                "available": 91,
-                "label": "9/100"
+                "available": 89,
+                "label": "11/100"
               },
               "dates": {
                 "start": "Mar 08",
@@ -11022,10 +11022,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 27,
+                "taken": 28,
                 "total": 148,
-                "available": 121,
-                "label": "27/148"
+                "available": 120,
+                "label": "28/148"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11059,10 +11059,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 100,
-                "available": 89,
-                "label": "11/100"
+                "available": 88,
+                "label": "12/100"
               },
               "dates": {
                 "start": "Mar 08",
@@ -11382,10 +11382,58 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 7,
+                "taken": 8,
                 "total": 30,
-                "available": 23,
-                "label": "7/30"
+                "available": 22,
+                "label": "8/30"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "The Economics of Gaming",
+          "subject": "ECONS",
+          "subjectPrefix": "EconS",
+          "courseNumber": 329,
+          "courseCode": "ECONS 329",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12225",
+              "sln": 12225,
+              "sectionNumber": 1,
+              "courseCode": "ECONS 329",
+              "courseName": "The Economics of Gaming",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "V ARIF",
+              "instructors": [
+                "V ARIF"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11574,10 +11622,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 49,
-                "available": 43,
-                "label": "6/49"
+                "available": 42,
+                "label": "7/49"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11898,10 +11946,10 @@
               "coop": false,
               "footnotes": "VS",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 30,
-                "available": 19,
-                "label": "11/30"
+                "available": 18,
+                "label": "12/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11946,10 +11994,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 10,
+                "taken": 11,
                 "total": 18,
-                "available": 8,
-                "label": "10/18"
+                "available": 7,
+                "label": "11/18"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12282,10 +12330,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 13,
+                "taken": 14,
                 "total": 23,
-                "available": 10,
-                "label": "13/23"
+                "available": 9,
+                "label": "14/23"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12759,10 +12807,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 8,
+                "taken": 10,
                 "total": 11,
-                "available": 3,
-                "label": "8/11"
+                "available": 1,
+                "label": "10/11"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13066,10 +13114,10 @@
               "coop": false,
               "footnotes": "CV",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 14,
-                "available": 5,
-                "label": "9/14"
+                "available": 4,
+                "label": "10/14"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13114,10 +13162,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 18,
+                "taken": 19,
                 "total": 20,
-                "available": 2,
-                "label": "18/20"
+                "available": 1,
+                "label": "19/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13640,10 +13688,10 @@
               "coop": true,
               "footnotes": "V",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 15,
-                "available": 15,
-                "label": "0/15"
+                "available": 14,
+                "label": "1/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13789,10 +13837,10 @@
               "coop": false,
               "footnotes": "CV",
               "seats": {
-                "taken": 27,
+                "taken": 28,
                 "total": 30,
-                "available": 3,
-                "label": "27/30"
+                "available": 2,
+                "label": "28/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13863,10 +13911,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 27,
+                "taken": 28,
                 "total": 30,
-                "available": 3,
-                "label": "27/30"
+                "available": 2,
+                "label": "28/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -13948,10 +13996,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 38,
+                "taken": 39,
                 "total": 55,
-                "available": 17,
-                "label": "38/55"
+                "available": 16,
+                "label": "39/55"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14092,10 +14140,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 22,
+                "taken": 24,
                 "total": 50,
-                "available": 28,
-                "label": "22/50"
+                "available": 26,
+                "label": "24/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14188,10 +14236,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 50,
+                "taken": 52,
                 "total": 60,
-                "available": 10,
-                "label": "50/60"
+                "available": 8,
+                "label": "52/60"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14236,10 +14284,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 30,
+                "taken": 39,
                 "total": 40,
-                "available": 10,
-                "label": "30/40"
+                "available": 1,
+                "label": "39/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14380,10 +14428,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 39,
+                "taken": 41,
                 "total": 50,
-                "available": 11,
-                "label": "39/50"
+                "available": 9,
+                "label": "41/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15280,10 +15328,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 21,
+                "taken": 24,
                 "total": 50,
-                "available": 29,
-                "label": "21/50"
+                "available": 26,
+                "label": "24/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15317,10 +15365,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 50,
-                "available": 39,
-                "label": "11/50"
+                "available": 38,
+                "label": "12/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15557,10 +15605,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 33,
+                "taken": 34,
                 "total": 35,
-                "available": 2,
-                "label": "33/35"
+                "available": 1,
+                "label": "34/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15653,10 +15701,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 36,
+                "taken": 40,
                 "total": 40,
-                "available": 4,
-                "label": "36/40"
+                "available": 0,
+                "label": "40/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15749,10 +15797,10 @@
               "coop": false,
               "footnotes": "VX",
               "seats": {
-                "taken": 27,
+                "taken": 30,
                 "total": 30,
-                "available": 3,
-                "label": "27/30"
+                "available": 0,
+                "label": "30/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15797,10 +15845,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 25,
+                "taken": 26,
                 "total": 35,
-                "available": 10,
-                "label": "25/35"
+                "available": 9,
+                "label": "26/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16663,10 +16711,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 20,
+                "taken": 22,
                 "total": 35,
-                "available": 15,
-                "label": "20/35"
+                "available": 13,
+                "label": "22/35"
               },
               "dates": {
                 "start": "Mar 08",
@@ -16748,10 +16796,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 28,
+                "taken": 29,
                 "total": 35,
-                "available": 7,
-                "label": "28/35"
+                "available": 6,
+                "label": "29/35"
               },
               "dates": {
                 "start": "Mar 08",
@@ -18778,10 +18826,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 14,
+                "taken": 15,
                 "total": 45,
-                "available": 31,
-                "label": "14/45"
+                "available": 30,
+                "label": "15/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -18990,10 +19038,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 45,
-                "available": 40,
-                "label": "5/45"
+                "available": 39,
+                "label": "6/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -19064,10 +19112,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 45,
-                "available": 40,
-                "label": "5/45"
+                "available": 39,
+                "label": "6/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -20496,10 +20544,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 35,
+                "taken": 36,
                 "total": 45,
-                "available": 10,
-                "label": "35/45"
+                "available": 9,
+                "label": "36/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -20640,10 +20688,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 19,
+                "taken": 21,
                 "total": 29,
-                "available": 10,
-                "label": "19/29"
+                "available": 8,
+                "label": "21/29"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21315,10 +21363,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 14,
+                "taken": 15,
                 "total": 15,
-                "available": 1,
-                "label": "14/15"
+                "available": 0,
+                "label": "15/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21458,10 +21506,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 17,
+                "taken": 18,
                 "total": 50,
-                "available": 33,
-                "label": "17/50"
+                "available": 32,
+                "label": "18/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21650,10 +21698,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 35,
+                "taken": 36,
                 "total": 50,
-                "available": 15,
-                "label": "35/50"
+                "available": 14,
+                "label": "36/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21698,10 +21746,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 20,
+                "taken": 19,
                 "total": 49,
-                "available": 29,
-                "label": "20/49"
+                "available": 30,
+                "label": "19/49"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21746,10 +21794,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 15,
+                "taken": 16,
                 "total": 30,
-                "available": 15,
-                "label": "15/30"
+                "available": 14,
+                "label": "16/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -21938,10 +21986,10 @@
               "coop": false,
               "footnotes": "VS",
               "seats": {
-                "taken": 2,
+                "taken": 3,
                 "total": 20,
-                "available": 18,
-                "label": "2/20"
+                "available": 17,
+                "label": "3/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -22863,10 +22911,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 54,
+                "taken": 55,
                 "total": 75,
-                "available": 21,
-                "label": "54/75"
+                "available": 20,
+                "label": "55/75"
               },
               "dates": {
                 "start": "Jan 11",
@@ -22911,10 +22959,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 65,
+                "taken": 66,
                 "total": 75,
-                "available": 10,
-                "label": "65/75"
+                "available": 9,
+                "label": "66/75"
               },
               "dates": {
                 "start": "Jan 11",
@@ -22959,10 +23007,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 34,
+                "taken": 36,
                 "total": 75,
-                "available": 41,
-                "label": "34/75"
+                "available": 39,
+                "label": "36/75"
               },
               "dates": {
                 "start": "Jan 11",
@@ -25840,10 +25888,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 10,
-                "available": 7,
-                "label": "3/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -25994,10 +26042,10 @@
               "coop": true,
               "footnotes": "VX",
               "seats": {
-                "taken": 3,
+                "taken": 5,
                 "total": 50,
-                "available": 47,
-                "label": "3/50"
+                "available": 45,
+                "label": "5/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -26043,9 +26091,9 @@
               "footnotes": "V",
               "seats": {
                 "taken": 7,
-                "total": 49,
-                "available": 42,
-                "label": "7/49"
+                "total": 46,
+                "available": 39,
+                "label": "7/46"
               },
               "dates": {
                 "start": "Jan 11",

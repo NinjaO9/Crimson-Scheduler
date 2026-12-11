@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:19:11.525578+00:00",
+  "generatedAt": "2026-12-11T16:16:27.945538+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -11432,6 +11432,91 @@
       "subject": "SHS",
       "courses": [
         {
+          "course": "American Sign Language I",
+          "subject": "SHS",
+          "subjectPrefix": "SHS",
+          "courseNumber": 201,
+          "courseCode": "SHS 201",
+          "credits": "4",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2567",
+              "sln": 2567,
+              "sectionNumber": 1,
+              "courseCode": "SHS 201",
+              "courseName": "American Sign Language I",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M RATSCH",
+              "instructors": [
+                "M RATSCH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "2568",
+              "sln": 2568,
+              "sectionNumber": 2,
+              "courseCode": "SHS 201",
+              "courseName": "American Sign Language I",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M RATSCH",
+              "instructors": [
+                "M RATSCH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Jul 31",
+                "end": "Aug 22"
+              }
+            }
+          ]
+        },
+        {
           "course": "American Sign Language II",
           "subject": "SHS",
           "subjectPrefix": "SHS",
@@ -11512,6 +11597,54 @@
               "dates": {
                 "start": "Jul 31",
                 "end": "Aug 22"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Special Topics in Speech and Hearing Sciences",
+          "subject": "SHS",
+          "subjectPrefix": "SHS",
+          "courseNumber": 450,
+          "courseCode": "SHS 450",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2571",
+              "sln": 2571,
+              "sectionNumber": 1,
+              "courseCode": "SHS 450",
+              "courseName": "Special Topics in Speech and Hearing Sciences",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M RATSCH",
+              "instructors": [
+                "M RATSCH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 12,
+                "available": 12,
+                "label": "0/12"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
               }
             }
           ]
