@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T20:17:27.230391+00:00",
+  "generatedAt": "2026-12-14T21:16:51.416262+00:00",
   "campus": "Pullman",
   "term": "Fall 2026",
   "subjects": [
@@ -120076,6 +120076,57 @@
     {
       "subject": "NSE",
       "courses": []
+    },
+    {
+      "subject": "NURS_FPC",
+      "courses": [
+        {
+          "course": "RN-BSN EXAM",
+          "subject": "NURS_FPC",
+          "subjectPrefix": "NURFP",
+          "courseNumber": 399,
+          "courseCode": "NURS_FPC 399",
+          "credits": "32",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12777",
+              "sln": 12777,
+              "sectionNumber": 1,
+              "courseCode": "NURS_FPC 399",
+              "courseName": "RN-BSN EXAM",
+              "credits": "32",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Aug 24",
+                "end": "Dec 11"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "subject": "PHIL",
