@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T15:19:06.156966+00:00",
+  "generatedAt": "2026-12-14T16:18:02.101436+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
@@ -606,6 +606,57 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "NURS_FPC",
+      "courses": [
+        {
+          "course": "Contemporary Nursing",
+          "subject": "NURS_FPC",
+          "subjectPrefix": "NURFP",
+          "courseNumber": 360,
+          "courseCode": "NURS_FPC 360",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3014",
+              "sln": 3014,
+              "sectionNumber": 1,
+              "courseCode": "NURS_FPC 360",
+              "courseName": "Contemporary Nursing",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Jun 28",
+                "end": "Aug 15"
               }
             }
           ]
