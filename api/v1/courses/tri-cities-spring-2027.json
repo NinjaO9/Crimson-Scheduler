@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T21:19:32.472235+00:00",
+  "generatedAt": "2026-12-15T22:19:22.356253+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -236,10 +236,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
+                "taken": 36,
                 "total": 60,
-                "available": 25,
-                "label": "35/60"
+                "available": 24,
+                "label": "36/60"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9617,6 +9617,43 @@
                 "total": 24,
                 "available": 9,
                 "label": "15/24"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "8162",
+              "sln": 8162,
+              "sectionNumber": 2,
+              "courseCode": "ENTOM 351",
+              "courseName": "Ecological and Integrated Pest Management",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A FELSOT",
+              "instructors": [
+                "A FELSOT"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
