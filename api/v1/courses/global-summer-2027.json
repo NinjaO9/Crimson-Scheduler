@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T23:18:43.305696+00:00",
+  "generatedAt": "2026-12-15T00:15:58.998828+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -9712,6 +9712,380 @@
               "dates": {
                 "start": "Jun 21",
                 "end": "Aug 01"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "MBIOS",
+      "courses": [
+        {
+          "course": "Introductory Microbiology",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 101,
+          "courseCode": "MBIOS 101",
+          "credits": "4",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "2584",
+              "sln": 2584,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 101",
+              "courseName": "Introductory Microbiology",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A REDISKE",
+              "instructors": [
+                "A REDISKE"
+              ],
+              "ucore": "BSCI",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 45,
+                "available": 45,
+                "label": "0/45"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 04"
+              }
+            },
+            {
+              "sectionId": "2585",
+              "sln": 2585,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 101",
+              "courseName": "Introductory Microbiology",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A REDISKE",
+              "instructors": [
+                "A REDISKE"
+              ],
+              "ucore": "BSCI",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 45,
+                "available": 45,
+                "label": "0/45"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 04"
+              }
+            }
+          ]
+        },
+        {
+          "course": "General Genetics",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 301,
+          "courseCode": "MBIOS 301",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2344",
+              "sln": 2344,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 301",
+              "courseName": "General Genetics",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S THOMAS",
+              "instructors": [
+                "S THOMAS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VX",
+              "seats": {
+                "taken": 0,
+                "total": 70,
+                "available": 70,
+                "label": "0/70"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 04"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Introductory Biochemistry",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 303,
+          "courseCode": "MBIOS 303",
+          "credits": "4",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2586",
+              "sln": 2586,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 303",
+              "courseName": "Introductory Biochemistry",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 100,
+                "available": 100,
+                "label": "0/100"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 15"
+              }
+            }
+          ]
+        },
+        {
+          "course": "General Microbiology",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 305,
+          "courseCode": "MBIOS 305",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2587",
+              "sln": 2587,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 305",
+              "courseName": "General Microbiology",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "M EDERER",
+              "instructors": [
+                "M EDERER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 70,
+                "available": 70,
+                "label": "0/70"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 15"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Cell and Molecular Laboratory",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 360,
+          "courseCode": "MBIOS 360",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "3228",
+              "sln": 3228,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 360",
+              "courseName": "Cell and Molecular Laboratory",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 04"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Cell Biology",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 401,
+          "courseCode": "MBIOS 401",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2588",
+              "sln": 2588,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 401",
+              "courseName": "Cell Biology",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "E SHELDEN",
+              "instructors": [
+                "E SHELDEN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 45,
+                "available": 45,
+                "label": "0/45"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 15"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Cell Biology",
+          "subject": "MBIOS",
+          "subjectPrefix": "MBioS",
+          "courseNumber": 501,
+          "courseCode": "MBIOS 501",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2589",
+              "sln": 2589,
+              "sectionNumber": 1,
+              "courseCode": "MBIOS 501",
+              "courseName": "Cell Biology",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "E SHELDEN",
+              "instructors": [
+                "E SHELDEN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 15"
               }
             }
           ]
