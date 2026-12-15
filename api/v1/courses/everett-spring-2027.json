@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T16:17:10.524229+00:00",
+  "generatedAt": "2026-12-15T17:18:35.374425+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -5740,11 +5740,11 @@
               "isLab": false,
               "hasRequiredLab": false,
               "days": "M,W",
-              "time": "10:35 - 11:50",
+              "time": "22:35 - 23:50",
               "meetings": [
                 {
                   "days": "M,W",
-                  "time": "10:35 - 11:50"
+                  "time": "22:35 - 23:50"
                 }
               ],
               "location": "EVRT 340",
@@ -7897,6 +7897,102 @@
                 "total": 2,
                 "available": 2,
                 "label": "0/2"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Bayesian Analysis",
+          "subject": "STAT",
+          "subjectPrefix": "Stat",
+          "courseNumber": 576,
+          "courseCode": "STAT 576",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "7997",
+              "sln": 7997,
+              "sectionNumber": 1,
+              "courseCode": "STAT 576",
+              "courseName": "Bayesian Analysis",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "14:55 - 16:10",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "14:55 - 16:10"
+                }
+              ],
+              "location": "VC   EVE",
+              "instructor": "Y WANG",
+              "instructors": [
+                "Y WANG"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Doctoral Research, Dissertation, and/or Examination",
+          "subject": "STAT",
+          "subjectPrefix": "Stat",
+          "courseNumber": 800,
+          "courseCode": "STAT 800",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2048",
+              "sln": 2048,
+              "sectionNumber": 1,
+              "courseCode": "STAT 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "N DASGUPTA",
+              "instructors": [
+                "N DASGUPTA"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
