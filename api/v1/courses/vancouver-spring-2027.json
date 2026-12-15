@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T20:17:02.816571+00:00",
+  "generatedAt": "2026-12-15T21:19:32.517548+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -1474,6 +1474,41 @@
                 "start": "Jan 11",
                 "end": "Apr 30"
               }
+            },
+            {
+              "sectionId": "3103",
+              "sln": 3103,
+              "sectionNumber": 2,
+              "courseCode": "ART 110",
+              "courseName": "Drawing",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "14:55 - 17:35",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "14:55 - 17:35"
+                }
+              ],
+              "location": "VMMC 107",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "ARTS",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 18,
+                "available": 18,
+                "label": "0/18"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
             }
           ]
         },
@@ -1801,10 +1836,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 2,
-                "available": 2,
-                "label": "0/2"
+                "available": 1,
+                "label": "1/2"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10323,10 +10358,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 5,
-                "available": 4,
-                "label": "1/5"
+                "available": 3,
+                "label": "2/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -18200,10 +18235,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 45,
+                "taken": 47,
                 "total": 47,
-                "available": 2,
-                "label": "45/47"
+                "available": 0,
+                "label": "47/47"
               },
               "dates": {
                 "start": "Jan 11",
@@ -20255,9 +20290,9 @@
                 }
               ],
               "location": "VUB  121",
-              "instructor": "K RENNER",
+              "instructor": "A SA VINHAS",
               "instructors": [
-                "K RENNER"
+                "A SA VINHAS"
               ],
               "ucore": "",
               "coop": false,
