@@ -1,9 +1,200 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T15:19:26.567300+00:00",
+  "generatedAt": "2026-12-16T16:17:12.866306+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
+    {
+      "subject": "ED_AD",
+      "courses": [
+        {
+          "course": "Applied Research for Educational Leaders",
+          "subject": "ED_AD",
+          "subjectPrefix": "Ed Ad",
+          "courseNumber": 539,
+          "courseCode": "ED_AD 539",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1801",
+              "sln": 1801,
+              "sectionNumber": 1,
+              "courseCode": "ED_AD 539",
+              "courseName": "Applied Research for Educational Leaders",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TH",
+              "time": "17:30 - 21:30",
+              "meetings": [
+                {
+                  "days": "TH",
+                  "time": "17:30 - 21:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Financial Management in Education",
+          "subject": "ED_AD",
+          "subjectPrefix": "Ed Ad",
+          "courseNumber": 585,
+          "courseCode": "ED_AD 585",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1836",
+              "sln": 1836,
+              "sectionNumber": 1,
+              "courseCode": "ED_AD 585",
+              "courseName": "Financial Management in Education",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "17:10 - 20:30",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "17:10 - 20:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "The Law and Education",
+          "subject": "ED_AD",
+          "subjectPrefix": "Ed Ad",
+          "courseNumber": 588,
+          "courseCode": "ED_AD 588",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1861",
+              "sln": 1861,
+              "sectionNumber": 1,
+              "courseCode": "ED_AD 588",
+              "courseName": "The Law and Education",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "17:10 - 20:30",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "17:10 - 20:30"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Doctoral Research, Dissertation, and/or Examination",
+          "subject": "ED_AD",
+          "subjectPrefix": "Ed Ad",
+          "courseNumber": 800,
+          "courseCode": "ED_AD 800",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1795",
+              "sln": 1795,
+              "sectionNumber": 1,
+              "courseCode": "ED_AD 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S CALDERONE",
+              "instructors": [
+                "S CALDERONE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 8,
+                "available": 8,
+                "label": "0/8"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "subject": "KINES",
       "courses": [
