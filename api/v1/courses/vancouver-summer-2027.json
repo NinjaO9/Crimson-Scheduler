@@ -1,9 +1,245 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T16:17:12.947169+00:00",
+  "generatedAt": "2026-12-16T17:19:44.767263+00:00",
   "campus": "Vancouver",
   "term": "Summer 2027",
   "subjects": [
+    {
+      "subject": "ED_AD",
+      "courses": [
+        {
+          "course": "Doctoral Research, Dissertation, and/or Examination",
+          "subject": "ED_AD",
+          "subjectPrefix": "Ed Ad",
+          "courseNumber": 800,
+          "courseCode": "ED_AD 800",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1893",
+              "sln": 1893,
+              "sectionNumber": 1,
+              "courseCode": "ED_AD 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S CALDERONE",
+              "instructors": [
+                "S CALDERONE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "KINES",
+      "courses": [
+        {
+          "course": "Methods of Health and Physical Education",
+          "subject": "KINES",
+          "subjectPrefix": "Kines",
+          "courseNumber": 536,
+          "courseCode": "KINES 536",
+          "credits": "2",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1877",
+              "sln": 1877,
+              "sectionNumber": 1,
+              "courseCode": "KINES 536",
+              "courseName": "Methods of Health and Physical Education",
+              "credits": "2",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "16:30 - 18:30",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "16:30 - 18:30"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 25,
+                "available": 25,
+                "label": "0/25"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "MIT",
+      "courses": [
+        {
+          "course": "Integrating Fine Arts into K-8 Curriculum",
+          "subject": "MIT",
+          "subjectPrefix": "MIT",
+          "courseNumber": 535,
+          "courseCode": "MIT 535",
+          "credits": "2",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1878",
+              "sln": 1878,
+              "sectionNumber": 1,
+              "courseCode": "MIT 535",
+              "courseName": "Integrating Fine Arts into K-8 Curriculum",
+              "credits": "2",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "12:00 - 14:20",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "12:00 - 14:20"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 20,
+                "available": 20,
+                "label": "0/20"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Master's Special Problems, Directed Study, and/or Examination",
+          "subject": "MIT",
+          "subjectPrefix": "MIT",
+          "courseNumber": 702,
+          "courseCode": "MIT 702",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1875",
+              "sln": 1875,
+              "sectionNumber": 1,
+              "courseCode": "MIT 702",
+              "courseName": "Master's Special Problems, Directed Study, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "W",
+              "time": "11:00 - 14:20",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "11:00 - 14:20"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            },
+            {
+              "sectionId": "3227",
+              "sln": 3227,
+              "sectionNumber": 2,
+              "courseCode": "MIT 702",
+              "courseName": "Master's Special Problems, Directed Study, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "W",
+              "time": "11:00 - 14:20",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "11:00 - 14:20"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "subject": "NURS_ADV",
       "courses": [
@@ -1455,6 +1691,149 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "TCH_LRN",
+      "courses": [
+        {
+          "course": "Conceptualization of Proportional Thinking",
+          "subject": "TCH_LRN",
+          "subjectPrefix": "T & L",
+          "courseNumber": 434,
+          "courseCode": "TCH_LRN 434",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1959",
+              "sln": 1959,
+              "sectionNumber": 1,
+              "courseCode": "TCH_LRN 434",
+              "courseName": "Conceptualization of Proportional Thinking",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "12:30 - 15:50",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "12:30 - 15:50"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Teaching Concepts of Probability and Statistics",
+          "subject": "TCH_LRN",
+          "subjectPrefix": "T & L",
+          "courseNumber": 463,
+          "courseCode": "TCH_LRN 463",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1880",
+              "sln": 1880,
+              "sectionNumber": 1,
+              "courseCode": "TCH_LRN 463",
+              "courseName": "Teaching Concepts of Probability and Statistics",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,W",
+              "time": "08:30 - 11:50",
+              "meetings": [
+                {
+                  "days": "M,W",
+                  "time": "08:30 - 11:50"
+                }
+              ],
+              "location": "GUC  VAN",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "Jun 21",
+                "end": "Aug 01"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Research Internship in Math/Science Education",
+          "subject": "TCH_LRN",
+          "subjectPrefix": "T & L",
+          "courseNumber": 591,
+          "courseCode": "TCH_LRN 591",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1922",
+              "sln": 1922,
+              "sectionNumber": 1,
+              "courseCode": "TCH_LRN 591",
+              "courseName": "Research Internship in Math/Science Education",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 3,
+                "available": 3,
+                "label": "0/3"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jun 20"
               }
             }
           ]
