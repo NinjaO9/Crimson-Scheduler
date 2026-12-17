@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T23:17:03.759467+00:00",
+  "generatedAt": "2026-12-17T00:17:17.774537+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -44,9 +44,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 45,
-                "total": 45,
-                "available": 0,
-                "label": "45/45"
+                "total": 48,
+                "available": 3,
+                "label": "45/48"
               },
               "dates": {
                 "start": "Jan 11",
@@ -228,10 +228,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 42,
-                "total": 45,
-                "available": 3,
-                "label": "42/45"
+                "taken": 43,
+                "total": 48,
+                "available": 5,
+                "label": "43/48"
               },
               "dates": {
                 "start": "Jan 11",
@@ -276,10 +276,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 38,
-                "total": 40,
-                "available": 2,
-                "label": "38/40"
+                "taken": 39,
+                "total": 45,
+                "available": 6,
+                "label": "39/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -372,10 +372,58 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 36,
+                "taken": 37,
                 "total": 40,
-                "available": 4,
-                "label": "36/40"
+                "available": 3,
+                "label": "37/40"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Accounting Internship",
+          "subject": "ACCTG",
+          "subjectPrefix": "Acctg",
+          "courseNumber": 498,
+          "courseCode": "ACCTG 498",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2624",
+              "sln": 2624,
+              "sectionNumber": 1,
+              "courseCode": "ACCTG 498",
+              "courseName": "Accounting Internship",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L XU",
+              "instructors": [
+                "L XU"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2249,9 +2297,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 37,
-                "total": 40,
-                "available": 3,
-                "label": "37/40"
+                "total": 45,
+                "available": 8,
+                "label": "37/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3795,10 +3843,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 45,
+                "taken": 44,
                 "total": 45,
-                "available": 0,
-                "label": "45/45"
+                "available": 1,
+                "label": "44/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3843,10 +3891,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 38,
+                "taken": 39,
                 "total": 40,
-                "available": 2,
-                "label": "38/40"
+                "available": 1,
+                "label": "39/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3944,10 +3992,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 52,
+                "taken": 53,
                 "total": 72,
-                "available": 20,
-                "label": "52/72"
+                "available": 19,
+                "label": "53/72"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4055,10 +4103,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 24,
-                "available": 13,
-                "label": "11/24"
+                "available": 12,
+                "label": "12/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4104,9 +4152,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 72,
-                "total": 72,
-                "available": 0,
-                "label": "72/72"
+                "total": 96,
+                "available": 24,
+                "label": "72/96"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4218,6 +4266,41 @@
                 "total": 24,
                 "available": 0,
                 "label": "24/24"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "12280",
+              "sln": 12280,
+              "sectionNumber": 4,
+              "courseCode": "CHEM 106",
+              "courseName": "Principles of Chemistry II",
+              "credits": "4",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "F",
+              "time": "13:30 - 16:10",
+              "meetings": [
+                {
+                  "days": "F",
+                  "time": "13:30 - 16:10"
+                }
+              ],
+              "location": "VLSB 220",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 24,
+                "available": 24,
+                "label": "0/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5667,10 +5750,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
+                "taken": 36,
                 "total": 46,
-                "available": 11,
-                "label": "35/46"
+                "available": 10,
+                "label": "36/46"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10057,9 +10140,9 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "A ADAM",
+              "instructor": "S WANG",
               "instructors": [
-                "A ADAM"
+                "S WANG"
               ],
               "ucore": "",
               "coop": false,
@@ -12071,10 +12154,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
-                "total": 35,
-                "available": 0,
-                "label": "35/35"
+                "taken": 36,
+                "total": 38,
+                "available": 2,
+                "label": "36/38"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12109,9 +12192,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 35,
-                "total": 35,
-                "available": 0,
-                "label": "35/35"
+                "total": 36,
+                "available": 1,
+                "label": "35/36"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12354,9 +12437,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 38,
-                "total": 40,
-                "available": 2,
-                "label": "38/40"
+                "total": 45,
+                "available": 7,
+                "label": "38/45"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14111,10 +14194,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
-                "total": 35,
-                "available": 0,
-                "label": "35/35"
+                "taken": 38,
+                "total": 40,
+                "available": 2,
+                "label": "38/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14148,10 +14231,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
-                "total": 35,
+                "taken": 38,
+                "total": 38,
                 "available": 0,
-                "label": "35/35"
+                "label": "38/38"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14185,10 +14268,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 35,
-                "total": 35,
+                "taken": 36,
+                "total": 36,
                 "available": 0,
-                "label": "35/35"
+                "label": "36/36"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14959,10 +15042,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 32,
-                "total": 32,
+                "taken": 34,
+                "total": 34,
                 "available": 0,
-                "label": "32/32"
+                "label": "34/34"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15129,10 +15212,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 30,
-                "total": 30,
+                "taken": 31,
+                "total": 31,
                 "available": 0,
-                "label": "30/30"
+                "label": "31/31"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15440,10 +15523,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 55,
+                "taken": 56,
                 "total": 60,
-                "available": 5,
-                "label": "55/60"
+                "available": 4,
+                "label": "56/60"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15522,10 +15605,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 25,
+                "taken": 26,
                 "total": 30,
-                "available": 5,
-                "label": "25/30"
+                "available": 4,
+                "label": "26/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17452,10 +17535,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 33,
+                "taken": 32,
                 "total": 55,
-                "available": 22,
-                "label": "33/55"
+                "available": 23,
+                "label": "32/55"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17996,9 +18079,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 33,
-                "total": 34,
-                "available": 1,
-                "label": "33/34"
+                "total": 33,
+                "available": 0,
+                "label": "33/33"
               },
               "dates": {
                 "start": "Jan 11",
@@ -19964,9 +20047,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 24,
-                "total": 25,
-                "available": 1,
-                "label": "24/25"
+                "total": 30,
+                "available": 6,
+                "label": "24/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -20347,9 +20430,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 46,
-                "total": 50,
-                "available": 4,
-                "label": "46/50"
+                "total": 55,
+                "available": 9,
+                "label": "46/55"
               },
               "dates": {
                 "start": "Jan 11",
@@ -24651,10 +24734,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 53,
+                "taken": 52,
                 "total": 70,
-                "available": 17,
-                "label": "53/70"
+                "available": 18,
+                "label": "52/70"
               },
               "dates": {
                 "start": "Jan 11",
@@ -25641,7 +25724,7 @@
                   "time": "14:55 - 16:10"
                 }
               ],
-              "location": "VECS 125",
+              "location": "VUB  124",
               "instructor": "K WASHBURN",
               "instructors": [
                 "K WASHBURN"
@@ -25651,9 +25734,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 3,
-                "total": 30,
-                "available": 27,
-                "label": "3/30"
+                "total": 24,
+                "available": 21,
+                "label": "3/24"
               },
               "dates": {
                 "start": "Jan 11",
