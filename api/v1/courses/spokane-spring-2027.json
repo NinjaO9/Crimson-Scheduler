@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T18:15:59.544789+00:00",
+  "generatedAt": "2026-12-17T19:19:24.517970+00:00",
   "campus": "Spokane",
   "term": "Spring 2027",
   "subjects": [
@@ -3925,10 +3925,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 6,
+                "taken": 7,
                 "total": 15,
-                "available": 9,
-                "label": "6/15"
+                "available": 8,
+                "label": "7/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4757,10 +4757,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 10,
-                "available": 5,
-                "label": "5/10"
+                "available": 4,
+                "label": "6/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5043,10 +5043,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 9,
-                "available": 4,
-                "label": "5/9"
+                "available": 3,
+                "label": "6/9"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5080,10 +5080,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 5,
+                "taken": 6,
                 "total": 9,
-                "available": 4,
-                "label": "5/9"
+                "available": 3,
+                "label": "6/9"
               },
               "dates": {
                 "start": "Jan 11",
@@ -5184,10 +5184,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 16,
-                "available": 7,
-                "label": "9/16"
+                "available": 6,
+                "label": "10/16"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9779,10 +9779,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 9,
+                "taken": 10,
                 "total": 20,
-                "available": 11,
-                "label": "9/20"
+                "available": 10,
+                "label": "10/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14943,6 +14943,59 @@
                 "total": 1,
                 "available": 0,
                 "label": "1/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "WRITE",
+      "courses": [
+        {
+          "course": "Advanced Writing Collaborative",
+          "subject": "WRITE",
+          "subjectPrefix": "WRITE",
+          "courseNumber": 302,
+          "courseCode": "WRITE 302",
+          "credits": "1",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "10795",
+              "sln": 10795,
+              "sectionNumber": 1,
+              "courseCode": "WRITE 302",
+              "courseName": "Advanced Writing Collaborative",
+              "credits": "1",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A MITCHELL",
+              "instructors": [
+                "A MITCHELL"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VS",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
