@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T20:17:56.679635+00:00",
+  "generatedAt": "2026-12-18T21:17:15.150698+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -1312,6 +1312,54 @@
                 "total": 20,
                 "available": 15,
                 "label": "5/20"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Crimson Creative: The Student Firm",
+          "subject": "COMSTRAT",
+          "subjectPrefix": "ComSr",
+          "courseNumber": 405,
+          "courseCode": "COMSTRAT 405",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12288",
+              "sln": 12288,
+              "sectionNumber": 1,
+              "courseCode": "COMSTRAT 405",
+              "courseName": "Crimson Creative: The Student Firm",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "12:05 - 13:20",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "12:05 - 13:20"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "J BARNES",
+              "instructors": [
+                "J BARNES"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 4,
+                "available": 4,
+                "label": "0/4"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4665,7 +4713,7 @@
                   "time": "17:15 - 19:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "J JONES",
               "instructors": [
                 "J JONES"
@@ -4761,7 +4809,7 @@
                   "time": "17:15 - 19:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "L MAGPILI",
               "instructors": [
                 "L MAGPILI"
@@ -4801,15 +4849,15 @@
               "component": "Lecture",
               "isLab": false,
               "hasRequiredLab": false,
-              "days": "TU",
+              "days": "W",
               "time": "17:15 - 19:45",
               "meetings": [
                 {
-                  "days": "TU",
+                  "days": "W",
                   "time": "17:15 - 19:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "T AMER",
               "instructors": [
                 "T AMER"
@@ -4857,7 +4905,7 @@
                   "time": "17:15 - 19:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "S ADDISON",
               "instructors": [
                 "S ADDISON"
@@ -8343,10 +8391,10 @@
               "coop": true,
               "footnotes": "X",
               "seats": {
-                "taken": 16,
+                "taken": 17,
                 "total": 25,
-                "available": 9,
-                "label": "16/25"
+                "available": 8,
+                "label": "17/25"
               },
               "dates": {
                 "start": "Jan 11",

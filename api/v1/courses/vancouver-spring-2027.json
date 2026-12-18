@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T20:17:56.999085+00:00",
+  "generatedAt": "2026-12-18T21:17:15.681209+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -3417,10 +3417,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 4,
+                "taken": 6,
                 "total": 10,
-                "available": 6,
-                "label": "4/10"
+                "available": 4,
+                "label": "6/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -11669,10 +11669,10 @@
               "coop": false,
               "footnotes": "X",
               "seats": {
-                "taken": 30,
+                "taken": 29,
                 "total": 30,
-                "available": 0,
-                "label": "30/30"
+                "available": 1,
+                "label": "29/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -14414,10 +14414,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 11,
+                "taken": 10,
                 "total": 35,
-                "available": 24,
-                "label": "11/35"
+                "available": 25,
+                "label": "10/35"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17489,10 +17489,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 33,
+                "taken": 34,
                 "total": 55,
-                "available": 22,
-                "label": "33/55"
+                "available": 21,
+                "label": "34/55"
               },
               "dates": {
                 "start": "Jan 11",
@@ -19343,10 +19343,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 33,
+                "taken": 34,
                 "total": 40,
-                "available": 7,
-                "label": "33/40"
+                "available": 6,
+                "label": "34/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -19380,10 +19380,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 33,
+                "taken": 34,
                 "total": 40,
-                "available": 7,
-                "label": "33/40"
+                "available": 6,
+                "label": "34/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -24459,10 +24459,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 32,
+                "taken": 33,
                 "total": 50,
-                "available": 18,
-                "label": "32/50"
+                "available": 17,
+                "label": "33/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -24688,10 +24688,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 54,
+                "taken": 53,
                 "total": 70,
-                "available": 16,
-                "label": "54/70"
+                "available": 17,
+                "label": "53/70"
               },
               "dates": {
                 "start": "Jan 11",
@@ -29171,10 +29171,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 12,
+                "taken": 14,
                 "total": 25,
-                "available": 13,
-                "label": "12/25"
+                "available": 11,
+                "label": "14/25"
               },
               "dates": {
                 "start": "Jan 11",
@@ -29219,10 +29219,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 12,
+                "taken": 14,
                 "total": 25,
-                "available": 13,
-                "label": "12/25"
+                "available": 11,
+                "label": "14/25"
               },
               "dates": {
                 "start": "Jan 11",
@@ -29563,6 +29563,54 @@
                 "total": 10,
                 "available": 8,
                 "label": "2/10"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Scholarly Writing",
+          "subject": "TCH_LRN",
+          "subjectPrefix": "T & L",
+          "courseNumber": 582,
+          "courseCode": "TCH_LRN 582",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2938",
+              "sln": 2938,
+              "sectionNumber": 1,
+              "courseCode": "TCH_LRN 582",
+              "courseName": "Scholarly Writing",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "W",
+              "time": "16:30 - 19:20",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "16:30 - 19:20"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "D DAY-WIFF",
+              "instructors": [
+                "D DAY-WIFF"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
               },
               "dates": {
                 "start": "Jan 11",
