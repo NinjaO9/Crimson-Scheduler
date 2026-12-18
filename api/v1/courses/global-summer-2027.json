@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T21:17:15.217945+00:00",
+  "generatedAt": "2026-12-18T22:18:13.716354+00:00",
   "campus": "Global",
   "term": "Summer 2027",
   "subjects": [
@@ -11929,6 +11929,43 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jul 04"
+              }
+            },
+            {
+              "sectionId": "3229",
+              "sln": 3229,
+              "sectionNumber": 2,
+              "courseCode": "PUBHLTH 101",
+              "courseName": "Introduction to Public Health",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "C ALLICK",
+              "instructors": [
+                "C ALLICK"
+              ],
+              "ucore": "HUM",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 22"
               }
             }
           ]
