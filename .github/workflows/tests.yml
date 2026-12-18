@@ -31,6 +31,12 @@ jobs:
           DJANGO_DEBUG: "True"
           DJANGO_SECRET_KEY: "ci-notsosecret-key"
         run: python manage.py check
+      - name: Run search discovery tests
+        working-directory: web
+        env:
+          DJANGO_DEBUG: "True"
+          DJANGO_SECRET_KEY: "ci-notsosecret-key"
+        run: python manage.py test classes.tests.SearchDiscoveryTests
       - name: Collect static assets
         working-directory: web
         env:

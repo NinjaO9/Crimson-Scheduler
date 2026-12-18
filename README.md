@@ -237,6 +237,7 @@ CI runs Ruff, ESLint, TypeScript type checking, Django checks and tests, Vitest,
 | Route | Purpose |
 | --- | --- |
 | `/` | Schedule builder |
+| `/about/` | About and planning guide |
 | `/privacy-policy/` | Privacy policy |
 | `/terms-of-service/` | Terms of service |
 | `/contact/` | Contact, issue-reporting, and accessibility guidance |

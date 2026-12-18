@@ -4,6 +4,9 @@ from . import views
 
 urlpatterns = [
     path('', views.schedule_view, name='schedule'),
+    path('about/', views.about, name='about'),
+    path('robots.txt', views.robots_txt, name='robots_txt'),
+    path('sitemap.xml', views.sitemap, name='sitemap'),
     path('privacy-policy/', views.privacy_policy, name='privacy_policy'),
     path('terms-of-service/', views.terms_of_service, name='terms_of_service'),
     path('contact/', views.contact, name='contact'),
