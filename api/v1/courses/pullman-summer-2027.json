@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:18:13.509045+00:00",
+  "generatedAt": "2026-12-18T16:16:06.046711+00:00",
   "campus": "Pullman",
   "term": "Summer 2027",
   "subjects": [
@@ -4928,6 +4928,43 @@
               "instructor": "M ZHU",
               "instructors": [
                 "M ZHU"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "3231",
+              "sln": 3231,
+              "sectionNumber": 6,
+              "courseCode": "FS 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "G UNLU",
+              "instructors": [
+                "G UNLU"
               ],
               "ucore": "",
               "coop": false,
