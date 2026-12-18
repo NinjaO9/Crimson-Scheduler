@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T18:16:22.284922+00:00",
+  "generatedAt": "2026-12-18T19:18:21.477414+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -1874,10 +1874,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 6,
+                "taken": 5,
                 "total": 30,
-                "available": 24,
-                "label": "6/30"
+                "available": 25,
+                "label": "5/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -1911,10 +1911,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 6,
+                "taken": 5,
                 "total": 30,
-                "available": 24,
-                "label": "6/30"
+                "available": 25,
+                "label": "5/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -4569,7 +4569,7 @@
                   "time": "16:15 - 18:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "C GILL",
               "instructors": [
                 "C GILL"
@@ -4713,7 +4713,7 @@
                   "time": "17:15 - 19:45"
                 }
               ],
-              "location": "",
+              "location": "WEB  ARR",
               "instructor": "A ZANOTTA VILLAGRA",
               "instructors": [
                 "A ZANOTTA VILLAGRA"
@@ -7708,6 +7708,54 @@
               "dates": {
                 "start": "Jan 11",
                 "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Marketing Research",
+          "subject": "MKTG",
+          "subjectPrefix": "Mktg",
+          "courseNumber": 368,
+          "courseCode": "MKTG 368",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "11049",
+              "sln": 11049,
+              "sectionNumber": 1,
+              "courseCode": "MKTG 368",
+              "courseName": "Marketing Research",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "P RIEGER",
+              "instructors": [
+                "P RIEGER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 3,
+                "total": 3,
+                "available": 0,
+                "label": "3/3"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Feb 28"
               }
             }
           ]
