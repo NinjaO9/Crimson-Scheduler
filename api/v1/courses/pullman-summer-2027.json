@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T16:16:06.046711+00:00",
+  "generatedAt": "2026-12-18T17:16:04.124544+00:00",
   "campus": "Pullman",
   "term": "Summer 2027",
   "subjects": [
@@ -1609,6 +1609,219 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jul 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "ARCH",
+      "courses": [
+        {
+          "course": "Architectural Design V",
+          "subject": "ARCH",
+          "subjectPrefix": "Arch",
+          "courseNumber": 401,
+          "courseCode": "ARCH 401",
+          "credits": "6",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2929",
+              "sln": 2929,
+              "sectionNumber": 2,
+              "courseCode": "ARCH 401",
+              "courseName": "Architectural Design V",
+              "credits": "6",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "&",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 13"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Graduate Design Studio III",
+          "subject": "ARCH",
+          "subjectPrefix": "Arch",
+          "courseNumber": 510,
+          "courseCode": "ARCH 510",
+          "credits": "6",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2881",
+              "sln": 2881,
+              "sectionNumber": 1,
+              "courseCode": "ARCH 510",
+              "courseName": "Graduate Design Studio III",
+              "credits": "6",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 4,
+                "available": 4,
+                "label": "0/4"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 13"
+              }
+            },
+            {
+              "sectionId": "2882",
+              "sln": 2882,
+              "sectionNumber": 2,
+              "courseCode": "ARCH 510",
+              "courseName": "Graduate Design Studio III",
+              "credits": "6",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 12,
+                "available": 12,
+                "label": "0/12"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 13"
+              }
+            },
+            {
+              "sectionId": "2964",
+              "sln": 2964,
+              "sectionNumber": 3,
+              "courseCode": "ARCH 510",
+              "courseName": "Graduate Design Studio III",
+              "credits": "6",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 12,
+                "available": 12,
+                "label": "0/12"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 13"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Architecture Practicum",
+          "subject": "ARCH",
+          "subjectPrefix": "Arch",
+          "courseNumber": 580,
+          "courseCode": "ARCH 580",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2868",
+              "sln": 2868,
+              "sectionNumber": 1,
+              "courseCode": "ARCH 580",
+              "courseName": "Architecture Practicum",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 8,
+                "available": 8,
+                "label": "0/8"
+              },
+              "dates": {
+                "start": "Jul 05",
+                "end": "Aug 13"
               }
             }
           ]
