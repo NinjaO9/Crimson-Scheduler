@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:18:22.214227+00:00",
+  "generatedAt": "2026-12-19T06:18:15.374074+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -20802,6 +20802,54 @@
                 "total": 12,
                 "available": 9,
                 "label": "3/12"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Motivation",
+          "subject": "PSYCH",
+          "subjectPrefix": "Psych",
+          "courseNumber": 470,
+          "courseCode": "PSYCH 470",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "8687",
+              "sln": 8687,
+              "sectionNumber": 1,
+              "courseCode": "PSYCH 470",
+              "courseName": "Motivation",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "E MALAIN",
+              "instructors": [
+                "E MALAIN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
