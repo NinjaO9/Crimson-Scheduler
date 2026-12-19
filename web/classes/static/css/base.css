@@ -518,6 +518,21 @@ body:has(.legal-page) {
     margin-top: 6px;
 }
 
+.about-page .about-primary-link,
+.about-page .about-primary-link:hover,
+.about-page .about-primary-link:focus-visible {
+    color: #fff;
+    min-height: 44px;
+    text-decoration: none;
+}
+
+.about-page ol {
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin: 0 0 16px;
+    padding-left: 22px;
+}
+
 @media (max-width: 760px) {
     body {
         background: var(--wsu-crimson);
@@ -632,6 +647,8 @@ body:has(.legal-page) {
     .affiliation-disclaimer {
         flex-basis: 100%;
         flex-shrink: 0;
+        min-width: 0;
+        white-space: normal;
     }
 
     .legal-page {

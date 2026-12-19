@@ -2,6 +2,19 @@
 {% load static %}
 
 {% block title %}Crimson Scheduler{% endblock %}
+{% block description %}A better way to plan your WSU semester! Find courses, compare sections, and build your weekly class schedule.{% endblock %}
+{% block meta %}
+<meta property="og:site_name" content="Crimson Scheduler">
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "url": "{{ canonical_url }}",
+    "name": "Crimson Scheduler",
+    "alternateName": "crimsonscheduler.com"
+}
+</script>
+{% endblock %}
 
 {% block style %}
 {# Order preserves the app cascade after Bootstrap: shared foundations, then feature rules. #}

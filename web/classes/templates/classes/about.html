@@ -1,0 +1,52 @@
+{% extends 'classes/base.html' %}
+{% load static %}
+
+{% block title %}WSU Class Schedule Planner | Crimson Scheduler{% endblock %}
+{% block description %}Make planning your WSU classes easier with Crimson Scheduler! Explore course offerings, compare class times, and plan your week before registration.{% endblock %}
+
+{% block style %}
+<link rel="stylesheet" href="{% static 'css/components/controls.css' %}">
+{% endblock %}
+
+{% block content %}
+<main class="legal-page about-page">
+    <section class="legal-shell">
+        <h1>Plan your WSU class schedule with Crimson Scheduler!</h1>
+        <p>
+            Crimson Scheduler is an independent class schedule builder for Washington State University (WSU) students.
+            Explore published courses, compare sections, and build a weekly calendar before you register for classes.
+        </p>
+        <a class="app-button app-button--toolbar about-primary-link" href="{% url 'schedule' %}">Open schedule planner</a>
+
+        <h2>How do I plan my WSU classes?</h2>
+        <ol>
+            <li><strong>Choose a campus and semester.</strong> Select your WSU campus, such as Pullman, and an available term (e.g. Fall 2026). The choices reflect the published course schedule.</li>
+            <li><strong>Find the classes you need.</strong> Search by course title, subject, course number, or code. Filter by seat availability, UCORE satisfaction, start time, and more.</li>
+            <li><strong>Build your week.</strong> Compare the meeting times, instructors, and locations of available sections. For example, preview two sections to see which fits around a work shift. Add the section that fits and any required lab. Overlapping class times are highlighted so you can resolve conflicts.</li>
+        </ol>
+
+        <h2>What if I have several possible class schedules?</h2>
+        <p>
+            You can create multiple schedule plans and switch between them as you consider your options. If you have a list of courses to take, the Schedule Generator can explore possible combinations of sections, depending on the courses and section times available. You can also use the Schedule Creator to choose sections yourself.
+        </p>
+
+        <h2>How do I save or share my schedule?</h2>
+        <p>
+            You can plan classes without creating an account. Your plans are saved as a part of a cookie, so you can return to them later. To take your schedule off-site, you can export your plan as an image, or export class meetings with available dates and times as an .ics file to import into your personal calendar. You can also use a share code to compare your schedule with friends, or open your schedule across devices. Clearing browser storage can remove saved schedules.
+        </p>
+
+        <h2>Where does the course information come from?</h2>
+        <p>
+            Crimson Scheduler uses the university's publicly available course information. Course offerings are normally refreshed about once an hour, but updates can be delayed and seat availability may change. The planner shows when its course catalog was last updated. Check the official <a href="https://schedules.wsu.edu/Schedules/">WSU Schedule of Classes</a> for current information and registration details.
+        </p>
+
+        <h2>Can I register for classes here?</h2>
+        <p>
+            Use Crimson Scheduler to prepare a class schedule before registration in <a href="https://my.wsu.edu/">myWSU</a>, where you enroll in classes and manage your official schedule. Crimson Scheduler cannot enroll you or access your existing enrollment records. It is an independent project and is neither affiliated with nor endorsed by Washington State University.
+        </p>
+        <p>
+            I am the sole maintainer of Crimson Scheduler. Have feedback or questions? <a href="{% url 'contact' %}">Get in touch</a> or <a href="https://github.com/NinjaO9/Crimson-Scheduler">visit the project on GitHub</a>. 
+        </p>
+    </section>
+</main>
+{% endblock %}
