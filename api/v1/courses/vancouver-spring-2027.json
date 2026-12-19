@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T04:17:21.998481+00:00",
+  "generatedAt": "2026-12-19T05:18:22.272022+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -20249,6 +20249,89 @@
                 "total": 25,
                 "available": 19,
                 "label": "6/25"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Pre-internship and Seminar",
+          "subject": "MIT",
+          "subjectPrefix": "MIT",
+          "courseNumber": 571,
+          "courseCode": "MIT 571",
+          "credits": "2",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "12285",
+              "sln": 12285,
+              "sectionNumber": 1,
+              "courseCode": "MIT 571",
+              "courseName": "Pre-internship and Seminar",
+              "credits": "2",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "B LEHNER",
+              "instructors": [
+                "B LEHNER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "12290",
+              "sln": 12290,
+              "sectionNumber": 1,
+              "courseCode": "MIT 571",
+              "courseName": "Pre-internship and Seminar",
+              "credits": "2",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "",
+              "instructors": [],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
