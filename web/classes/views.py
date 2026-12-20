@@ -38,20 +38,27 @@ def viewCampus(response, campusid):
 def home(response):
     return render(response, 'classes/home.html')
 
+
 @require_safe
 def about(request):
-    return render( request, 'classes/about.html', {'canonical_url': PUBLIC_SITE_ORIGIN + reverse('about')})
+    return render(
+        request, 'classes/about.html', {'canonical_url': PUBLIC_SITE_ORIGIN + reverse('about')}
+    )
 
 
 @require_safe
 def robots_txt(request):
-    return HttpResponse(f'User-agent: *\nAllow: /\n\nSitemap: {PUBLIC_SITE_ORIGIN}{reverse("sitemap")}\n', content_type='text/plain; charset=utf-8')
+    return HttpResponse(
+        f'User-agent: *\nAllow: /\n\nSitemap: {PUBLIC_SITE_ORIGIN}{reverse("sitemap")}\n',
+        content_type='text/plain; charset=utf-8',
+    )
 
 
 @require_safe
 def sitemap(request):
     urls = [PUBLIC_SITE_ORIGIN + reverse(name) for name in ('schedule', 'about')]
     return render(request, 'classes/sitemap.xml', {'urls': urls}, content_type='application/xml')
+
 
 @require_GET
 def privacy_policy(request):
