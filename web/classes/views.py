@@ -4,10 +4,11 @@ import re
 
 import requests
 from django.contrib import messages
-from django.http import JsonResponse
+from django.http import HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, render
+from django.urls import reverse
 from django.views.decorators.csrf import ensure_csrf_cookie
-from django.views.decorators.http import require_GET, require_POST
+from django.views.decorators.http import require_GET, require_POST, require_safe
 from requests import RequestException
 
 from classes.models import Campus, ScheduleSection, Section, UserSchedule
@@ -17,6 +18,7 @@ from .rate_limit import check_for_token_limit, token_limit_response
 SEASON_ORDER = {'Spring': 0, 'Summer': 1, 'Fall': 2, 'Winter': 3}
 VERSION = 'v1'
 BASE_API_URL = f'https://ninjao9.github.io/Crimson-Scheduler/api/{VERSION}/'
+PUBLIC_SITE_ORIGIN = 'https://www.crimsonscheduler.com'
 logger = logging.getLogger(__name__)
 
 
@@ -35,6 +37,27 @@ def viewCampus(response, campusid):
 @require_GET
 def home(response):
     return render(response, 'classes/home.html')
+
+
+@require_safe
+def about(request):
+    return render(
+        request, 'classes/about.html', {'canonical_url': PUBLIC_SITE_ORIGIN + reverse('about')}
+    )
+
+
+@require_safe
+def robots_txt(request):
+    return HttpResponse(
+        f'User-agent: *\nAllow: /\n\nSitemap: {PUBLIC_SITE_ORIGIN}{reverse("sitemap")}\n',
+        content_type='text/plain; charset=utf-8',
+    )
+
+
+@require_safe
+def sitemap(request):
+    urls = [PUBLIC_SITE_ORIGIN + reverse(name) for name in ('schedule', 'about')]
+    return render(request, 'classes/sitemap.xml', {'urls': urls}, content_type='application/xml')
 
 
 @require_GET
@@ -69,6 +92,7 @@ def schedule_view(request):
             request,
             'classes/schedule_build.html',
             {
+                'canonical_url': PUBLIC_SITE_ORIGIN + reverse('schedule'),
                 'session_id': session_id,
                 'campuses': [],
                 'semesters': [],
@@ -87,6 +111,7 @@ def schedule_view(request):
         request,
         'classes/schedule_build.html',
         {
+            'canonical_url': PUBLIC_SITE_ORIGIN + reverse('schedule'),
             'session_id': session_id,
             'campuses': campuses,
             'semesters': list(semesters),

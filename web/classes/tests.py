@@ -1,7 +1,11 @@
 import json
+from unittest.mock import patch
+from urllib.robotparser import RobotFileParser
+from xml.etree import ElementTree
 
-from django.test import TestCase
+from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
+from requests import RequestException
 
 from .models import (
     Campus,
@@ -14,6 +18,96 @@ from .models import (
     parse_time,
     sections_overlap,
 )
+
+
+@override_settings(SESSION_ENGINE='django.contrib.sessions.backends.signed_cookies')
+class SearchDiscoveryTests(SimpleTestCase):
+    @patch('classes.views.requests.get')
+    def test_page_metadata_stays_in_head_and_csrf_token_remains_available(self, get_catalog):
+        get_catalog.return_value.json.return_value = {'campuses': []}
+        for name in ('schedule', 'about'):
+            with self.subTest(page=name):
+                response = self.client.get(reverse(name))
+                head, body = response.content.decode().split('</head>', 1)
+                self.assertNotIn('<input', head)
+                self.assertIn('rel="icon"', head)
+                self.assertIn('csrfmiddlewaretoken', body)
+                self.assertIn('csrftoken', response.cookies)
+
+    @patch('classes.views.requests.get')
+    def test_homepage_metadata_with_course_data_and_on_api_failure(self, get_catalog):
+        get_catalog.return_value.json.return_value = {'campuses': []}
+        for api_unavailable in (False, True):
+            with self.subTest(api_unavailable=api_unavailable):
+                get_catalog.side_effect = RequestException if api_unavailable else None
+                response = self.client.get(reverse('schedule'))
+                self.assertContains(response, '<title>Crimson Scheduler</title>', count=1)
+                self.assertContains(response, '<meta name="description"', count=1)
+                self.assertContains(
+                    response,
+                    '<link rel="canonical" href="https://www.crimsonscheduler.com/">',
+                    count=1,
+                )
+                self.assertContains(response, '"@type": "WebSite"', count=1)
+                self.assertContains(response, 'href="/about/">About</a>')
+                self.assertNotContains(response, 'noindex')
+
+    @patch('classes.views.requests.get')
+    def test_about_page_is_indexable_and_independent_of_course_data(self, get_catalog):
+        response = self.client.get(reverse('about'), {'utm_source': 'example'})
+        get_catalog.assert_not_called()
+        self.assertContains(
+            response, '<title>WSU Class Schedule Planner | Crimson Scheduler</title>', count=1
+        )
+        self.assertContains(response, '<meta name="description"', count=1)
+        self.assertContains(
+            response,
+            '<link rel="canonical" href="https://www.crimsonscheduler.com/about/">',
+            count=1,
+        )
+        self.assertContains(response, 'Plan your WSU class schedule with Crimson Scheduler')
+        self.assertContains(response, 'href="/">Open schedule planner</a>')
+        self.assertContains(response, 'Washington State University (WSU)')
+        self.assertNotContains(response, 'noindex')
+        self.assertNotContains(response, '"@type": "WebSite"')
+
+    def test_legal_and_contact_pages_remain_noindex(self):
+        for name in ('privacy_policy', 'terms_of_service', 'contact'):
+            with self.subTest(page=name):
+                response = self.client.get(reverse(name))
+                self.assertContains(response, '<meta name="robots" content="noindex, follow">')
+                self.assertContains(response, '<meta name="description"', count=1)
+
+    def test_robots_allows_public_search_crawlers_and_lists_sitemap(self):
+        response = self.client.get(reverse('robots_txt'))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response['Content-Type'], 'text/plain; charset=utf-8')
+        robots = RobotFileParser()
+        robots.parse(response.content.decode('utf-8').splitlines())
+        for crawler in ('Googlebot', 'Bingbot', 'OAI-SearchBot'):
+            with self.subTest(crawler=crawler):
+                self.assertTrue(robots.can_fetch(crawler, '/'))
+                self.assertTrue(robots.can_fetch(crawler, '/about/'))
+        self.assertEqual(robots.site_maps(), ['https://www.crimsonscheduler.com/sitemap.xml'])
+
+    def test_sitemap_lists_only_canonical_indexable_pages(self):
+        response = self.client.get(reverse('sitemap'))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response['Content-Type'], 'application/xml')
+        root = ElementTree.fromstring(response.content)
+        namespace = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+        locations = [loc.text for loc in root.findall('s:url/s:loc', namespace)]
+        self.assertEqual(
+            locations,
+            ['https://www.crimsonscheduler.com/', 'https://www.crimsonscheduler.com/about/'],
+        )
+
+    def test_public_discovery_resources_support_head_requests(self):
+        for name in ('about', 'robots_txt', 'sitemap'):
+            with self.subTest(resource=name):
+                response = self.client.head(reverse(name))
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.content, b'')
 
 
 class ApiInputValidationTests(TestCase):
