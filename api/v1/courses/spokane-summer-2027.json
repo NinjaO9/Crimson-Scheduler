@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T15:19:50.125929+00:00",
+  "generatedAt": "2026-12-21T16:17:05.562566+00:00",
   "campus": "Spokane",
   "term": "Summer 2027",
   "subjects": [
@@ -242,6 +242,200 @@
               "dates": {
                 "start": "May 10",
                 "end": "Jun 04"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "NEP",
+      "courses": [
+        {
+          "course": "Exercise and Nutrition Internship",
+          "subject": "NEP",
+          "subjectPrefix": "NEP",
+          "courseNumber": 490,
+          "courseCode": "NEP 490",
+          "credits": "9",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1797",
+              "sln": 1797,
+              "sectionNumber": 1,
+              "courseCode": "NEP 490",
+              "courseName": "Exercise and Nutrition Internship",
+              "credits": "9",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J LARSEN",
+              "instructors": [
+                "J LARSEN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "S",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Clinical Nutrition Supervised Practice",
+          "subject": "NEP",
+          "subjectPrefix": "NEP",
+          "courseNumber": 540,
+          "courseCode": "NEP 540",
+          "credits": "9",
+          "hasRequiredLab": true,
+          "sections": [
+            {
+              "sectionId": "1798",
+              "sln": 1798,
+              "sectionNumber": 1,
+              "courseCode": "NEP 540",
+              "courseName": "Clinical Nutrition Supervised Practice",
+              "credits": "9",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": true,
+              "days": "TU,W,TH,F",
+              "time": "09:10 - 14:00;10:10 - 12:00",
+              "meetings": [
+                {
+                  "days": "TU,W,TH",
+                  "time": "09:10 - 14:00"
+                },
+                {
+                  "days": "F",
+                  "time": "10:10 - 12:00"
+                }
+              ],
+              "location": "SHER 317",
+              "instructor": "L HENEGHEN",
+              "instructors": [
+                "L HENEGHEN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            },
+            {
+              "sectionId": "1800",
+              "sln": 1800,
+              "sectionNumber": 1,
+              "courseCode": "NEP 540",
+              "courseName": "Clinical Nutrition Supervised Practice",
+              "credits": "9",
+              "component": "LAB",
+              "isLab": true,
+              "hasRequiredLab": true,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L HENEGHEN",
+              "instructors": [
+                "L HENEGHEN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Master's Independent Capstone Project and /or Examination",
+          "subject": "NEP",
+          "subjectPrefix": "NEP",
+          "courseNumber": 701,
+          "courseCode": "NEP 701",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1799",
+              "sln": 1799,
+              "sectionNumber": 1,
+              "courseCode": "NEP 701",
+              "courseName": "Master's Independent Capstone Project and /or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M,M",
+              "time": "14:10 - 15:00;14:10 - 15:00",
+              "meetings": [
+                {
+                  "days": "M",
+                  "time": "14:10 - 15:00"
+                },
+                {
+                  "days": "M",
+                  "time": "14:10 - 15:00"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A DAVIS",
+              "instructors": [
+                "A DAVIS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 10,
+                "available": 10,
+                "label": "0/10"
+              },
+              "dates": {
+                "start": "May 10",
+                "end": "Jul 30"
               }
             }
           ]
