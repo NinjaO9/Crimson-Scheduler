@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T19:19:39.395142+00:00",
+  "generatedAt": "2026-12-21T20:16:07.372649+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -2871,6 +2871,10 @@
           ]
         }
       ]
+    },
+    {
+      "subject": "CRM_J",
+      "courses": []
     },
     {
       "subject": "CROP_SCI",
@@ -5927,6 +5931,10 @@
       ]
     },
     {
+      "subject": "I_BUS",
+      "courses": []
+    },
+    {
       "subject": "IPM",
       "courses": [
         {
@@ -7642,10 +7650,10 @@
               "coop": false,
               "footnotes": "V",
               "seats": {
-                "taken": 10,
+                "taken": 9,
                 "total": 10,
-                "available": 0,
-                "label": "10/10"
+                "available": 1,
+                "label": "9/10"
               },
               "dates": {
                 "start": "Mar 08",
@@ -8624,6 +8632,59 @@
                 "total": 1,
                 "available": 1,
                 "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "WRITE",
+      "courses": [
+        {
+          "course": "Advanced Writing Collaborative",
+          "subject": "WRITE",
+          "subjectPrefix": "WRITE",
+          "courseNumber": 302,
+          "courseCode": "WRITE 302",
+          "credits": "1",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "10797",
+              "sln": 10797,
+              "sectionNumber": 1,
+              "courseCode": "WRITE 302",
+              "courseName": "Advanced Writing Collaborative",
+              "credits": "1",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A MITCHELL",
+              "instructors": [
+                "A MITCHELL"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VS",
+              "seats": {
+                "taken": 2,
+                "total": 4,
+                "available": 2,
+                "label": "2/4"
               },
               "dates": {
                 "start": "Jan 11",
