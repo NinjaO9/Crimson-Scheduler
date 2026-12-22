@@ -18,7 +18,7 @@ const MAX_TEXT_LINES = 3;
 
 /** 
  * @typedef {{
- *              schemaVersion: 1, 
+ *              schemaVersion: number, 
  *              enabled: boolean,
  *              id: string,
  *              type: string,
