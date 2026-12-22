@@ -83,6 +83,9 @@ export async function renderChangelog() {
     }
     modalBody.append(formatFeatures(changeLog.features));
 
+    const previousFocus = document.activeElement instanceof HTMLElement && document.activeElement !== document.body ? document.activeElement : document.querySelector(".navbar-brand");
+    changeLogModal.addEventListener("hide.bs.modal", () => { if (changeLogModal.contains(document.activeElement)) previousFocus?.focus(); });
+
     const modal = new bootstrap.Modal(changeLogModal);
     modal.show();    
 }
