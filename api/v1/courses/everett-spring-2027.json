@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T00:17:12.148777+00:00",
+  "generatedAt": "2026-12-22T01:19:46.358013+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -259,54 +259,6 @@
     {
       "subject": "B_A",
       "courses": [
-        {
-          "course": "Introduction to Business",
-          "subject": "B_A",
-          "subjectPrefix": "B A",
-          "courseNumber": 100,
-          "courseCode": "B_A 100",
-          "credits": "3",
-          "hasRequiredLab": false,
-          "sections": [
-            {
-              "sectionId": "10895",
-              "sln": 10895,
-              "sectionNumber": 1,
-              "courseCode": "B_A 100",
-              "courseName": "Introduction to Business",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": false,
-              "days": "ARR",
-              "time": "ARRGT",
-              "meetings": [
-                {
-                  "days": "ARR",
-                  "time": "ARRGT"
-                }
-              ],
-              "location": "ARR  ARR",
-              "instructor": "C COONEY",
-              "instructors": [
-                "C COONEY"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "V",
-              "seats": {
-                "taken": 0,
-                "total": 1,
-                "available": 1,
-                "label": "0/1"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Feb 28"
-              }
-            }
-          ]
-        },
         {
           "course": "Ethics, Teams, and Innovation",
           "subject": "B_A",
@@ -2096,10 +2048,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 10,
-                "available": 9,
-                "label": "1/10"
+                "available": 8,
+                "label": "2/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2144,10 +2096,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 30,
-                "available": 29,
-                "label": "1/30"
+                "available": 28,
+                "label": "2/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2192,10 +2144,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 15,
-                "available": 12,
-                "label": "3/15"
+                "available": 11,
+                "label": "4/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -2382,10 +2334,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 1,
+                "taken": 2,
                 "total": 5,
-                "available": 4,
-                "label": "1/5"
+                "available": 3,
+                "label": "2/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3538,6 +3490,80 @@
                 "total": 2,
                 "available": 0,
                 "label": "2/2"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "2091",
+              "sln": 2091,
+              "sectionNumber": 4,
+              "courseCode": "DATA 424",
+              "courseName": "Data Analytics Capstone",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "10:35 - 11:50",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "10:35 - 11:50"
+                }
+              ],
+              "location": "EVRT 115",
+              "instructor": "S LAPIN",
+              "instructors": [
+                "S LAPIN"
+              ],
+              "ucore": "CAPS",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 4,
+                "total": 4,
+                "available": 0,
+                "label": "4/4"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "12202",
+              "sln": 12202,
+              "sectionNumber": 5,
+              "courseCode": "DATA 424",
+              "courseName": "Data Analytics Capstone",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "W",
+              "time": "09:10 - 10:00",
+              "meetings": [
+                {
+                  "days": "W",
+                  "time": "09:10 - 10:00"
+                }
+              ],
+              "location": "EVRT 156",
+              "instructor": "S LAPIN",
+              "instructors": [
+                "S LAPIN"
+              ],
+              "ucore": "CAPS",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 1,
+                "total": 1,
+                "available": 0,
+                "label": "1/1"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8654,6 +8680,54 @@
                 "total": 2,
                 "available": 2,
                 "label": "0/2"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Linear and Nonlinear Mixed Models",
+          "subject": "STAT",
+          "subjectPrefix": "Stat",
+          "courseNumber": 574,
+          "courseCode": "STAT 574",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12297",
+              "sln": 12297,
+              "sectionNumber": 1,
+              "courseCode": "STAT 574",
+              "courseName": "Linear and Nonlinear Mixed Models",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "13:30 - 14:45",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "13:30 - 14:45"
+                }
+              ],
+              "location": "VC   EVE",
+              "instructor": "Y WANG",
+              "instructors": [
+                "Y WANG"
+              ],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
