@@ -1,0 +1,126 @@
+#whatsNewModal {
+    --bs-modal-width: 720px;
+}
+
+#whatsNewModal .modal-dialog {
+    margin: 1rem auto;
+    max-width: min(var(--bs-modal-width), calc(100% - 2rem));
+}
+
+#whatsNewModal .modal-content {
+    background: var(--color-surface-raised);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 24px 70px rgba(15, 23, 42, 0.26);
+    color: var(--color-text);
+    max-height: calc(100dvh - 2rem);
+    overflow: hidden;
+}
+
+#whatsNewModal .modal-header {
+    align-items: flex-start;
+    border: 0;
+    display: block;
+    padding: 48px 48px 22px;
+    position: relative;
+    text-align: center;
+}
+
+#whatsNewModal .modal-header > div {
+    min-width: 0;
+}
+
+#whatsNewModal .modal-title {
+    color: var(--color-text);
+    font-size: clamp(1.65rem, 3vw, 2rem);
+    font-weight: 800;
+    line-height: 1.25;
+    margin: 0;
+}
+
+#whatsNewModal #whatsNewDescription.text-muted {
+    color: var(--color-text-secondary) !important;
+    font-size: 0.95rem !important;
+    line-height: 1.55;
+    margin: 1rem auto 0;
+    max-width: 55ch;
+}
+
+#whatsNewModal .btn-close {
+    border-radius: 8px;
+    flex: 0 0 auto;
+    height: 1.25rem;
+    margin: 0;
+    opacity: 0.75;
+    padding: 0.65rem;
+    position: absolute;
+    right: 20px;
+    top: 16px;
+    width: 1.25rem;
+}
+
+#whatsNewModal .btn-close:hover {
+    opacity: 1;
+}
+
+#whatsNewModal .btn-close:focus-visible {
+    box-shadow: var(--focus-ring);
+    opacity: 1;
+}
+
+:root[data-theme="dark"] #whatsNewModal .btn-close {
+    filter: invert(1) grayscale(1);
+}
+
+#whatsNewModal .modal-body {
+    overflow-y: auto;
+    padding: 16px 48px 48px;
+}
+
+#whatsNewModal #featureContainer {
+    margin: 0;
+}
+
+#whatsNewModal .feature-title {
+    color: var(--color-link);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.45;
+    min-width: 0;
+    padding: 18px 0;
+}
+
+#whatsNewModal .feature-title + .feature-title {
+    border-top: 1px solid var(--color-border);
+}
+
+#whatsNewModal .feature-desc.text-muted {
+    color: var(--color-text-secondary) !important;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.55;
+    margin: 5px 0 0;
+}
+
+@media (max-width: 575px) {
+    #whatsNewModal .modal-dialog {
+        margin: 12px auto;
+        max-width: calc(100% - 24px);
+    }
+
+    #whatsNewModal .modal-content {
+        max-height: calc(100dvh - 24px);
+    }
+
+    #whatsNewModal .modal-header {
+        padding: 52px 22px 18px;
+    }
+
+    #whatsNewModal .modal-body {
+        padding: 8px 22px 24px;
+    }
+
+    #whatsNewModal .feature-title {
+        padding: 16px 0;
+    }
+}
