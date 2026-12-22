@@ -69,7 +69,18 @@ export async function renderChangelog() {
 
     changeLogTitle.textContent = changeLog.title;
     changeLogDate.textContent = changeLog.date;
-    changeLogDescriptiopn.textContent = changeLog.description;
+    // Funky lil styling I wanted to add
+    const match = /\bCougs?\b/i.exec(changeLog.description);
+    if (match) {
+        const cougs = document.createElement("span");
+        cougs.className = "whats-new-cougs";
+        cougs.textContent = match[0];
+
+        changeLogDescriptiopn.replaceChildren(document.createTextNode(changeLog.description.slice(0, match.index)), cougs, changeLog.description.slice(match.index + match[0].length));
+    }
+    else {
+        changeLogDescriptiopn.textContent = changeLog.description;
+    }
     modalBody.append(formatFeatures(changeLog.features));
 
     const modal = new bootstrap.Modal(changeLogModal);
