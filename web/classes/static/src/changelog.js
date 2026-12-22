@@ -59,20 +59,21 @@ export async function renderChangelog() {
     const changeLog = await fetchChangelog();
     if (!changeLog || hasSeenChangelog(changeLog)) return;
     const changeLogModal = document.getElementById("whatsNewModal");
+    changeLogModal.addEventListener("hidden.bs.modal", () => persistChangelogSeen(changeLog));
 
     const changeLogTitle = changeLogModal.querySelector("#whatsNewTitle");
     const changeLogDescriptiopn = changeLogModal.querySelector("#whatsNewDescription");
+    const changeLogDate = changeLogModal.querySelector("#whatsNewDate");
     const modalBody = changeLogModal.querySelector(".modal-body");
     
 
     changeLogTitle.textContent = changeLog.title;
+    changeLogDate.textContent = changeLog.date;
     changeLogDescriptiopn.textContent = changeLog.description;
     modalBody.append(formatFeatures(changeLog.features));
 
     const modal = new bootstrap.Modal(changeLogModal);
-    modal.show();
-    
-    changeLogModal.addEventListener("hidden.bs.modal", () => persistChangelogSeen(changeLog));
+    modal.show();    
 }
 
 /**
@@ -84,8 +85,8 @@ function formatFeatures(features) {
     featureContainer.id = "featureContainer";
     for (const {title, description} of features)
     {
-        const newFeature = createElementWithText("dt", null, title);
-        appendTextElement(newFeature, "dd", "text-muted", description);
+        const newFeature = createElementWithText("dt", "feature-title", title);
+        appendTextElement(newFeature, "dd", "feature-desc text-muted", description);
         featureContainer.append(newFeature);
     }
     return featureContainer;
