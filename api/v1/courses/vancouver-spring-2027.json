@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T01:19:46.900648+00:00",
+  "generatedAt": "2026-12-22T02:16:54.115914+00:00",
   "campus": "Vancouver",
   "term": "Spring 2027",
   "subjects": [
@@ -3502,10 +3502,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 2,
+                "taken": 1,
                 "total": 6,
-                "available": 4,
-                "label": "2/6"
+                "available": 5,
+                "label": "1/6"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3554,91 +3554,6 @@
                 "total": 6,
                 "available": 5,
                 "label": "1/6"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
-        {
-          "course": "Statistical Genomics",
-          "subject": "BIOLOGY",
-          "subjectPrefix": "Biol",
-          "courseNumber": 545,
-          "courseCode": "BIOLOGY 545",
-          "credits": "3",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "12295",
-              "sln": 12295,
-              "sectionNumber": 1,
-              "courseCode": "BIOLOGY 545",
-              "courseName": "Statistical Genomics",
-              "credits": "3",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "M,F",
-              "time": "15:10 - 16:00",
-              "meetings": [
-                {
-                  "days": "M,F",
-                  "time": "15:10 - 16:00"
-                }
-              ],
-              "location": "VC   ARR",
-              "instructor": "Z ZHANG",
-              "instructors": [
-                "Z ZHANG"
-              ],
-              "ucore": "",
-              "coop": true,
-              "footnotes": "X",
-              "seats": {
-                "taken": 0,
-                "total": 1,
-                "available": 1,
-                "label": "0/1"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "12296",
-              "sln": 12296,
-              "sectionNumber": 1,
-              "courseCode": "BIOLOGY 545",
-              "courseName": "Statistical Genomics",
-              "credits": "3",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "W",
-              "time": "15:10 - 17:40",
-              "meetings": [
-                {
-                  "days": "W",
-                  "time": "15:10 - 17:40"
-                }
-              ],
-              "location": "VC   ARR",
-              "instructor": "Z ZHANG",
-              "instructors": [
-                "Z ZHANG"
-              ],
-              "ucore": "",
-              "coop": true,
-              "footnotes": "X",
-              "seats": {
-                "taken": 0,
-                "total": 1,
-                "available": 1,
-                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3827,10 +3742,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 6,
+                "taken": 5,
                 "total": 12,
-                "available": 6,
-                "label": "6/12"
+                "available": 7,
+                "label": "5/12"
               },
               "dates": {
                 "start": "Jan 11",
@@ -3928,10 +3843,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 39,
+                "taken": 40,
                 "total": 40,
-                "available": 1,
-                "label": "39/40"
+                "available": 0,
+                "label": "40/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10365,8 +10280,47 @@
                 }
               ],
               "location": "ARR  ARR",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "S CALDERONE",
+              "instructors": [
+                "S CALDERONE"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            },
+            {
+              "sectionId": "12294",
+              "sln": 12294,
+              "sectionNumber": 3,
+              "courseCode": "ED_AD 521",
+              "courseName": "Topics in Education",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J KOWALKOWSKI",
+              "instructors": [
+                "J KOWALKOWSKI"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "",
@@ -10563,10 +10517,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 4,
+                "taken": 5,
                 "total": 20,
-                "available": 16,
-                "label": "4/20"
+                "available": 15,
+                "label": "5/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10652,10 +10606,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 11,
+                "taken": 12,
                 "total": 20,
-                "available": 9,
-                "label": "11/20"
+                "available": 8,
+                "label": "12/20"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10700,10 +10654,10 @@
               "coop": false,
               "footnotes": "S",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 10,
-                "available": 7,
-                "label": "3/10"
+                "available": 6,
+                "label": "4/10"
               },
               "dates": {
                 "start": "Jan 11",
