@@ -6,6 +6,7 @@
 
 {% block style %}
 <link rel="stylesheet" href="{% static 'css/components/controls.css' %}">
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
 {% endblock %}
 
 {% block content %}
@@ -24,6 +25,13 @@
             <li><strong>Find the classes you need.</strong> Search by course title, subject, course number, or code. Filter by seat availability, UCORE satisfaction, start time, and more.</li>
             <li><strong>Build your week.</strong> Compare the meeting times, instructors, and locations of available sections. For example, preview two sections to see which fits around a work shift. Add the section that fits and any required lab. Overlapping class times are highlighted so you can resolve conflicts.</li>
         </ol>
+
+        <h2>Why use Crimson Scheduler?</h2>
+        <p>
+            Planning a semester means finding classes that fit together, on top of finding the classes that are being offered and are interesting. Crimson Scheduler lets Washington State University (WSU) students
+            compare sections on a weekly calendar, spot time conflicts, and try different schedule plamns before registration. The experience behind Crimson Scheduler is tailored to WSU Students, making it the best choice
+            for helping plan out your school year.
+        </p>
 
         <h2>What if I have several possible class schedules?</h2>
         <p>
@@ -59,6 +67,12 @@
         <p>
             I am the sole maintainer of Crimson Scheduler. Have feedback or questions? <a href="{% url 'contact' %}">Get in touch</a> or <a href="https://github.com/NinjaO9/Crimson-Scheduler">visit the project on GitHub</a>. 
         </p>
+
+        <h2>Credits</h2>
+        <dl class="about-credits">
+            <dt>Icon Design:</dt>
+            <dd>Jacquelyne Herring</dd>
+        </dl>
     </section>
 </main>
 {% endblock %}
