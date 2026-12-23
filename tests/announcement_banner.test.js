@@ -1,7 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import {
-  announcementConfigUrl,
   fetchAnnouncement,
   fittedFontSize,
   initializeAnnouncementBanner,
@@ -49,15 +48,6 @@ describe("announcement banner", () => {
     expect(parseAnnouncement({ ...validAnnouncement, type: "urgent" })).toBeNull();
     expect(parseAnnouncement({ ...validAnnouncement, link: { label: "Bad", url: "javascript:alert(1)" } })).toBeNull();
     expect(parseAnnouncement({ ...validAnnouncement, startsAt: "not-a-date" })).toBeNull();
-  });
-
-  it("uses a static local fixture only for local development", () => {
-    expect(announcementConfigUrl("localhost"))
-      .toBe("/static/notifications/global-announcement.local.json");
-    expect(announcementConfigUrl("127.0.0.1"))
-      .toBe("/static/notifications/global-announcement.local.json");
-    expect(announcementConfigUrl("www.crimsonscheduler.com"))
-      .toContain("ninjao9.github.io/Crimson-Scheduler/api/v1/announcements/global.json");
   });
 
   it("honors enabled state and inclusive start and exclusive expiration", () => {

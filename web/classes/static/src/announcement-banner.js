@@ -5,6 +5,8 @@
  * @author       NinjaO9
  */
 
+import {isRecord, configUrl, isDate, safeHttpUrl} from "./announcement-utils.js"
+
 const REMOTE_CONFIG_URL = "https://ninjao9.github.io/Crimson-Scheduler/api/v1/announcements/global.json";
 const LOCAL_CONFIG_URL = "/static/notifications/global-announcement.local.json";
 const REQUEST_TIMEOUT_MS = 2000;
@@ -16,7 +18,7 @@ const MAX_TEXT_LINES = 3;
 
 /** 
  * @typedef {{
- *              schemaVersion: 1, 
+ *              schemaVersion: number, 
  *              enabled: boolean,
  *              id: string,
  *              type: string,
@@ -29,46 +31,6 @@ const MAX_TEXT_LINES = 3;
  *              expiresAt?: string
  *         }} Announcement 
  */
-
-/**
- * Verifies that the provided value is a record (object)
- * @param {*} value 
- * @returns {boolean}
- */
-function isRecord(value) {
-  return value !== null && typeof value === "object" && !Array.isArray(value);
-}
-
-/** 
- * Returns the configuration URL for the current environment.
- */
-export function announcementConfigUrl(hostname = window.location.hostname) {
-  return ["localhost", "127.0.0.1", "::1", "[::1]"].includes(hostname)
-    ? LOCAL_CONFIG_URL
-    : REMOTE_CONFIG_URL;
-}
-
-/**
- * Checks if the provided value is a date
- * @param {*} value 
- * @returns {boolean}
- */
-function isDate(value) {
-  return typeof value === "string" && value.trim() !== "" && Number.isFinite(Date.parse(value));
-}
-
-/**
- * Validates links within announcement to be only http or https.
- */
-function safeHttpUrl(value) {
-  if (typeof value !== "string") return null;
-  try {
-    const url = new URL(value, window.location.origin);
-    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
-  } catch {
-    return null;
-  }
-}
 
 /**
  * Validates untrusted announcement JSON and returns a normalized record.
@@ -121,12 +83,12 @@ export function isAnnouncementActive(announcement, now = Date.now()) {
  */
 export async function fetchAnnouncement(
   fetchImpl = window.fetch.bind(window),
-  configUrl = announcementConfigUrl(),
+  cUrl = configUrl(LOCAL_CONFIG_URL, REMOTE_CONFIG_URL),
 ) {
   const controller = new AbortController();
   const timeoutId = window.setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
   try {
-    const response = await fetchImpl(configUrl, { cache: "no-cache", signal: controller.signal });
+    const response = await fetchImpl(cUrl, { cache: "no-cache", signal: controller.signal });
     if (!response.ok) return null;
     return parseAnnouncement(await response.json());
   } catch {

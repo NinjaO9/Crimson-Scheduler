@@ -29,6 +29,7 @@
         <script defer src="/_vercel/insights/script.js"></script>
         <link rel="stylesheet" href="{% static 'css/tokens.css' %}">
         <link rel="stylesheet" href="{% static 'css/base.css' %}">
+        <link rel="stylesheet" href="{% static 'css/whatsnew.css' %}">
         {% block style %}{% endblock %}
     </head>
 
@@ -219,6 +220,23 @@
             </div>
         </div>
     </div>
+    <div class="modal fade" id="whatsNewModal" tabindex="-1" aria-labelledby="whatsNewTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h1 class="modal-title" id="whatsNewTitle">What's New in Crimson Scheduler</h1>
+                        <p class="text-muted small mb-0" id="whatsNewDate">Date Placeholder</p>
+                        <p id="whatsNewDescription">Description</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                </div>
+                 <div class="modal-body">
+                 </div>
+            </div>
+        </div>
+    </div>
     <div id="content" name="content">
     {% block content %}
 
@@ -237,6 +255,7 @@
     </footer>
     <script src="{% static 'src/base.js' %}"></script>
     <script type="module" src="{% static 'src/announcement-banner.js' %}"></script>
+    <script type="module" src="{% static 'src/changelog.js' %}"></script>
     {% block scripts %}{% endblock %}
 </body>
 </html>
