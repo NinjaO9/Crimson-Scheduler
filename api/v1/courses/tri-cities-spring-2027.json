@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T18:16:59.175719+00:00",
+  "generatedAt": "2026-12-23T19:18:50.380963+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -483,10 +483,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 14,
+                "taken": 15,
                 "total": 30,
-                "available": 16,
-                "label": "14/30"
+                "available": 15,
+                "label": "15/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -584,10 +584,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 31,
+                "taken": 32,
                 "total": 55,
-                "available": 24,
-                "label": "31/55"
+                "available": 23,
+                "label": "32/55"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8976,10 +8976,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 22,
+                "taken": 23,
                 "total": 24,
-                "available": 2,
-                "label": "22/24"
+                "available": 1,
+                "label": "23/24"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10591,7 +10591,7 @@
                   "time": "13:10 - 14:00"
                 }
               ],
-              "location": "TCOL 202",
+              "location": "TCOL 102",
               "instructor": "R FRANKLIN",
               "instructors": [
                 "R FRANKLIN"
@@ -10687,7 +10687,7 @@
                   "time": "10:35 - 11:50"
                 }
               ],
-              "location": "TFLO 239",
+              "location": "TFLO 223",
               "instructor": "S GONZALEZ",
               "instructors": [
                 "S GONZALEZ"
@@ -20804,6 +20804,54 @@
                 "total": 12,
                 "available": 9,
                 "label": "3/12"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Behavior Disorders of Children and Adolescents",
+          "subject": "PSYCH",
+          "subjectPrefix": "Psych",
+          "courseNumber": 464,
+          "courseCode": "PSYCH 464",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "8639",
+              "sln": 8639,
+              "sectionNumber": 1,
+              "courseCode": "PSYCH 464",
+              "courseName": "Behavior Disorders of Children and Adolescents",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A BRIDLEY",
+              "instructors": [
+                "A BRIDLEY"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
