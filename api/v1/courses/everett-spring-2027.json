@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T19:18:49.907776+00:00",
+  "generatedAt": "2026-12-23T20:19:34.063416+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -7717,91 +7717,6 @@
     {
       "subject": "MGTOP",
       "courses": [
-        {
-          "course": "Business Statistics",
-          "subject": "MGTOP",
-          "subjectPrefix": "MgtOp",
-          "courseNumber": 215,
-          "courseCode": "MGTOP 215",
-          "credits": "4",
-          "hasRequiredLab": true,
-          "sections": [
-            {
-              "sectionId": "11878",
-              "sln": 11878,
-              "sectionNumber": 2,
-              "courseCode": "MGTOP 215",
-              "courseName": "Business Statistics",
-              "credits": "4",
-              "component": "Lecture",
-              "isLab": false,
-              "hasRequiredLab": true,
-              "days": "M,W",
-              "time": "17:45 - 19:00",
-              "meetings": [
-                {
-                  "days": "M,W",
-                  "time": "17:45 - 19:00"
-                }
-              ],
-              "location": "EVRT 355",
-              "instructor": "M VERSDAHL",
-              "instructors": [
-                "M VERSDAHL"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 1,
-                "total": 30,
-                "available": 29,
-                "label": "1/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            },
-            {
-              "sectionId": "11880",
-              "sln": 11880,
-              "sectionNumber": 2,
-              "courseCode": "MGTOP 215",
-              "courseName": "Business Statistics",
-              "credits": "4",
-              "component": "LAB",
-              "isLab": true,
-              "hasRequiredLab": true,
-              "days": "M,W",
-              "time": "19:00 - 19:50",
-              "meetings": [
-                {
-                  "days": "M,W",
-                  "time": "19:00 - 19:50"
-                }
-              ],
-              "location": "EVRT 355",
-              "instructor": "M VERSDAHL",
-              "instructors": [
-                "M VERSDAHL"
-              ],
-              "ucore": "",
-              "coop": false,
-              "footnotes": "",
-              "seats": {
-                "taken": 1,
-                "total": 30,
-                "available": 29,
-                "label": "1/30"
-              },
-              "dates": {
-                "start": "Jan 11",
-                "end": "Apr 30"
-              }
-            }
-          ]
-        },
         {
           "course": "Operations Management",
           "subject": "MGTOP",
