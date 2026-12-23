@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T15:19:31.796210+00:00",
+  "generatedAt": "2026-12-23T16:19:45.159218+00:00",
   "campus": "Everett",
   "term": "Spring 2027",
   "subjects": [
@@ -3800,6 +3800,54 @@
               }
             }
           ]
+        },
+        {
+          "course": "Special Problems",
+          "subject": "DATA",
+          "subjectPrefix": "DATA",
+          "courseNumber": 499,
+          "courseCode": "DATA 499",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12300",
+              "sln": 12300,
+              "sectionNumber": 2,
+              "courseCode": "DATA 499",
+              "courseName": "Special Problems",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S LAPIN",
+              "instructors": [
+                "S LAPIN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "VS",
+              "seats": {
+                "taken": 0,
+                "total": 2,
+                "available": 2,
+                "label": "0/2"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
         }
       ]
     },
@@ -6113,10 +6161,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 0,
+                "taken": 1,
                 "total": 5,
-                "available": 5,
-                "label": "0/5"
+                "available": 4,
+                "label": "1/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8298,10 +8346,10 @@
               "coop": false,
               "footnotes": "VX",
               "seats": {
-                "taken": 2,
+                "taken": 3,
                 "total": 5,
-                "available": 3,
-                "label": "2/5"
+                "available": 2,
+                "label": "3/5"
               },
               "dates": {
                 "start": "Jan 11",
@@ -8346,10 +8394,10 @@
               "coop": true,
               "footnotes": "VX",
               "seats": {
-                "taken": 3,
+                "taken": 4,
                 "total": 5,
-                "available": 2,
-                "label": "3/5"
+                "available": 1,
+                "label": "4/5"
               },
               "dates": {
                 "start": "Jan 11",
