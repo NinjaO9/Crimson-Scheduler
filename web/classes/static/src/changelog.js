@@ -10,7 +10,7 @@ import {isRecord, configUrl, isDate, safeHttpUrl} from "./announcement-utils.js"
 const REMOTE_CONFIG_URL = "https://ninjao9.github.io/Crimson-Scheduler/api/v1/announcements/changelog.json";
 const LOCAL_CONFIG_URL = "/static/notifications/changelog.local.json";
 const REQUEST_TIMEOUT_MS = 2000;
-const STORAGE_KEY_PREFIX = "crimson-changelog:";
+const STORAGE_KEY = "crimson-changelog-last-seen";
 const MIN_TEXT_SIZE_PX = 12;
 const TEXT_SIZE_STEP_PX = 0.25;
 const MAX_TEXT_LINES = 3;
@@ -111,8 +111,8 @@ function formatFeatures(features) {
  * @param {Changelog} changelog - Changelog JSON
  */
 function persistChangelogSeen(changelog) {
-    if (localStorage.getItem(`${STORAGE_KEY_PREFIX}${changelog.id}`) === "true") return;
-    localStorage.setItem(`${STORAGE_KEY_PREFIX}${changelog.id}`, "true");
+    if (localStorage.getItem(`${STORAGE_KEY}`) === changelog.id) return;
+    localStorage.setItem(`${STORAGE_KEY}`, changelog.id);
 }
 
 /**
@@ -120,7 +120,7 @@ function persistChangelogSeen(changelog) {
  * @param {Changelog} changelog - Changelog JSON
  */
 function hasSeenChangelog(changelog) {
-    return (localStorage.getItem(`${STORAGE_KEY_PREFIX}${changelog.id}`) === "true");
+    return (localStorage.getItem(`${STORAGE_KEY}`) === changelog.id);
 }
 
 /**
