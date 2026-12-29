@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T00:19:45.925881+00:00",
+  "generatedAt": "2026-12-29T01:16:40.247671+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -2202,8 +2202,10 @@
                 }
               ],
               "location": "TFLO 239",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "M HOSSAIN",
+              "instructors": [
+                "M HOSSAIN"
+              ],
               "ucore": "",
               "coop": true,
               "footnotes": "",
@@ -7804,10 +7806,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 38,
+                "taken": 39,
                 "total": 96,
-                "available": 58,
-                "label": "38/96"
+                "available": 57,
+                "label": "39/96"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10382,10 +10384,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 36,
+                "taken": 37,
                 "total": 50,
-                "available": 14,
-                "label": "36/50"
+                "available": 13,
+                "label": "37/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10467,10 +10469,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 33,
+                "taken": 34,
                 "total": 40,
-                "available": 7,
-                "label": "33/40"
+                "available": 6,
+                "label": "34/40"
               },
               "dates": {
                 "start": "Jan 11",
@@ -10600,10 +10602,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 44,
+                "taken": 45,
                 "total": 50,
-                "available": 6,
-                "label": "44/50"
+                "available": 5,
+                "label": "45/50"
               },
               "dates": {
                 "start": "Jan 11",
@@ -12161,6 +12163,59 @@
       ]
     },
     {
+      "subject": "LLT",
+      "courses": [
+        {
+          "course": "Doctoral Research, Dissertation, and/or Examination",
+          "subject": "LLT",
+          "subjectPrefix": "LLT",
+          "courseNumber": 800,
+          "courseCode": "LLT 800",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "2367",
+              "sln": 2367,
+              "sectionNumber": 1,
+              "courseCode": "LLT 800",
+              "courseName": "Doctoral Research, Dissertation, and/or Examination",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J KELLEY",
+              "instructors": [
+                "J KELLEY"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 5,
+                "available": 5,
+                "label": "0/5"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "subject": "MATH",
       "courses": [
         {
@@ -12340,10 +12395,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 27,
+                "taken": 28,
                 "total": 30,
-                "available": 3,
-                "label": "27/30"
+                "available": 2,
+                "label": "28/30"
               },
               "dates": {
                 "start": "Jan 11",
@@ -15438,6 +15493,608 @@
               }
             }
           ]
+        },
+        {
+          "course": "Clinical Rotation - Diagnostic Radiology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 541,
+          "courseCode": "MED_CLIN 541",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1155",
+              "sln": 1155,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 541",
+              "courseName": "Clinical Rotation - Diagnostic Radiology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J KACZMARK",
+              "instructors": [
+                "J KACZMARK"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Clinical Rotation - Dermatology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 542,
+          "courseCode": "MED_CLIN 542",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1168",
+              "sln": 1168,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 542",
+              "courseName": "Clinical Rotation - Dermatology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "D SMITH",
+              "instructors": [
+                "D SMITH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Internal Medicine - Nephrology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 544,
+          "courseCode": "MED_CLIN 544",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1157",
+              "sln": 1157,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 544",
+              "courseName": "Internal Medicine - Nephrology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J BREEMS",
+              "instructors": [
+                "J BREEMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Internal Medicine - Critical Care",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 545,
+          "courseCode": "MED_CLIN 545",
+          "credits": "4",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1158",
+              "sln": 1158,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 545",
+              "courseName": "Internal Medicine - Critical Care",
+              "credits": "4",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J BREEMS",
+              "instructors": [
+                "J BREEMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Internal Medicine - Cardiology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 547,
+          "courseCode": "MED_CLIN 547",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1160",
+              "sln": 1160,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 547",
+              "courseName": "Internal Medicine - Cardiology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J BREEMS",
+              "instructors": [
+                "J BREEMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Clinical Rotation - Topics in Pathology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 551,
+          "courseCode": "MED_CLIN 551",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1163",
+              "sln": 1163,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 551",
+              "courseName": "Clinical Rotation - Topics in Pathology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "L KOCH",
+              "instructors": [
+                "L KOCH"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Internal Medicine - Gastroenterology",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 552,
+          "courseCode": "MED_CLIN 552",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1164",
+              "sln": 1164,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 552",
+              "courseName": "Internal Medicine - Gastroenterology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J BREEMS",
+              "instructors": [
+                "J BREEMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Pediatrics - Topics in Pediatrics Subspecialties",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 553,
+          "courseCode": "MED_CLIN 553",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1165",
+              "sln": 1165,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 553",
+              "courseName": "Pediatrics - Topics in Pediatrics Subspecialties",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "C ANDERSON",
+              "instructors": [
+                "C ANDERSON"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Virtual - Basic Medical Spanish",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 556,
+          "courseCode": "MED_CLIN 556",
+          "credits": "2",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1210",
+              "sln": 1210,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 556",
+              "courseName": "Virtual - Basic Medical Spanish",
+              "credits": "2",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "F WILLIAMS",
+              "instructors": [
+                "F WILLIAMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Virtual - Medical Humanities",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 558,
+          "courseCode": "MED_CLIN 558",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1221",
+              "sln": 1221,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 558",
+              "courseName": "Virtual - Medical Humanities",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J MARCIN",
+              "instructors": [
+                "J MARCIN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Away Rotation Topics - North America",
+          "subject": "MED_CLIN",
+          "subjectPrefix": "MEDCL",
+          "courseNumber": 570,
+          "courseCode": "MED_CLIN 570",
+          "credits": "V",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "1179",
+              "sln": 1179,
+              "sectionNumber": 1,
+              "courseCode": "MED_CLIN 570",
+              "courseName": "Away Rotation Topics - North America",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S SCOTT",
+              "instructors": [
+                "S SCOTT"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "1180",
+              "sln": 1180,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 570",
+              "courseName": "Away Rotation Topics - North America",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S SCOTT",
+              "instructors": [
+                "S SCOTT"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "1181",
+              "sln": 1181,
+              "sectionNumber": 3,
+              "courseCode": "MED_CLIN 570",
+              "courseName": "Away Rotation Topics - North America",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S SCOTT",
+              "instructors": [
+                "S SCOTT"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            }
+          ]
         }
       ]
     },
@@ -17776,10 +18433,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 10,
+                "taken": 12,
                 "total": 15,
-                "available": 5,
-                "label": "10/15"
+                "available": 3,
+                "label": "12/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17813,10 +18470,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 9,
+                "taken": 12,
                 "total": 15,
-                "available": 6,
-                "label": "9/15"
+                "available": 3,
+                "label": "12/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17850,10 +18507,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 9,
+                "taken": 12,
                 "total": 15,
-                "available": 6,
-                "label": "9/15"
+                "available": 3,
+                "label": "12/15"
               },
               "dates": {
                 "start": "Jan 11",
@@ -17887,10 +18544,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 8,
+                "taken": 0,
                 "total": 15,
-                "available": 7,
-                "label": "8/15"
+                "available": 15,
+                "label": "0/15"
               },
               "dates": {
                 "start": "Jan 11",
