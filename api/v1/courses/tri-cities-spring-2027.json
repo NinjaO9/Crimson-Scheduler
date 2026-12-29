@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T01:16:40.247671+00:00",
+  "generatedAt": "2026-12-29T02:18:45.826789+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -21982,6 +21982,54 @@
               }
             }
           ]
+        },
+        {
+          "course": "Criminology",
+          "subject": "SOC",
+          "subjectPrefix": "Soc",
+          "courseNumber": 361,
+          "courseCode": "SOC 361",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "8608",
+              "sln": 8608,
+              "sectionNumber": 1,
+              "courseCode": "SOC 361",
+              "courseName": "Criminology",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "K CUTLER",
+              "instructors": [
+                "K CUTLER"
+              ],
+              "ucore": "EQJS",
+              "coop": false,
+              "footnotes": "V",
+              "seats": {
+                "taken": 0,
+                "total": 1,
+                "available": 1,
+                "label": "0/1"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
         }
       ]
     },
@@ -24232,10 +24280,10 @@
               "coop": true,
               "footnotes": "X",
               "seats": {
-                "taken": 69,
+                "taken": 68,
                 "total": 70,
-                "available": 1,
-                "label": "69/70"
+                "available": 2,
+                "label": "68/70"
               },
               "dates": {
                 "start": "Jan 11",
