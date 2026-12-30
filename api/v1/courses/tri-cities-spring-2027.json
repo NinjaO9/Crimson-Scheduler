@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T22:17:08.496017+00:00",
+  "generatedAt": "2026-12-30T23:19:14.186731+00:00",
   "campus": "Tri-Cities",
   "term": "Spring 2027",
   "subjects": [
@@ -7377,6 +7377,54 @@
           ]
         },
         {
+          "course": "Random Processes in Engineering",
+          "subject": "E_E",
+          "subjectPrefix": "E E",
+          "courseNumber": 507,
+          "courseCode": "E_E 507",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "12385",
+              "sln": 12385,
+              "sectionNumber": 1,
+              "courseCode": "E_E 507",
+              "courseName": "Random Processes in Engineering",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "TU,TH",
+              "time": "17:45 - 19:00",
+              "meetings": [
+                {
+                  "days": "TU,TH",
+                  "time": "17:45 - 19:00"
+                }
+              ],
+              "location": "TFLO 240",
+              "instructor": "S HUDSON",
+              "instructors": [
+                "S HUDSON"
+              ],
+              "ucore": "",
+              "coop": true,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 12,
+                "available": 12,
+                "label": "0/12"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
           "course": "Power Systems Stability and Control",
           "subject": "E_E",
           "subjectPrefix": "E E",
@@ -8678,9 +8726,57 @@
               "footnotes": "",
               "seats": {
                 "taken": 1,
+                "total": 2,
+                "available": 1,
+                "label": "1/2"
+              },
+              "dates": {
+                "start": "Jan 11",
+                "end": "Apr 30"
+              }
+            }
+          ]
+        },
+        {
+          "course": "Quantitative Research",
+          "subject": "ED_RES",
+          "subjectPrefix": "EdRes",
+          "courseNumber": 565,
+          "courseCode": "ED_RES 565",
+          "credits": "3",
+          "hasRequiredLab": false,
+          "sections": [
+            {
+              "sectionId": "4205",
+              "sln": 4205,
+              "sectionNumber": 1,
+              "courseCode": "ED_RES 565",
+              "courseName": "Quantitative Research",
+              "credits": "3",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "M",
+              "time": "17:45 - 20:35",
+              "meetings": [
+                {
+                  "days": "M",
+                  "time": "17:45 - 20:35"
+                }
+              ],
+              "location": "VC   ARR",
+              "instructor": "S DAI",
+              "instructors": [
+                "S DAI"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
                 "total": 1,
-                "available": 0,
-                "label": "1/1"
+                "available": 1,
+                "label": "0/1"
               },
               "dates": {
                 "start": "Jan 11",
@@ -9027,9 +9123,9 @@
               "footnotes": "",
               "seats": {
                 "taken": 5,
-                "total": 8,
-                "available": 3,
-                "label": "5/8"
+                "total": 10,
+                "available": 5,
+                "label": "5/10"
               },
               "dates": {
                 "start": "Jan 11",
@@ -16946,6 +17042,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "1185",
+              "sln": 1185,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 573",
+              "courseName": "Clinical Rotation Anesthesiology General",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S SIDDIQUI",
+              "instructors": [
+                "S SIDDIQUI"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -16994,6 +17127,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "12388",
+              "sln": 12388,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 578",
+              "courseName": "Surgery - Advanced General Surgery",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J DROSDECK",
+              "instructors": [
+                "J DROSDECK"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17010,6 +17180,43 @@
               "sectionId": "1198",
               "sln": 1198,
               "sectionNumber": 1,
+              "courseCode": "MED_CLIN 585",
+              "courseName": "Clinical Rotation - Topics in Hospice and Palliative Medicine",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J MARCIN",
+              "instructors": [
+                "J MARCIN"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "1199",
+              "sln": 1199,
+              "sectionNumber": 2,
               "courseCode": "MED_CLIN 585",
               "courseName": "Clinical Rotation - Topics in Hospice and Palliative Medicine",
               "credits": "V",
@@ -17090,6 +17297,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "1202",
+              "sln": 1202,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 589",
+              "courseName": "Transition to Residency Topics",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "A KUMAR",
+              "instructors": [
+                "A KUMAR"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17138,6 +17382,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "12394",
+              "sln": 12394,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 593",
+              "courseName": "Surgery - Thoracic and Cardiac Surgery",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J DROSDECK",
+              "instructors": [
+                "J DROSDECK"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17181,6 +17462,43 @@
                 "total": 15,
                 "available": 15,
                 "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "12398",
+              "sln": 12398,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 598",
+              "courseName": "Science - Research Experience",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "D DEWITT",
+              "instructors": [
+                "D DEWITT"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
               },
               "dates": {
                 "start": "Mar 22",
@@ -17282,6 +17600,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "12406",
+              "sln": 12406,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 617",
+              "courseName": "Pediatrics - Critical Care",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "H PARKER",
+              "instructors": [
+                "H PARKER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17325,6 +17680,43 @@
                 "total": 15,
                 "available": 15,
                 "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "12410",
+              "sln": 12410,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 618",
+              "courseName": "Pediatrics - Neonatal-Perinatal Medicine",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "H PARKER",
+              "instructors": [
+                "H PARKER"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
               },
               "dates": {
                 "start": "Mar 22",
@@ -17378,6 +17770,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "12414",
+              "sln": 12414,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 629",
+              "courseName": "Obstetrics and Gynecology - Gynecologic Oncology",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "D KOPP",
+              "instructors": [
+                "D KOPP"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17426,6 +17855,43 @@
                 "start": "Mar 22",
                 "end": "Jun 25"
               }
+            },
+            {
+              "sectionId": "12418",
+              "sln": 12418,
+              "sectionNumber": 2,
+              "courseCode": "MED_CLIN 633",
+              "courseName": "Virtual - Global Health",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "J BREEMS",
+              "instructors": [
+                "J BREEMS"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 30,
+                "available": 30,
+                "label": "0/30"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
             }
           ]
         },
@@ -17442,6 +17908,43 @@
               "sectionId": "1256",
               "sln": 1256,
               "sectionNumber": 1,
+              "courseCode": "MED_CLIN 635",
+              "courseName": "Clinical Rotation - Topics in Pain Medicine",
+              "credits": "V",
+              "component": "Lecture",
+              "isLab": false,
+              "hasRequiredLab": false,
+              "days": "ARR",
+              "time": "ARRGT",
+              "meetings": [
+                {
+                  "days": "ARR",
+                  "time": "ARRGT"
+                }
+              ],
+              "location": "ARR  ARR",
+              "instructor": "S SIDDIQUI",
+              "instructors": [
+                "S SIDDIQUI"
+              ],
+              "ucore": "",
+              "coop": false,
+              "footnotes": "",
+              "seats": {
+                "taken": 0,
+                "total": 15,
+                "available": 15,
+                "label": "0/15"
+              },
+              "dates": {
+                "start": "Mar 22",
+                "end": "Jun 25"
+              }
+            },
+            {
+              "sectionId": "1267",
+              "sln": 1267,
+              "sectionNumber": 2,
               "courseCode": "MED_CLIN 635",
               "courseName": "Clinical Rotation - Topics in Pain Medicine",
               "credits": "V",
@@ -17854,10 +18357,10 @@
               "coop": false,
               "footnotes": "",
               "seats": {
-                "taken": 21,
+                "taken": 22,
                 "total": 40,
-                "available": 19,
-                "label": "21/40"
+                "available": 18,
+                "label": "22/40"
               },
               "dates": {
                 "start": "Jan 11",
