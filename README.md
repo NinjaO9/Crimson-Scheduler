@@ -8,19 +8,19 @@ Crimson Scheduler is a schedule-planning webapp for Washington State University 
 
 ## Features
 
-- Search by subject, course number, course code, or title.
-- Filter sections by seat availability, delivery mode, UCORE category, meeting day, and start time.
-- Inspect section details including meeting times, locations, instructors, enrollment, credits, descriptions, and prerequisites when published data is available.
-- Select linked lecture and lab sections together for courses that require a lab.
-- Preview a section on the calendar before adding it.
-- Highlight overlapping classes and provide conflict-resolution controls.
+- Easily navigate WSU course offering for the most recent and upcoming semesters.
+- View section details including meeting times, locations, instructors, enrollment, credits, descriptions, and prerequisites.
+- Quickly construct and plan out schedules with multiple types of pairings
+- Adding sections provides a preview to easily see a change.
+- Easy removal and conflict-detection of classes within a schedule.
 - View professor rating quickly through the site before you choose your course.
-- Create, rename, switch between, and delete multiple schedule plans.
-- Save schedules and display preferences in browser storage for later visits.
+- Construct and save multiple different schedules to quickly find what works best for you.
+- Schedules and Preferences stay in your browser, saving for when you return.
 - Export the active schedule as a PNG image or recurring `.ics` calendar file.
 - Create compact share codes that can be imported on another browser or device.
-- Customize dark mode, 12/24-hour time, weekend visibility, instructor labels, and section labels.
+- Customize schedule view with dark mode, 12/24-hour time, weekend visibility, instructor labels, and section labels.
 - Use responsive desktop and mobile layouts with built-in help and accessible controls.
+- Generate schedules based on given constraints with the new Schedule Generator.
 
 ## Mobile interface
 
@@ -47,7 +47,7 @@ flowchart LR
 
 ### Page and application layer
 
-Django is used as the server side renderer and orchistrator for the pages. (The decision behind Django due to me wanting to learn more about Django. The project evolved to no longer rely on Django as heavily). After page loading, the bundled TS handles all interactability, consisting of course searches, schedule states, and other interactions with the site.
+Django is used as the server side renderer and orchistrator for the pages. (The decision behind Django was due to me wanting to learn more about Django. The project evolved to no longer rely on Django as heavily). After page loading, the bundled TS handles all interactability, consisting of course searches, schedule states, and other interactions with the site.
 
 The frontend is split into focused modules under `web/classes/static/src/`. Shared external-data contracts live in `types.ts`; `course_api.ts` validates and normalizes catalog JSON; and the modules in `schedule/` manage state, search, calendar rendering, exports, sharing, preferences, responsive behavior, and course information. Vite compiles `schedule_build.ts` into a bundle for Django to use.
 
@@ -61,7 +61,7 @@ The Python collectors under `dataCollection/` request WSU's publicly accessible 
 
 The main catalog workflow is scheduled hourly. Course-specific metadata changes less often and is refreshed separately on the first day of each month. Both workflows publish to the `crimson-data` branch, which is served through GitHub Pages.
 
-Data stored inside of `crimson-data` is generated and published by the data workflows. It is not a live feed of the information actively present. WSU updates their course information roughly every hour, and so Crimson Scheduler tries to match that to maintain up-to-date information. Do not manually edit the generated course data or course specifics on this branch. Announcements and other notifications are maintained directly at `api/v1/announcements/global.json`.
+Data stored inside of `crimson-data` is generated and published by the data workflows. It is not a live feed of the information actively present. WSU updates their course information roughly every hour, and Crimson Scheduler tries to match that to maintain up-to-date information. (Note for Devs) Do NOT manually edit the generated course data or course specifics on this branch. If the generated course catalog is having trouble, rerun the course API refresher action. There may be times where WSU may have issues with serving courses. As such, a local rollback of WSU information would make sense to do. Announcements and other notifications are maintained directly at `api/v1/announcements/`.
 
 For local banner testing, edit `web/classes/static/notifications/global-announcement.local.json` and run Django on `localhost` or `127.0.0.1`. Local development reads that static file; deployed sites continue to read `crimson-data`.
 
@@ -153,6 +153,7 @@ DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
 DB_ENGINE=django.db.backends.sqlite3
 DB_NAME=db.sqlite3
 ```
+***NOTE:*** As mentioned above, the current version of the application no longer relies on a RDB like PostgreSQL or SQLite. Instead, local developments also pull crim `crimson-data`. Should there be enough demand, I can work on adding a small local dataset for offline development.
 
 ### 3. Build and run
 
@@ -204,7 +205,7 @@ The older database-backed importer is still available through `python main.py`, 
 
 ## Quality checks
 
-Run the frontend checks from the repository root:
+Run the checks from the repository root:
 
 ```powershell
 npm run lint
@@ -225,6 +226,15 @@ python manage.py test
 
 CI runs Ruff, ESLint, TypeScript type checking, Django checks and tests, Vitest, static-file collection, and CodeQL analysis.
 
+## Test Coverage
+
+To determine test coverage, run the following command in your terminal from the root:
+```powershell
+npm run coverage
+```
+
+This will generate a coverage report both in the terminal and a web version located at `coverage/`. To view the web report, open the index.html file within the coverage folder. 
+
 ## TypeScript conventions
 
 - Treat files under `web/classes/static/src/` as the editable frontend source of truth.
@@ -242,8 +252,6 @@ CI runs Ruff, ESLint, TypeScript type checking, Django checks and tests, Vitest,
 | `/terms-of-service/` | Terms of service |
 | `/contact/` | Contact, issue-reporting, and accessibility guidance |
 
-There are also some legacy Django endpoints available. These endpoints are commented out in the `urls.py`, and may be removed in future updates.
-
 ## Privacy and limitations
 
 Schedules, schedule names, theme selection, and display preferences are stored in the user's browser. Clearing site storage removes that local state. Share codes expose the schedule name and selected term/section references to anyone who receives the code, but the application does not persist those codes on its server.
@@ -259,6 +267,7 @@ Crimson Scheduler is a planning aid. It cannot guarantee seat availability, elig
 - [ ] Allow users to compare their schedules with friends within the application.
 - [ ] Add degree-planning relationships for exploring prerequisites and future semesters.
 - [ ] Visualize walking routes between class locations.
+- [ ] Add exam times for students that are viewing their schedules to be able to see when their exams are.
 
 ## Contributing
 
