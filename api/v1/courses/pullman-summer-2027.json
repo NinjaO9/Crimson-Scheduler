@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T00:19:30.309375+00:00",
+  "generatedAt": "2027-01-01T01:19:44.176597+00:00",
   "campus": "Pullman",
   "term": "Summer 2027",
   "subjects": [
@@ -3523,20 +3523,20 @@
           ]
         },
         {
-          "course": "Estimating I",
+          "course": "Planning and Scheduling",
           "subject": "CST_M",
           "subjectPrefix": "Cst M",
-          "courseNumber": 370,
-          "courseCode": "CST_M 370",
+          "courseNumber": 462,
+          "courseCode": "CST_M 462",
           "credits": "3",
           "hasRequiredLab": true,
           "sections": [
             {
-              "sectionId": "2825",
-              "sln": 2825,
+              "sectionId": "2837",
+              "sln": 2837,
               "sectionNumber": 1,
-              "courseCode": "CST_M 370",
-              "courseName": "Estimating I",
+              "courseCode": "CST_M 462",
+              "courseName": "Planning and Scheduling",
               "credits": "3",
               "component": "Lecture",
               "isLab": false,
@@ -3550,55 +3550,59 @@
                 }
               ],
               "location": "CARP 220",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "D EDWARDS",
+              "instructors": [
+                "D EDWARDS"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "",
               "seats": {
                 "taken": 0,
-                "total": 25,
-                "available": 25,
-                "label": "0/25"
+                "total": 35,
+                "available": 35,
+                "label": "0/35"
               },
               "dates": {
-                "start": "May 10",
-                "end": "Jun 20"
+                "start": "Jun 21",
+                "end": "Aug 01"
               }
             },
             {
-              "sectionId": "2826",
-              "sln": 2826,
+              "sectionId": "2838",
+              "sln": 2838,
               "sectionNumber": 1,
-              "courseCode": "CST_M 370",
-              "courseName": "Estimating I",
+              "courseCode": "CST_M 462",
+              "courseName": "Planning and Scheduling",
               "credits": "3",
               "component": "LAB",
               "isLab": true,
               "hasRequiredLab": true,
               "days": "M,TU,W,TH",
-              "time": "13:30 - 15:00",
+              "time": "13:25 - 14:25",
               "meetings": [
                 {
                   "days": "M,TU,W,TH",
-                  "time": "13:30 - 15:00"
+                  "time": "13:25 - 14:25"
                 }
               ],
               "location": "CARP 220",
-              "instructor": "",
-              "instructors": [],
+              "instructor": "D EDWARDS",
+              "instructors": [
+                "D EDWARDS"
+              ],
               "ucore": "",
               "coop": false,
               "footnotes": "",
               "seats": {
                 "taken": 0,
-                "total": 25,
-                "available": 25,
-                "label": "0/25"
+                "total": 35,
+                "available": 35,
+                "label": "0/35"
               },
               "dates": {
-                "start": "May 10",
-                "end": "Jun 20"
+                "start": "Jun 21",
+                "end": "Aug 01"
               }
             }
           ]
